@@ -1,0 +1,8 @@
+{
+  "report": "report.json",
+  "figures": [],
+  "preview": "pdf_preview",
+  "pdf": "REPORT.pdf",
+  "checkpoint_sources": "parent identity.json or frozen_outer_checkpoints.json",
+  "visual_review_pending": true
+}

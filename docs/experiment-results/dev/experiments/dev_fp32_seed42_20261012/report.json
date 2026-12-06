@@ -1,0 +1,475 @@
+{
+  "experiment_id": "dev_fp32_seed42_20261012",
+  "complete": true,
+  "reports": [
+    {
+      "model": "TabCNNBaseline",
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 0.9018431190948077,
+          "validation": {
+            "loss": 3.623374977969216,
+            "active_f1": 0.4006571841004101,
+            "non_silent_accuracy": 0.44686568084609657,
+            "pred_silence_ratio": 0.7674834341184754,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 101447,
+            "false_positive": 177937,
+            "false_negative": 125572,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 0.6094440800645277,
+          "validation": {
+            "loss": 4.058371177760237,
+            "active_f1": 0.38670801251975634,
+            "non_silent_accuracy": 0.4111682282099736,
+            "pred_silence_ratio": 0.7871627526078467,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 93343,
+            "false_positive": 162395,
+            "false_negative": 133676,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.5491447990302797,
+          "validation": {
+            "loss": 4.119697828602083,
+            "active_f1": 0.3863516887218572,
+            "non_silent_accuracy": 0.4127584034816469,
+            "pred_silence_ratio": 0.7852369324697935,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 93704,
+            "false_positive": 164348,
+            "false_negative": 133315,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.5189164993784002,
+          "validation": {
+            "loss": 4.688868444247629,
+            "active_f1": 0.3944788821292938,
+            "non_silent_accuracy": 0.4074460727956691,
+            "pred_silence_ratio": 0.7986427711836054,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 92498,
+            "false_positive": 149446,
+            "false_negative": 134521,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.5002570774889996,
+          "validation": {
+            "loss": 4.626958443072198,
+            "active_f1": 0.39596225681774017,
+            "non_silent_accuracy": 0.403891304252067,
+            "pred_silence_ratio": 0.8034972693967706,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 91691,
+            "false_positive": 144420,
+            "false_negative": 135328,
+            "examples": 200261
+          }
+        }
+      ],
+      "last": {
+        "loss": 4.626958443072198,
+        "active_f1": 0.39596225681774017,
+        "non_silent_accuracy": 0.403891304252067,
+        "pred_silence_ratio": 0.8034972693967706,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 91691,
+        "false_positive": 144420,
+        "false_negative": 135328,
+        "examples": 200261
+      },
+      "best": {
+        "loss": 3.623374977969216,
+        "active_f1": 0.4006571841004101,
+        "non_silent_accuracy": 0.44686568084609657,
+        "pred_silence_ratio": 0.7674834341184754,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 101447,
+        "false_positive": 177937,
+        "false_negative": 125572,
+        "examples": 200261
+      },
+      "best_epoch": 1,
+      "runtime": {
+        "phases": {
+          "checkpoint": 2.0036101997829974,
+          "training": 6741.183486000169,
+          "validation": 44.97966290009208,
+          "export": 8.948581399628893
+        },
+        "peak_ram_bytes": 2815619072,
+        "peak_gpu_bytes": 353987072,
+        "initialization_seconds": 0.1519133998081088
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\last_checkpoint.pt",
+      "best_checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\best_checkpoint.pt"
+    },
+    {
+      "model": "FullFrequencyUNet",
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 0.6772225275194883,
+          "validation": {
+            "loss": 4.479632944266277,
+            "active_f1": 0.39043692560887033,
+            "non_silent_accuracy": 0.4096441267030513,
+            "pred_silence_ratio": 0.7924749868088811,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 92997,
+            "false_positive": 156358,
+            "false_negative": 134022,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 0.46093613240440456,
+          "validation": {
+            "loss": 5.076334976403563,
+            "active_f1": 0.37782023799767955,
+            "non_silent_accuracy": 0.3858619763103529,
+            "pred_silence_ratio": 0.8030212239693866,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 87598,
+            "false_positive": 149085,
+            "false_negative": 139421,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.4096345685051368,
+          "validation": {
+            "loss": 4.895613189052873,
+            "active_f1": 0.36788419200462413,
+            "non_silent_accuracy": 0.3812808619542858,
+            "pred_silence_ratio": 0.7973036853572755,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 86558,
+            "false_positive": 156995,
+            "false_negative": 140461,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.3814362282284399,
+          "validation": {
+            "loss": 5.8828615677551905,
+            "active_f1": 0.37810681699834725,
+            "non_silent_accuracy": 0.3678238385333386,
+            "pred_silence_ratio": 0.8213406504511612,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 83503,
+            "false_positive": 131168,
+            "false_negative": 143516,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3629876784985414,
+          "validation": {
+            "loss": 5.747972420264853,
+            "active_f1": 0.3698177400856443,
+            "non_silent_accuracy": 0.3600623736339249,
+            "pred_silence_ratio": 0.8210318867211622,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 81741,
+            "false_positive": 133301,
+            "false_negative": 145278,
+            "examples": 200261
+          }
+        }
+      ],
+      "last": {
+        "loss": 5.747972420264853,
+        "active_f1": 0.3698177400856443,
+        "non_silent_accuracy": 0.3600623736339249,
+        "pred_silence_ratio": 0.8210318867211622,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 81741,
+        "false_positive": 133301,
+        "false_negative": 145278,
+        "examples": 200261
+      },
+      "best": {
+        "loss": 4.479632944266277,
+        "active_f1": 0.39043692560887033,
+        "non_silent_accuracy": 0.4096441267030513,
+        "pred_silence_ratio": 0.7924749868088811,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 92997,
+        "false_positive": 156358,
+        "false_negative": 134022,
+        "examples": 200261
+      },
+      "best_epoch": 1,
+      "runtime": {
+        "phases": {
+          "checkpoint": 1.4375959997996688,
+          "training": 6583.379613500088,
+          "validation": 92.04760469985195,
+          "export": 9.020384299801663
+        },
+        "peak_ram_bytes": 2203074560,
+        "peak_gpu_bytes": 296132608,
+        "initialization_seconds": 0.020150499884039164
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\last_checkpoint.pt",
+      "best_checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\best_checkpoint.pt"
+    },
+    {
+      "model": "TruncatedFrequencyUNet",
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.291918264034009,
+          "validation": {
+            "loss": 3.0558106207762057,
+            "active_f1": 0.40366094800474567,
+            "non_silent_accuracy": 0.47209264422801617,
+            "pred_silence_ratio": 0.747004326021209,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 107174,
+            "false_positive": 196817,
+            "false_negative": 119845,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 0.8639098998257705,
+          "validation": {
+            "loss": 3.61908322630546,
+            "active_f1": 0.37950179603310946,
+            "non_silent_accuracy": 0.4281491857509724,
+            "pred_silence_ratio": 0.7626256069163075,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 97198,
+            "false_positive": 188023,
+            "false_negative": 129821,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7654558396419351,
+          "validation": {
+            "loss": 4.0764147942804065,
+            "active_f1": 0.37210265529767605,
+            "non_silent_accuracy": 0.4313603707178694,
+            "pred_silence_ratio": 0.7508875916928408,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 97927,
+            "false_positive": 201398,
+            "false_negative": 129092,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.7135506424327397,
+          "validation": {
+            "loss": 4.051955492526858,
+            "active_f1": 0.36966765631748727,
+            "non_silent_accuracy": 0.41847598659143065,
+            "pred_silence_ratio": 0.7611725032166357,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 95002,
+            "false_positive": 191965,
+            "false_negative": 132017,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.6798227738907507,
+          "validation": {
+            "loss": 4.1892884808247395,
+            "active_f1": 0.37687068023978054,
+            "non_silent_accuracy": 0.3982309850717341,
+            "pred_silence_ratio": 0.7896470106511003,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 90406,
+            "false_positive": 162347,
+            "false_negative": 136613,
+            "examples": 200261
+          }
+        }
+      ],
+      "last": {
+        "loss": 4.1892884808247395,
+        "active_f1": 0.37687068023978054,
+        "non_silent_accuracy": 0.3982309850717341,
+        "pred_silence_ratio": 0.7896470106511003,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 90406,
+        "false_positive": 162347,
+        "false_negative": 136613,
+        "examples": 200261
+      },
+      "best": {
+        "loss": 3.0558106207762057,
+        "active_f1": 0.40366094800474567,
+        "non_silent_accuracy": 0.47209264422801617,
+        "pred_silence_ratio": 0.747004326021209,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 107174,
+        "false_positive": 196817,
+        "false_negative": 119845,
+        "examples": 200261
+      },
+      "best_epoch": 1,
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.620544399600476,
+          "training": 6364.889617900131,
+          "validation": 39.66991430008784,
+          "export": 8.808914800407365
+        },
+        "peak_ram_bytes": 2220716032,
+        "peak_gpu_bytes": 184723968,
+        "initialization_seconds": 0.010331399971619248
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\last_checkpoint.pt",
+      "best_checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\best_checkpoint.pt"
+    },
+    {
+      "model": "AdditiveFrequencyEncoder",
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 0.7513650791956017,
+          "validation": {
+            "loss": 4.42851322013545,
+            "active_f1": 0.385471187424756,
+            "non_silent_accuracy": 0.3977288244596267,
+            "pred_silence_ratio": 0.7990480755946823,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 90292,
+            "false_positive": 151165,
+            "false_negative": 136727,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 1,
+          "train_loss": 0.5218616235416549,
+          "validation": {
+            "loss": 4.58620738104767,
+            "active_f1": 0.3736047762866621,
+            "non_silent_accuracy": 0.3876944220527797,
+            "pred_silence_ratio": 0.7968134917266301,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 88014,
+            "false_positive": 156128,
+            "false_negative": 139005,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.45726371939911187,
+          "validation": {
+            "loss": 4.700211052853108,
+            "active_f1": 0.36983941359699274,
+            "non_silent_accuracy": 0.3768274902100705,
+            "pred_silence_ratio": 0.8039242122363649,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 85547,
+            "false_positive": 150051,
+            "false_negative": 141472,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.4197522596512821,
+          "validation": {
+            "loss": 5.011846826638855,
+            "active_f1": 0.37901271061188296,
+            "non_silent_accuracy": 0.3671190517093283,
+            "pred_silence_ratio": 0.8229219202274365,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 83343,
+            "false_positive": 129428,
+            "false_negative": 143676,
+            "examples": 200261
+          }
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.39611492388615693,
+          "validation": {
+            "loss": 5.020203174398788,
+            "active_f1": 0.3743986023383954,
+            "non_silent_accuracy": 0.3681498024394434,
+            "pred_silence_ratio": 0.8173708310654596,
+            "ref_silence_ratio": 0.8110640613998732,
+            "true_positive": 83577,
+            "false_positive": 135864,
+            "false_negative": 143442,
+            "examples": 200261
+          }
+        }
+      ],
+      "last": {
+        "loss": 5.020203174398788,
+        "active_f1": 0.3743986023383954,
+        "non_silent_accuracy": 0.3681498024394434,
+        "pred_silence_ratio": 0.8173708310654596,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 83577,
+        "false_positive": 135864,
+        "false_negative": 143442,
+        "examples": 200261
+      },
+      "best": {
+        "loss": 4.42851322013545,
+        "active_f1": 0.385471187424756,
+        "non_silent_accuracy": 0.3977288244596267,
+        "pred_silence_ratio": 0.7990480755946823,
+        "ref_silence_ratio": 0.8110640613998732,
+        "true_positive": 90292,
+        "false_positive": 151165,
+        "false_negative": 136727,
+        "examples": 200261
+      },
+      "best_epoch": 1,
+      "runtime": {
+        "phases": {
+          "checkpoint": 1.966961500234902,
+          "training": 6225.993661099812,
+          "validation": 46.695161800133064,
+          "export": 8.449485199991614
+        },
+        "peak_ram_bytes": 2215530496,
+        "peak_gpu_bytes": 321552896,
+        "initialization_seconds": 0.020101899979636073
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\last_checkpoint.pt",
+      "best_checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\best_checkpoint.pt"
+    }
+  ],
+  "dataset_initialization_seconds": 4.544496500166133
+}

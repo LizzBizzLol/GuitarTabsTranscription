@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "recorded_at": "2026-11-11T18:14:49+05:00",
+  "fits": 75,
+  "evaluations": 75,
+  "goat_diagnostics": 6,
+  "checkpoints_verified": 150,
+  "sources_verified": 665,
+  "pdf_pages_checked": 36,
+  "gpu_seconds": 68607.95761260008,
+  "compute_sha256": "d19f37bedf7d2b432ecfd546158df9956a56c430026584a89d9cf039a1932358",
+  "outputs": {
+    "REPORT.pdf": "1772c531a110a8c8005d172f71f5761cdde0933ed7674342657183417da8c955",
+    "REPORT.md": "8f2b27fc01965fd9db60281d66a085bcf29cd13745b0ea0bc864d06cc053cf86",
+    "results.json": "28d137180177e4a11156a71127bce8d82d39770eaa520f081ccae14e5d599aca",
+    "report_spec.json": "0b60f9651690ba69ab17362bebc2137cc64ea381414b442f4400ac228256d461",
+    "pdf_checks.json": "5ea02247ca93fbd723ea93b84f3641d37f2b78eac88c33c2106b68ea3aef59d1"
+  }
+}

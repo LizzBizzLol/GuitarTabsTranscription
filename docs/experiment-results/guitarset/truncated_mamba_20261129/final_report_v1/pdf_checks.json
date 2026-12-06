@@ -1,0 +1,112 @@
+{
+  "mechanical_pass": true,
+  "pages": 17,
+  "min_text_points": 11.0,
+  "pdf_sha256": "8756fac35c80bb227ac379b7823a22b3f084e2cb9a0028f7a77d2b7d4e8f1d91",
+  "visual_qa_complete": true,
+  "review_method": "Assistant viewed every Poppler PNG after the last content revision",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-1.png",
+      "sha256": "678438c7bf9f31e71bbc1c43feeff320be6520fd6708fa7486308c5d08b63da8",
+      "visually_reviewed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-2.png",
+      "sha256": "ba21cffb0e3538dceb602a86e214e65e48a464d130d435ae69dc71d9f020e836",
+      "visually_reviewed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-3.png",
+      "sha256": "f17340692da61e67d3823451d913ad2f5a509b39f3b03dccb222dcaf7182b0c1",
+      "visually_reviewed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-4.png",
+      "sha256": "bf5cba7f1ecb1d11417eb146105abe479efe8fb55e2d52386821e9be9da78271",
+      "visually_reviewed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-5.png",
+      "sha256": "e8c78a03dd614cb92927f08fa034133d27ddbf733030a29f030d71b3ecfeb184",
+      "visually_reviewed": true
+    },
+    {
+      "page": 6,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-6.png",
+      "sha256": "6601962980dddd221d787cd435997ce88341c5dc8df35f1e9f23de7c4c39a367",
+      "visually_reviewed": true
+    },
+    {
+      "page": 7,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-7.png",
+      "sha256": "607046a1a49e5a1d4926f3c6dbebe178e129543ec84526d7bc3c4c5210d83402",
+      "visually_reviewed": true
+    },
+    {
+      "page": 8,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-8.png",
+      "sha256": "ee909fcfd8c7b9bc5a0821b0adef3632359d57944fdb91400f3e7cd060bf7c68",
+      "visually_reviewed": true
+    },
+    {
+      "page": 9,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-9.png",
+      "sha256": "65cafd476fb0eca368e05823b05688b0176dbeb6f72f1792b429f3dd63c77e7c",
+      "visually_reviewed": true
+    },
+    {
+      "page": 10,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-10.png",
+      "sha256": "b9d592dfae123681800a591c18b3ce1c1ac0158dba65081da09ecd5e43c86894",
+      "visually_reviewed": true
+    },
+    {
+      "page": 11,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-11.png",
+      "sha256": "5bec9f11aa44ee6be3e89cb4f527b274b28a287db700d66b57f2b33c3afd2617",
+      "visually_reviewed": true
+    },
+    {
+      "page": 12,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-12.png",
+      "sha256": "f7c9079df24148b476d8f17b2c8ef243cb37b2ebd869f4f23e1ca632b4d2457f",
+      "visually_reviewed": true
+    },
+    {
+      "page": 13,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-13.png",
+      "sha256": "eea441089c9f37d43679b95f89ac0173e2e6b352f07fce497178db46a2dd6947",
+      "visually_reviewed": true
+    },
+    {
+      "page": 14,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-14.png",
+      "sha256": "d5bc2f90d23c685387988d6c8673bed6cd94daf4ddeab76164870db6b4e324f0",
+      "visually_reviewed": true
+    },
+    {
+      "page": 15,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-15.png",
+      "sha256": "b4addceaca8bd7f789db41f8e946bb51783f4e7899b8a16d5dbf18e378fb6cf9",
+      "visually_reviewed": true
+    },
+    {
+      "page": 16,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-16.png",
+      "sha256": "9b23375c2910859969eb0e58a49b2afa96009c9633d06ad9efcf4dd8a5edb040",
+      "visually_reviewed": true
+    },
+    {
+      "page": 17,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\pages\\page-17.png",
+      "sha256": "80d5104aa2f1fd9e6a61331a207849df09f270abac0a081c618f3cfea4cd19d5",
+      "visually_reviewed": true
+    }
+  ]
+}

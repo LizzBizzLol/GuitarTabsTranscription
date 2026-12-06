@@ -1,0 +1,380 @@
+{
+  "complete": true,
+  "reports": [
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.851463172584772,
+          "validation": {
+            "loss": 1.4097795821726322,
+            "active_f1": 0.641666419041393,
+            "non_silent_accuracy": 0.8133333333333334,
+            "pred_silence_ratio": 0.5854085286458334,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 10797,
+            "false_positive": 9581,
+            "false_negative": 2478,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 1.4097795821726322,
+        "active_f1": 0.641666419041393,
+        "non_silent_accuracy": 0.8133333333333334,
+        "pred_silence_ratio": 0.5854085286458334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10797,
+        "false_positive": 9581,
+        "false_negative": 2478,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 1.4097795821726322,
+        "active_f1": 0.641666419041393,
+        "non_silent_accuracy": 0.8133333333333334,
+        "pred_silence_ratio": 0.5854085286458334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10797,
+        "false_positive": 9581,
+        "false_negative": 2478,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\TabCNNBaseline\\best_checkpoint.pt",
+      "best_sha256": "6dcdd6a722a17867935a94c01c00a4f80eee1140fff5d3a39daca39229000ad5",
+      "last_sha256": "6dcdd6a722a17867935a94c01c00a4f80eee1140fff5d3a39daca39229000ad5",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.1785838000359945,
+          "training": 34.44831529998919,
+          "validation": 3.61369550001109,
+          "export": 1.7577204999979585
+        },
+        "peak_ram": 1674907648,
+        "peak_vram": 352295424
+      },
+      "model": "TabCNNBaseline"
+    },
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.490713156759739,
+          "validation": {
+            "loss": 1.2524359002709389,
+            "active_f1": 0.6710530342442697,
+            "non_silent_accuracy": 0.8259133709981168,
+            "pred_silence_ratio": 0.6052652994791666,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 10964,
+            "false_positive": 8438,
+            "false_negative": 2311,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 1.2524359002709389,
+        "active_f1": 0.6710530342442697,
+        "non_silent_accuracy": 0.8259133709981168,
+        "pred_silence_ratio": 0.6052652994791666,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10964,
+        "false_positive": 8438,
+        "false_negative": 2311,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 1.2524359002709389,
+        "active_f1": 0.6710530342442697,
+        "non_silent_accuracy": 0.8259133709981168,
+        "pred_silence_ratio": 0.6052652994791666,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10964,
+        "false_positive": 8438,
+        "false_negative": 2311,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\FullFrequencyUNet\\best_checkpoint.pt",
+      "best_sha256": "fcdbe49191b09184348f9401349e6941cbb1ce91f3d29f615672f21414085214",
+      "last_sha256": "fcdbe49191b09184348f9401349e6941cbb1ce91f3d29f615672f21414085214",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.14008869999088347,
+          "training": 36.09982679999666,
+          "validation": 3.3937670000013895,
+          "export": 1.7071435999823734
+        },
+        "peak_ram": 1705291776,
+        "peak_vram": 296154112
+      },
+      "model": "FullFrequencyUNet"
+    },
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 4.248354688286781,
+          "validation": {
+            "loss": 3.8300520181655884,
+            "active_f1": 0.37417556897352533,
+            "non_silent_accuracy": 0.30342749529190205,
+            "pred_silence_ratio": 0.8320515950520834,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 4028,
+            "false_positive": 4227,
+            "false_negative": 9247,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 3.8300520181655884,
+        "active_f1": 0.37417556897352533,
+        "non_silent_accuracy": 0.30342749529190205,
+        "pred_silence_ratio": 0.8320515950520834,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 4028,
+        "false_positive": 4227,
+        "false_negative": 9247,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 3.8300520181655884,
+        "active_f1": 0.37417556897352533,
+        "non_silent_accuracy": 0.30342749529190205,
+        "pred_silence_ratio": 0.8320515950520834,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 4028,
+        "false_positive": 4227,
+        "false_negative": 9247,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\TruncatedFrequencyUNet\\best_checkpoint.pt",
+      "best_sha256": "bf16f6fe905516360c7b9fef56c98b654c6d7b2c53de711de33a8b6d0e564019",
+      "last_sha256": "bf16f6fe905516360c7b9fef56c98b654c6d7b2c53de711de33a8b6d0e564019",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.0642539999098517,
+          "training": 33.08923670009244,
+          "validation": 3.0113000000128523,
+          "export": 1.8639299999922514
+        },
+        "peak_ram": 1676517376,
+        "peak_vram": 184736256
+      },
+      "model": "TruncatedFrequencyUNet"
+    },
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.327316053211689,
+          "validation": {
+            "loss": 1.2746197171509266,
+            "active_f1": 0.681279285512123,
+            "non_silent_accuracy": 0.815969868173258,
+            "pred_silence_ratio": 0.6231282552083334,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 10832,
+            "false_positive": 7692,
+            "false_negative": 2443,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 1.2746197171509266,
+        "active_f1": 0.681279285512123,
+        "non_silent_accuracy": 0.815969868173258,
+        "pred_silence_ratio": 0.6231282552083334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10832,
+        "false_positive": 7692,
+        "false_negative": 2443,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 1.2746197171509266,
+        "active_f1": 0.681279285512123,
+        "non_silent_accuracy": 0.815969868173258,
+        "pred_silence_ratio": 0.6231282552083334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10832,
+        "false_positive": 7692,
+        "false_negative": 2443,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\AdditiveFrequencyEncoder\\best_checkpoint.pt",
+      "best_sha256": "bba7047f036b5953bf1e8687753e7f8b6b3dcce9cc1f7b6cf120965b52fab960",
+      "last_sha256": "bba7047f036b5953bf1e8687753e7f8b6b3dcce9cc1f7b6cf120965b52fab960",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.18748270004289225,
+          "training": 35.19219820003491,
+          "validation": 3.2565598000073805,
+          "export": 1.895780399965588
+        },
+        "peak_ram": 1735782400,
+        "peak_vram": 321436160
+      },
+      "model": "AdditiveFrequencyEncoder"
+    },
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.505926016252488,
+          "validation": {
+            "loss": 1.2217027768492699,
+            "active_f1": 0.6825894103415119,
+            "non_silent_accuracy": 0.8288512241054614,
+            "pred_silence_ratio": 0.6141764322916666,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 11003,
+            "false_positive": 7961,
+            "false_negative": 2272,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 1.2217027768492699,
+        "active_f1": 0.6825894103415119,
+        "non_silent_accuracy": 0.8288512241054614,
+        "pred_silence_ratio": 0.6141764322916666,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 11003,
+        "false_positive": 7961,
+        "false_negative": 2272,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 1.2217027768492699,
+        "active_f1": 0.6825894103415119,
+        "non_silent_accuracy": 0.8288512241054614,
+        "pred_silence_ratio": 0.6141764322916666,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 11003,
+        "false_positive": 7961,
+        "false_negative": 2272,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\FrequencyUNetPlusPlus\\best_checkpoint.pt",
+      "best_sha256": "e6569e6b8ebdbcae319c5645232ab799992e1767e58c33131416c6754a78d05c",
+      "last_sha256": "e6569e6b8ebdbcae319c5645232ab799992e1767e58c33131416c6754a78d05c",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.2502310000709258,
+          "training": 42.27916799997911,
+          "validation": 3.910738600010518,
+          "export": 2.018741699983366
+        },
+        "peak_ram": 1728770048,
+        "peak_vram": 663316480
+      },
+      "model": "FrequencyUNetPlusPlus"
+    },
+    {
+      "complete": true,
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.7445463091135025,
+          "validation": {
+            "loss": 1.3761759772896767,
+            "active_f1": 0.66094982693567,
+            "non_silent_accuracy": 0.7983427495291902,
+            "pred_silence_ratio": 0.6176350911458334,
+            "ref_silence_ratio": 0.72991943359375,
+            "true_positive": 10598,
+            "false_positive": 8196,
+            "false_negative": 2677,
+            "examples": 8192
+          }
+        }
+      ],
+      "last_step": 128,
+      "best_epoch": 1,
+      "best": {
+        "loss": 1.3761759772896767,
+        "active_f1": 0.66094982693567,
+        "non_silent_accuracy": 0.7983427495291902,
+        "pred_silence_ratio": 0.6176350911458334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10598,
+        "false_positive": 8196,
+        "false_negative": 2677,
+        "examples": 8192
+      },
+      "last": {
+        "loss": 1.3761759772896767,
+        "active_f1": 0.66094982693567,
+        "non_silent_accuracy": 0.7983427495291902,
+        "pred_silence_ratio": 0.6176350911458334,
+        "ref_silence_ratio": 0.72991943359375,
+        "true_positive": 10598,
+        "false_positive": 8196,
+        "false_negative": 2677,
+        "examples": 8192
+      },
+      "signatures": {
+        "train": "34b00ea4a3eb8d71256a20b1163c90b44a54313ed2fcb535efaa5da53578ccc3",
+        "val": "6553f6ecfb742f21592a92caa63f765c286b1dd27038b4446b55bd54d9d1398a"
+      },
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\guitarset_cv_pilot\\fold00\\FrequencyLinkNet\\best_checkpoint.pt",
+      "best_sha256": "b26b6d76a75f2d897da038c241d960ef7f9c611d5ee5cc7a0dfe877612e83c25",
+      "last_sha256": "b26b6d76a75f2d897da038c241d960ef7f9c611d5ee5cc7a0dfe877612e83c25",
+      "runtime": {
+        "phases": {
+          "checkpoint": 0.2448320999974385,
+          "training": 42.325740200001746,
+          "validation": 3.2861769999726675,
+          "export": 1.6963357999920845
+        },
+        "peak_ram": 1745575936,
+        "peak_vram": 473446912
+      },
+      "model": "FrequencyLinkNet"
+    }
+  ],
+  "forecast_seconds": 135733.73124472875,
+  "used_gpu_seconds": 1824.4180000001215,
+  "fits_budget": false
+}

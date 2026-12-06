@@ -1,0 +1,115 @@
+{
+  "accepted": 357,
+  "rejected": 3,
+  "frames": 680553,
+  "performers": {
+    "00": 59,
+    "01": 60,
+    "02": 60,
+    "03": 60,
+    "04": 58,
+    "05": 60
+  },
+  "compositions": 30,
+  "compositions_shared_across_performers": 30,
+  "styles": {
+    "comp": 178,
+    "solo": 179
+  },
+  "duration_seconds": 10885.474988662123,
+  "precision_records": 150,
+  "quarantine": [
+    {
+      "signature": {
+        "audio": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\00_SS2-88-F_solo_mic.wav",
+          "size": 3848140,
+          "mtime_ns": 1792002849007957700
+        },
+        "annotation": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\00_SS2-88-F_solo.jams",
+          "size": 1367883,
+          "mtime_ns": 1792002839391554700
+        },
+        "config": {
+          "sample_rate": 16000,
+          "n_fft": 2048,
+          "hop_length": 256,
+          "n_mels": 256
+        },
+        "converter": "2c53add7416426c6c23726ec53c887ad382a35acf42bb7aeec2f6a9a87f25b0a"
+      },
+      "audio_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\00_SS2-88-F_solo_mic.wav",
+      "annotation_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\00_SS2-88-F_solo.jams",
+      "performer_id": "00",
+      "composition_id": "SS2-88-F",
+      "performance_style": "solo",
+      "duration_seconds": 43.62920634920635,
+      "accepted": false,
+      "reason": "Conflicting frets on string 0"
+    },
+    {
+      "signature": {
+        "audio": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\04_BN3-154-E_comp_mic.wav",
+          "size": 2199046,
+          "mtime_ns": 1792002850125736300
+        },
+        "annotation": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\04_BN3-154-E_comp.jams",
+          "size": 1261090,
+          "mtime_ns": 1792002837990241700
+        },
+        "config": {
+          "sample_rate": 16000,
+          "n_fft": 2048,
+          "hop_length": 256,
+          "n_mels": 256
+        },
+        "converter": "2c53add7416426c6c23726ec53c887ad382a35acf42bb7aeec2f6a9a87f25b0a"
+      },
+      "audio_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\04_BN3-154-E_comp_mic.wav",
+      "annotation_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\04_BN3-154-E_comp.jams",
+      "performer_id": "04",
+      "composition_id": "BN3-154-E",
+      "performance_style": "comp",
+      "duration_seconds": 24.93199546485261,
+      "accepted": false,
+      "reason": "Known annotation timing shift; quarantined without correction"
+    },
+    {
+      "signature": {
+        "audio": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\04_Jazz1-200-B_comp_mic.wav",
+          "size": 1270124,
+          "mtime_ns": 1792002849143467300
+        },
+        "annotation": {
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\04_Jazz1-200-B_comp.jams",
+          "size": 884142,
+          "mtime_ns": 1792002839375097200
+        },
+        "config": {
+          "sample_rate": 16000,
+          "n_fft": 2048,
+          "hop_length": 256,
+          "n_mels": 256
+        },
+        "converter": "2c53add7416426c6c23726ec53c887ad382a35acf42bb7aeec2f6a9a87f25b0a"
+      },
+      "audio_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\mic\\04_Jazz1-200-B_comp_mic.wav",
+      "annotation_path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\source\\annotation\\04_Jazz1-200-B_comp.jams",
+      "performer_id": "04",
+      "composition_id": "Jazz1-200-B",
+      "performance_style": "comp",
+      "duration_seconds": 14.4,
+      "accepted": false,
+      "reason": "Known annotation timing shift; quarantined without correction"
+    }
+  ],
+  "splits_assigned": false,
+  "evaluated": false,
+  "trained": false,
+  "exact_file_duplicates": [],
+  "semantic_exact_duplicates": []
+}

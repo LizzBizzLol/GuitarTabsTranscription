@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-10-16T07:59:56.074392+05:00",
+  "sources": {
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015\\comparison.json": "2b68f90d534be6e26b4e03035bd8e6fa42ebee586efcc29a7405d277092a5bcc",
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015\\report.json": "0b58223745fb0347e37ac36e67cfd29dcac85ae465d09d9942f9257973aa6c78",
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015\\audit.json": "376a04f53b6bd8f1377f3eb6179d0283f834b9803b72b9e1958768f4d84bcb5a",
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015\\pdf_checks.json": "a1f842b316bf14a831e4d55c01878477595ebadd584d86ad7671a05167e1d036",
+    "D:\\DATA\\GuitarTabsTranscription\\guitarset\\evaluations\\guitarset_dev_architectures_lr0003_seed42_20261015\\report.json": "2d224bea71289bab6047a5aa86861312c4af1777ee2200f4a9ebc567ea222c0b"
+  },
+  "figures": {
+    "new_models_curves.png": "comparison.json models[].history",
+    "six_model_per_string.png": "Original experiment per_string.json, best checkpoints"
+  },
+  "original_experiment": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015",
+  "test_used": false,
+  "training_launched": false
+}

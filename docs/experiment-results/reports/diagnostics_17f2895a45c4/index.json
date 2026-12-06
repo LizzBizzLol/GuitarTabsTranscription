@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "path": "loaders.png",
+      "description": "Пять загрузчиков: одинаковые примеры, batch 256, FP32; без времени подготовки и инициализации."
+    },
+    {
+      "path": "batch_amp_speed.png",
+      "description": "Скорость режимов. Размер батча и AMP меняют математический режим; это не рейтинг качества."
+    },
+    {
+      "path": "loading_compute.png",
+      "description": "Время получения батчей и вычислений в полном измеряемом проходе."
+    },
+    {
+      "path": "diagnostic_step_loss.png",
+      "description": "Реальные loss каждого измеренного шага packed/FP32/batch256, после прогрева."
+    },
+    {
+      "path": "pilot_TabCNNBaseline.png",
+      "description": "Короткий пилот; одна эпоха является одной точкой, отсутствующие точки не выдуманы."
+    },
+    {
+      "path": "pilot_features_TabCNNBaseline.png",
+      "description": "Один и тот же звучащий Val-кадр; веса короткого пилота. Карты не доказывают распознавание тоник/обертонов."
+    },
+    {
+      "path": "pilot_FullFrequencyUNet.png",
+      "description": "Короткий пилот; одна эпоха является одной точкой, отсутствующие точки не выдуманы."
+    },
+    {
+      "path": "pilot_features_FullFrequencyUNet.png",
+      "description": "Один и тот же звучащий Val-кадр; веса короткого пилота. Карты не доказывают распознавание тоник/обертонов."
+    },
+    {
+      "path": "pilot_TruncatedFrequencyUNet.png",
+      "description": "Короткий пилот; одна эпоха является одной точкой, отсутствующие точки не выдуманы."
+    },
+    {
+      "path": "pilot_features_TruncatedFrequencyUNet.png",
+      "description": "Один и тот же звучащий Val-кадр; веса короткого пилота. Карты не доказывают распознавание тоник/обертонов."
+    },
+    {
+      "path": "pilot_AdditiveFrequencyEncoder.png",
+      "description": "Короткий пилот; одна эпоха является одной точкой, отсутствующие точки не выдуманы."
+    },
+    {
+      "path": "pilot_features_AdditiveFrequencyEncoder.png",
+      "description": "Один и тот же звучащий Val-кадр; веса короткого пилота. Карты не доказывают распознавание тоник/обертонов."
+    }
+  ],
+  "sources": [
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\benchmark_result.json",
+      "size": 178696,
+      "mtime_ns": 1791750799212566500
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\profile_result.json",
+      "size": 54417,
+      "mtime_ns": 1791735903079612000
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\pilot_result.json",
+      "size": 2397,
+      "mtime_ns": 1791735903054957400
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\pilot\\TabCNNBaseline\\lespaul_clean_both\\batch_256_trial_1791735492669149100\\last_checkpoint.pt",
+      "size": 31098652,
+      "mtime_ns": 1791735586575748900
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\pilot\\FullFrequencyUNet\\lespaul_clean_both\\batch_256_trial_1791735492669149100\\last_checkpoint.pt",
+      "size": 17987898,
+      "mtime_ns": 1791735691262813800
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\pilot\\TruncatedFrequencyUNet\\lespaul_clean_both\\batch_256_trial_1791735492669149100\\last_checkpoint.pt",
+      "size": 3782556,
+      "mtime_ns": 1791735794130686900
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\pilot\\AdditiveFrequencyEncoder\\lespaul_clean_both\\batch_256_trial_1791735492669149100\\last_checkpoint.pt",
+      "size": 32816316,
+      "mtime_ns": 1791735893674819000
+    }
+  ],
+  "example": {
+    "audio_path": "D:\\DATA\\SynthTab_Full\\current_chunk\\electric_clean\\lespaul_clean_both\\3 Doors Down - Kryptonite (4) - gp4__1 - Electric Jazz Guitar__midi\\lespaul_clean_both_nonoise_stereo.flac",
+    "labels_path": "D:\\DATA\\GuitarTabsTranscription\\chunks\\lespaul_clean_both\\labels\\b30706b4082155ac0be14beb5c61aa21f30f9db064f43f83768713d1a46ef1de.pt",
+    "group_id": "3 Doors Down - Kryptonite (4) - gp4",
+    "split": "val",
+    "frame": 38
+  },
+  "notes": [],
+  "report": "REPORT.md"
+}

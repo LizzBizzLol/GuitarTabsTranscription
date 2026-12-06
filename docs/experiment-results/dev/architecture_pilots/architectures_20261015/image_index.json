@@ -1,0 +1,78 @@
+[
+  {
+    "title": "U-Net++ и LinkNet: Dev-пилоты",
+    "text": [
+      "Две 1D-адаптации по закреплённым спецификациям, не точные реплики исходных 2D-моделей.",
+      "Короткий Dev-пилот: 32768 Train и 8192 Val кадров; один проход, seed42, Adam LR=0.0003, WD=0, FP32, batch256, context1. Строгая детерминированность.",
+      "Свежие веса. Проверены остановка после первого сохранённого шага, resume и восстановление завершённого бюджета. Пилотные веса не переносить в основной опыт.",
+      "SynthTab Test и GuitarSet не использованы. Основное обучение не запускалось. Один короткий проход не задаёт окончательный рейтинг моделей.",
+      "FrequencyUNetPlusPlus: 2,054,620 параметров; Train loss=1.9840; Val loss=2.4928; active F1=0.4350.",
+      "Init 1.56 с; Train 39.83 с; Val 2.46 с; checkpoint 12.27 с; экспорт 4.98 с. Скорость 822.7 кадров/с. RAM 1.35 ГиБ; Torch VRAM 633 МиБ.",
+      "FrequencyLinkNet: 2,278,204 параметров; Train loss=2.3847; Val loss=2.4822; active F1=0.4124.",
+      "Init 0.06 с; Train 38.51 с; Val 1.62 с; checkpoint 10.95 с; экспорт 5.11 с. Скорость 851.0 кадров/с. RAM 1.45 ГиБ; Torch VRAM 452 МиБ."
+    ],
+    "images": []
+  },
+  {
+    "title": "Скорость и реальные шаговые loss",
+    "text": [
+      "Датасеты и сверка: 95.91 с. Охват групп Train/Val: 132/17.",
+      "Ниже предварительная экстраполяция пяти эпох на полный Dev. Train и Val указаны отдельно; checkpoint, инициализация и экспорт не включены. Маленькая выборка и резидентность кэша отличаются; срок не гарантирован.",
+      "FrequencyUNetPlusPlus: Train 2.65 ч; Val 0.08 ч.",
+      "FrequencyLinkNet: Train 2.57 ч; Val 0.05 ч.",
+      "Прежний пилот 1791825566421807200: те же индексы кадров, но LR=0.001 вместо 0.0003; прямой рейтинг F1 некорректен. Четыре прежние модели, batch256.",
+      "Источники чисел: report.json; batch_*/<модель>/result.json, runtime.json, step_loss.jsonl и artifacts/curves.json. Отсутствующие точки не восстановлены."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\step_loss_comparison.png"
+    ]
+  },
+  {
+    "title": "FrequencyUNetPlusPlus: активации, эпоха 0",
+    "text": [
+      "Один и тот же закреплённый звучащий Val-пример для обеих моделей. Первый и глубокий уровни; отдельные шкалы.",
+      "Кадр 171; группа Bowie, David - The Prettiest Star - gp4.",
+      "Это активации модели, не доказанные детекторы тоник или обертонов. Остальные закреплённые примеры сохранены в artifacts.",
+      "Источник: batch_256/FrequencyUNetPlusPlus/artifacts/maps_epoch_000_sample_00.pt"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\FrequencyUNetPlusPlus_features_epoch_0.png"
+    ]
+  },
+  {
+    "title": "FrequencyUNetPlusPlus: активации, эпоха 1",
+    "text": [
+      "Один и тот же закреплённый звучащий Val-пример для обеих моделей. Первый и глубокий уровни; отдельные шкалы.",
+      "Кадр 171; группа Bowie, David - The Prettiest Star - gp4.",
+      "Это активации модели, не доказанные детекторы тоник или обертонов. Остальные закреплённые примеры сохранены в artifacts.",
+      "Источник: batch_256/FrequencyUNetPlusPlus/artifacts/maps_epoch_001_sample_00.pt"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\FrequencyUNetPlusPlus_features_epoch_1.png"
+    ]
+  },
+  {
+    "title": "FrequencyLinkNet: активации, эпоха 0",
+    "text": [
+      "Один и тот же закреплённый звучащий Val-пример для обеих моделей. Первый и глубокий уровни; отдельные шкалы.",
+      "Кадр 171; группа Bowie, David - The Prettiest Star - gp4.",
+      "Это активации модели, не доказанные детекторы тоник или обертонов. Остальные закреплённые примеры сохранены в artifacts.",
+      "Источник: batch_256/FrequencyLinkNet/artifacts/maps_epoch_000_sample_00.pt"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\FrequencyLinkNet_features_epoch_0.png"
+    ]
+  },
+  {
+    "title": "FrequencyLinkNet: активации, эпоха 1",
+    "text": [
+      "Один и тот же закреплённый звучащий Val-пример для обеих моделей. Первый и глубокий уровни; отдельные шкалы.",
+      "Кадр 171; группа Bowie, David - The Prettiest Star - gp4.",
+      "Это активации модели, не доказанные детекторы тоник или обертонов. Остальные закреплённые примеры сохранены в artifacts.",
+      "Источник: batch_256/FrequencyLinkNet/artifacts/maps_epoch_001_sample_00.pt"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\FrequencyLinkNet_features_epoch_1.png"
+    ]
+  }
+]

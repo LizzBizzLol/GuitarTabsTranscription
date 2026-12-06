@@ -1,0 +1,154 @@
+{
+  "mechanical_pass": true,
+  "pages": 24,
+  "min_text_points": 11.0,
+  "pdf_sha256": "12de411ce343b5b9c88f0823092925877295e516e77ee02419122cca9a62a312",
+  "visual_qa_complete": true,
+  "review_method": "Assistant viewed every Poppler PNG after the last content revision",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-1.png",
+      "sha256": "75b89e2f3ad51df15ee036d550212959acd29d5cd90b758a7d722c94e4144ea6",
+      "visually_reviewed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-2.png",
+      "sha256": "7d9599e5012560dfa0c92e009a851148e3ffc8a9e02fe63a623e2293001e5656",
+      "visually_reviewed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-3.png",
+      "sha256": "c631a0bc3d12a2aa127ba8dbf415160b4cf34940c6af0aaaa8cd860996d812d5",
+      "visually_reviewed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-4.png",
+      "sha256": "cdd015dbe066af95fd94edf47aec2a04a4ff761454b73f064d78d7f283b82d01",
+      "visually_reviewed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-5.png",
+      "sha256": "1383b9ca915cba1c0e9fc17e1dff89a1ad6e1c0664f8cb7a0c009fe705c52579",
+      "visually_reviewed": true
+    },
+    {
+      "page": 6,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-6.png",
+      "sha256": "d1162754c4176a3e9c558dd284272dac5251ad668250898aab762a8abf614dbb",
+      "visually_reviewed": true
+    },
+    {
+      "page": 7,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-7.png",
+      "sha256": "17b21c2469b2850237dbfd3056bcadf277f5e810d74b904fdea8450ad6fd1bb9",
+      "visually_reviewed": true
+    },
+    {
+      "page": 8,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-8.png",
+      "sha256": "b574ef5cc4e41a6e77b5b9b1ab04986f7b4c6d8d3dc7a8cfc05e06360d09ddac",
+      "visually_reviewed": true
+    },
+    {
+      "page": 9,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-9.png",
+      "sha256": "d6abb94ebbb5e4a9ade140017cf62bb8de6268a0c2e0bdded3e56e69d74703d5",
+      "visually_reviewed": true
+    },
+    {
+      "page": 10,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-10.png",
+      "sha256": "af2e9f981f1d7357018a7e6c798bd9d51d5b9a3220ce0cc9c2ec80ac5de91b7a",
+      "visually_reviewed": true
+    },
+    {
+      "page": 11,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-11.png",
+      "sha256": "03c1b5737a796578cd998300cdfe988e515d6d84aa78a3ab86702d07589e9780",
+      "visually_reviewed": true
+    },
+    {
+      "page": 12,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-12.png",
+      "sha256": "fb36a0852e24ba4af83e5bf4e4358da4a9cabba570584d9d767413049f6924f0",
+      "visually_reviewed": true
+    },
+    {
+      "page": 13,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-13.png",
+      "sha256": "4ef34e25ca88dd7f1c19d1ec38ed22a0e851fe7fbd297fa650300b1ae7dc137d",
+      "visually_reviewed": true
+    },
+    {
+      "page": 14,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-14.png",
+      "sha256": "41ba8bc6f7b66f637d992f35579c2123d4e478349372f921586e1f9324e0abee",
+      "visually_reviewed": true
+    },
+    {
+      "page": 15,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-15.png",
+      "sha256": "bb7bf0e5b919329fd5a24f388a22377b47fc413348fff353a22d0b7875e4c6e6",
+      "visually_reviewed": true
+    },
+    {
+      "page": 16,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-16.png",
+      "sha256": "1c05f199f933335b39469d12cdab0a14f95c3c411c098d3f55c8162148bf53ff",
+      "visually_reviewed": true
+    },
+    {
+      "page": 17,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-17.png",
+      "sha256": "a6b04e6d63fbb23839db96cd4ef8fdc0677cb3a0d350098081ba72b42b6337dc",
+      "visually_reviewed": true
+    },
+    {
+      "page": 18,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-18.png",
+      "sha256": "006993b405d1caa15a17d3b93da6f9c1af1adadb9aea3cbedb24113f3514f633",
+      "visually_reviewed": true
+    },
+    {
+      "page": 19,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-19.png",
+      "sha256": "fd80e1d1e3df805a199b58643e726d201bcce771222896cf701df050190d87d7",
+      "visually_reviewed": true
+    },
+    {
+      "page": 20,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-20.png",
+      "sha256": "135a0cb67c2b02e7b356ecfbb0373d612adbbff15020a793bd0e9b7c2cb0ab5b",
+      "visually_reviewed": true
+    },
+    {
+      "page": 21,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-21.png",
+      "sha256": "8caf76fc6ac84fbd67ac28f13e3cc05e76e71eb20696de8918f3a2ad4ba44a39",
+      "visually_reviewed": true
+    },
+    {
+      "page": 22,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-22.png",
+      "sha256": "457c19be8b01430d2a5ac2c8ce89c79242a7ac14e4a87969afcb67a23b0e1eca",
+      "visually_reviewed": true
+    },
+    {
+      "page": 23,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-23.png",
+      "sha256": "5e43122e116cef880f087555fd5e0092b0642775c7c0893da16dd7d86bbb9aa9",
+      "visually_reviewed": true
+    },
+    {
+      "page": 24,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_mamba_width_scales_20261129_run_v2\\final_report_v1\\pages\\page-24.png",
+      "sha256": "aef02e264e16ce112d2865da22ab9edc6f7877337fb6845d6ae07cd87d7efe9d",
+      "visually_reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "report": "report.json",
+  "figures": [
+    "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\dev_final_evaluate\\metrics_00.png",
+    "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\dev_final_evaluate\\metrics_06.png",
+    "D:\\DATA\\GuitarTabsTranscription\\weekly\\real_audio_20261018\\dev_final_evaluate\\metrics_12.png"
+  ],
+  "preview": "pdf_preview",
+  "pdf": "REPORT.pdf",
+  "checkpoint_sources": "parent identity.json or frozen_outer_checkpoints.json",
+  "visual_review_pending": true
+}

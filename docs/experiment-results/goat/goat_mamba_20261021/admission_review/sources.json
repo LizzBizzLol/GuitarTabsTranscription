@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\config.json",
+      "sha256": "cfc1cfd06e894bb961bb11bcbfbb02ed26756aeb4504a0637a25df4a1ac4044e"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\tools\\admission_report.py",
+      "sha256": "6259e4f59dab1538cf090e9fcb9b3db172856bfd9eb8ba00ae1e4d60b8f9caa9"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\registration.json",
+      "sha256": "6c474f0b7f1208d14bee9c352a6611b56fa37b76e86a207585aa52746a68f5d7"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\archive_identity.json",
+      "sha256": "05d7a8de137f2740edf3a85f7ff280efa1ca96d291102137414de14a8d005523"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\archive_verified.json",
+      "sha256": "ce55630e03d3505cd4aa722dca2b8299f960d0ffb0dee5787ca5874b57e51dca"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\annotation_audit.json",
+      "sha256": "4d7dfe3fdaef950f7e8ea2248815bfdf1da02fe1da0923b644a0d2f06ca1b47f"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\data_admission.json",
+      "sha256": "875fb9c7e955ae7ab4d50784767905d0121cf94ff8dee52f48e48d4bbfb77925"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\audio_verified.json",
+      "sha256": "b22a28975634a03a98171028f133224a2d0b0cc7ce5109f9b09ac2f782e547e0"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\admission_review\\evidence.json",
+      "sha256": "e3d42b9d07c026ff00f7bfe2f4ccd6583bb6352156757824355da9f95a8524ca"
+    }
+  ]
+}

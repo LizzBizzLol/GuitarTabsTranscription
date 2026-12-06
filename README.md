@@ -1,5 +1,7 @@
 # GuitarTabsTranscription
 
+[Experiment reports and training logs](docs/experiment-results/README.md)
+
 ## Dev Preparation And Laboratory Artifacts
 
 Run `./start_process.ps1 -Task dev` to download the official SynthTab Dev ZIP,

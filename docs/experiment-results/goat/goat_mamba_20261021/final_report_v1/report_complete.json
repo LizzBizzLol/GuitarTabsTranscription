@@ -1,0 +1,43 @@
+{
+  "report_complete": true,
+  "scientific_audit_passed": true,
+  "pdf_qa_complete": true,
+  "fits": 22,
+  "base_fits": 3,
+  "head_fits": 19,
+  "test_comparisons": 15,
+  "test_receipts": 270,
+  "gpu_used_seconds": 175254.57938370027,
+  "gpu_limit_hours": 72,
+  "no_further_experiments": true,
+  "outputs": {
+    "audit.json": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\audit.json",
+      "sha256": "dac6be223dc5611e457831beeb275ccf8399977dd6773befc162ecaca2751f63"
+    },
+    "report_data.json": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\report_data.json",
+      "sha256": "b1ff41398a89d2f58ce27c3960ab7194879dbed642fe32cf2c8e1005c60acbac"
+    },
+    "sources.json": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\sources.json",
+      "sha256": "89f1f2057aa25c2fb7f889ed47cc8ca8444de57e77343adb8eb1a8bb7bc1a518"
+    },
+    "GOAT_Masked_Final_Report.pdf": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\GOAT_Masked_Final_Report.pdf",
+      "sha256": "18746062fc1ce896645df0ae7bef44e6c77f79dce198719a4d3bf7361bcbb542"
+    },
+    "GOAT_Masked_Final_Report.md": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\GOAT_Masked_Final_Report.md",
+      "sha256": "1f57d326b978d030bbc55ba8bb80821e341b469aeb9fc63c427ed709c6e89220"
+    },
+    "pdf_checks.json": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pdf_checks.json",
+      "sha256": "52b5457afb3bb4233f71adc883f7c4f21427b144615215d5b56e27bcc91f934e"
+    },
+    "primary_pairs.json": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\primary_pairs.json",
+      "sha256": "3c001937b6cb6517e42b23d94bfe4154d97c34d4221b6cf667e961651261bc43"
+    }
+  }
+}

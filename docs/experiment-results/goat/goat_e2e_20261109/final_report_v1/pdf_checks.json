@@ -1,0 +1,208 @@
+{
+  "mechanical_pass": true,
+  "pages": 33,
+  "min_text_points": 11.0,
+  "pdf_sha256": "4ea7eaa41c9fbe9db8af32d90f78615ed75d93d4a3f9747c2ccea666ad8de3b4",
+  "visual_qa_complete": true,
+  "review_method": "Assistant viewed every Poppler PNG after the last content revision",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-1.png",
+      "sha256": "2c5172ee245a064df8069b85ea570ebf19dcd98a7ae2bea9ae43eebe7aa7905a",
+      "visually_reviewed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-2.png",
+      "sha256": "f134e9de47e0aaf28c39ae3efd7a5506a2e4971d73cbb01edf01497a7f95b919",
+      "visually_reviewed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-3.png",
+      "sha256": "fe0e991128a6836d13a7b46a83755497ba3f4b69afface51f7fcf85b9a91bab8",
+      "visually_reviewed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-4.png",
+      "sha256": "bd70b0158af019c5a3d885664b17973db7464ee9ddd3883bf15dc6b6da6f090a",
+      "visually_reviewed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-5.png",
+      "sha256": "370d730c921be944a660ffdccb7d68ac7af104a66e317ba3cff1e7ed82362cf0",
+      "visually_reviewed": true
+    },
+    {
+      "page": 6,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-6.png",
+      "sha256": "5f94e29bf9acbc85ae7110878978741a171ba382a898bc789f5482ef215a810c",
+      "visually_reviewed": true
+    },
+    {
+      "page": 7,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-7.png",
+      "sha256": "0e7f82280e0253691be811569883ace6e5869b8b6475a1f0a815a2420e54a766",
+      "visually_reviewed": true
+    },
+    {
+      "page": 8,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-8.png",
+      "sha256": "28b6245e0e70cb002d75cfa08e6816a0c521df3de09f5667d9ce3492158aef2d",
+      "visually_reviewed": true
+    },
+    {
+      "page": 9,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-9.png",
+      "sha256": "f8afaeb8de8de13de22c4b6b6c2048a3eff5e3c53cdcd4233d29c7256ff65727",
+      "visually_reviewed": true
+    },
+    {
+      "page": 10,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-10.png",
+      "sha256": "f83ce7a839b2ed3109dc2893c8955dee8919ff91a024cc0c43f5ef60978fdade",
+      "visually_reviewed": true
+    },
+    {
+      "page": 11,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-11.png",
+      "sha256": "3dd883fa987f1e32ddacf32d56e3de5ecc7c4925a0a5e86cfbcbe11cb4b80f36",
+      "visually_reviewed": true
+    },
+    {
+      "page": 12,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-12.png",
+      "sha256": "ab14cb8dad9f7a346e012d95a1aaaedb79d95aa6c4cd3471863c932f76a394ad",
+      "visually_reviewed": true
+    },
+    {
+      "page": 13,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-13.png",
+      "sha256": "98cb14ba3b5f50e3e7ac7bc7d9de4db76592ed556366238162992f58eaa02a36",
+      "visually_reviewed": true
+    },
+    {
+      "page": 14,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-14.png",
+      "sha256": "7fc94186aadaab19ef45b1d580c1878a0f9ede4d0f570eefffd285223b118156",
+      "visually_reviewed": true
+    },
+    {
+      "page": 15,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-15.png",
+      "sha256": "35cc6df78802f58e8a6af2da87982f2b63c2ebeb0c9b4d267484c46430301377",
+      "visually_reviewed": true
+    },
+    {
+      "page": 16,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-16.png",
+      "sha256": "6705a224fbd775299388e1b61965bf3b5d84a5de5825e336845710d7e047c2dd",
+      "visually_reviewed": true
+    },
+    {
+      "page": 17,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-17.png",
+      "sha256": "abccc85d8ca518a2d5ce057cbbde99fba851f7f9de30debdf773bab7f0c80614",
+      "visually_reviewed": true
+    },
+    {
+      "page": 18,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-18.png",
+      "sha256": "4954cac47b8851479b8ce11dce252a6e6d16f2b334248528ffc7857e0cdaeb96",
+      "visually_reviewed": true
+    },
+    {
+      "page": 19,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-19.png",
+      "sha256": "15c90b68e0aad5b4df219ed45d22122ca9e46bc5168ffaeedbb7363353978ae3",
+      "visually_reviewed": true
+    },
+    {
+      "page": 20,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-20.png",
+      "sha256": "0425e17b6726613b2617e3bb29acefae4d6a37b7af0fe035f918afda5c37eaaf",
+      "visually_reviewed": true
+    },
+    {
+      "page": 21,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-21.png",
+      "sha256": "6da66102a4f48d2a0ea99645c4a8c54d87445e9c8f7d03cbae27e6fc77d894b6",
+      "visually_reviewed": true
+    },
+    {
+      "page": 22,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-22.png",
+      "sha256": "041ee6c9b99f8058627821347a4c7abd5a5f0da0ad18e67ca77934947728b241",
+      "visually_reviewed": true
+    },
+    {
+      "page": 23,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-23.png",
+      "sha256": "c64eab7757148a13600701efd7e3ff1ff0cb2fa0e87afdc3aeda3d255892879f",
+      "visually_reviewed": true
+    },
+    {
+      "page": 24,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-24.png",
+      "sha256": "a2920157d4a81978b237cc83b50e28751632ca0234912652a49c150ae2040a5f",
+      "visually_reviewed": true
+    },
+    {
+      "page": 25,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-25.png",
+      "sha256": "273e5cfbe1cf09ca87f319b17ee6c4288fb81c1bc63b97ea9658ec90a56e72e2",
+      "visually_reviewed": true
+    },
+    {
+      "page": 26,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-26.png",
+      "sha256": "c328d6e713402ef8275b4bef1ae43f62242e15cb7fc1c0c88d26f50cef5d6c58",
+      "visually_reviewed": true
+    },
+    {
+      "page": 27,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-27.png",
+      "sha256": "146019aee448e790853b28426214861e20cf2da8a50f4e3e96bbdf873553287c",
+      "visually_reviewed": true
+    },
+    {
+      "page": 28,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-28.png",
+      "sha256": "fb23993686c1496fb56bf4bf515b8be9c19e126f5e06a73922ed2c44fbb74c24",
+      "visually_reviewed": true
+    },
+    {
+      "page": 29,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-29.png",
+      "sha256": "6e162a75514ddb1ea53eaea9b18c856e5dafd70e72aea2e410c3473ffdf415fa",
+      "visually_reviewed": true
+    },
+    {
+      "page": 30,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-30.png",
+      "sha256": "b32bebc64c9835e555a7bd821acfbad6a3ab6168522c04d358bc19c461743948",
+      "visually_reviewed": true
+    },
+    {
+      "page": 31,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-31.png",
+      "sha256": "ee2880d1b5a3104e003ac85cf4b725258d8dab7babbc0641b65d421838a5092b",
+      "visually_reviewed": true
+    },
+    {
+      "page": 32,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-32.png",
+      "sha256": "d75732263d0bb1f322485163cc119491afc931ad55e86b2308ea1418024131f9",
+      "visually_reviewed": true
+    },
+    {
+      "page": 33,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\pages\\page-33.png",
+      "sha256": "1e0f393f2cad24dcdc3e6ddb30737b3591077362d2fa4cb40615b3dddfaa1409",
+      "visually_reviewed": true
+    }
+  ]
+}

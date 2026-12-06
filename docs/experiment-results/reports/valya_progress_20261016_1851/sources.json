@@ -1,0 +1,61 @@
+{
+  "captured_at": "2026-10-16T18:52:18+05:00",
+  "sources": [
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_architectures_lr0003_seed42_20261015\\comparison.json",
+      "sha256": "2b68f90d534be6e26b4e03035bd8e6fa42ebee586efcc29a7405d277092a5bcc"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\report.json",
+      "sha256": "2da34224eb8200c2f3a63d72197c7fb0be8f8f3f9e6391693f0db1f02b183f68"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\monitors\\dev_seed_replicates\\all\\status.json",
+      "sha256": "0141f75f40e7d1c39a7bbdc4cc7fe08e1aa527ef1a5652ae5f0bc97a9fcb6e75"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\TabCNNBaseline\\result.json",
+      "sha256": "eab51e25aece13590f3657184308217ed9c15ee0bc7e421104f6c4d353d8e451"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\FullFrequencyUNet\\result.json",
+      "sha256": "dc6c7ea243ab0c66ff57a455d435a1b85ad435de2c411aa62eb5267d7d6caa75"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\TruncatedFrequencyUNet\\result.json",
+      "sha256": "b2dfc6ae12d8de671c41b93b7a331e6c2c73cdd8bc02628b007ce1a350f7d6a8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\AdditiveFrequencyEncoder\\result.json",
+      "sha256": "098cfb1a8fef6618837bfb78ee4da898fdadd35893bcee89f79c2c597c34f4e7"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\FrequencyUNetPlusPlus\\result.json",
+      "sha256": "a860456bdd250fc6cad0d0556335b8f26d1a3ee4a6293c29594f8943d0bb91de"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed43\\FrequencyLinkNet\\result.json",
+      "sha256": "5f6aca5533ffec6e625e79f67bcc913105e4291ce4c4a1e600569a4b24a1078f"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed44\\TabCNNBaseline\\result.json",
+      "sha256": "a40251cb9dd74fab553b533e8844d673e94eb41f19eeeae49f9a66d291ba463e"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed44\\FullFrequencyUNet\\result.json",
+      "sha256": "2c1609c6f6983439794c743489ea4adb2efddc3eb9e563c65a80240c980d368a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_seeds43_44_20261016\\seed44\\TruncatedFrequencyUNet\\result.json",
+      "sha256": "f6caec6200d1c6f1c0ab28c19935a70549587246e0bcdf33fc89b63f5f111513"
+    }
+  ],
+  "figures": {
+    "matched_seed42_43.png": "snapshot.json seed42 and completed_report best.active_f1",
+    "seed43_validation_curves.png": "snapshot.json completed_report seed43 history"
+  },
+  "snapshot": "snapshot.json",
+  "pdf": "REPORT.pdf",
+  "test_used": false,
+  "partial": true
+}

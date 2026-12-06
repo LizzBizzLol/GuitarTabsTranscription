@@ -1,0 +1,3306 @@
+{
+  "items": [
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\AdditiveFrequencyEncoder_best.json",
+      "sha256": "87dc69d4b0cdd1e28234cbff01fe8a6b13474448d68303f798a0bcbbc0b7e720",
+      "bytes": 2313975,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\AdditiveFrequencyEncoder_best.receipt.json",
+      "sha256": "888b72ed9355bc0060537162610c27484d39c3f71948ccbc8ea9be6cc85b3200",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\AdditiveFrequencyEncoder_last.json",
+      "sha256": "fae6efe3773d18d75bf9d3da7c6fad5b05a9994eacc7876f77e7f15556e266a2",
+      "bytes": 2187401,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\AdditiveFrequencyEncoder_last.receipt.json",
+      "sha256": "0c6f2343f3e57186bfb74e3b6761cc653959f753618eec9197081feaa5ee5e00",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\Diagnostics_Valya.pdf",
+      "sha256": "73da03b64c593b8a38190fa4d98538759cd451f83e0b6679693ec19bf37908f4",
+      "bytes": 2723318,
+      "type": "pdf",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\frames.json",
+      "sha256": "f73241d8bb955d12347f32be528d0992f76f14d252f4d547b0a5207007e2513e",
+      "bytes": 339110,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\frames.receipt.json",
+      "sha256": "f5e97c9c3215158083e5f6c118eb08bbe279051ba9d064e15f0a4e32d5c2a00e",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\FullFrequencyUNet_best.json",
+      "sha256": "221f752ad4a40cf43fd029a7028ef5f3934ac674e10a0f5afbf90fe2ca10a370",
+      "bytes": 1333582,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\FullFrequencyUNet_best.receipt.json",
+      "sha256": "08cb48da465fa85b7fe6d8580255ac36529d480b209066c474786d31b0e2ffaf",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\FullFrequencyUNet_last.json",
+      "sha256": "6a764d39a5e93db0e3cb8215fdb508a375c1526624d79910b7e56454b0c2a44e",
+      "bytes": 1270304,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\FullFrequencyUNet_last.receipt.json",
+      "sha256": "384423bfa963af18e48f0b254e5f801675c19f72ad6bc206ee20046e83fffcc6",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\identity.json",
+      "sha256": "5faad5153a71c0be122f2f63db52d5bc965bcaec95f829663497a4e559a7058c",
+      "bytes": 186745,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json",
+      "sha256": "c69f0384a143b2b984a510a7122533bb3f3e487edf30f4e104be9adf713c232b",
+      "bytes": 15514,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_confusion.png",
+      "sha256": "5968d2397c53f8d935f221a2924df138d737aae2e262dbb23fe31bbf611f3a6e",
+      "bytes": 52417,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_features_0.png",
+      "sha256": "d1d9395d0948ffba3b9ae708eb4e66e1d966d9c3f4968315b5e98fa3eea1e899",
+      "bytes": 195461,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_features_1.png",
+      "sha256": "832aba2b905aa835d2eb64f86a95c988c2314b78b4153c9bd3316e1ecff0a4c3",
+      "bytes": 198263,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_features_2.png",
+      "sha256": "8dc956339855cb75b160a64266230b091d41371f2c635ddccc3f81c143c95d8d",
+      "bytes": 194628,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_occlusion_0.png",
+      "sha256": "df24d5d8417744f9c74934cfd7e531a5da13755089c592718cdb54c07e9ef696",
+      "bytes": 29354,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_occlusion_1.png",
+      "sha256": "7be902ab2bd542ed2b4f705ba8f7a19da39e43b1f1eb7fd82988e92375d492ab",
+      "bytes": 28865,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_occlusion_2.png",
+      "sha256": "8951cca0e48006127516d90cd0011da230ae33507587a91e55b1de28b63a5375",
+      "bytes": 29724,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_tab_0.png",
+      "sha256": "0282cd2c3cfe61dce26d3a3a5f17ca0ed30aee9f390718abef6fdc1080d1f808",
+      "bytes": 70175,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_tab_1.png",
+      "sha256": "27676c8c17ebbc93fa34b07daf094ebcc345adbcd9901db041c93a3ab0b85aa3",
+      "bytes": 70011,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_best_tab_2.png",
+      "sha256": "6fb1f735e16cbf56d794f3bb37295451aa40419c5ef5a7582bbae20199f25bac",
+      "bytes": 71833,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_confusion.png",
+      "sha256": "de49a2e0543ac0844da761687a06ee074cabcf5736aece5de32c3c56a01c79ba",
+      "bytes": 52097,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_features_0.png",
+      "sha256": "212d960c28211b4a3d2f18753308efd56eb16d98b7db86c012689076731524ed",
+      "bytes": 172654,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_features_1.png",
+      "sha256": "a3844c14eb3f5c5a523eae28f679b80048df2d7d696a3a48aed14d812900dfc3",
+      "bytes": 191537,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_features_2.png",
+      "sha256": "dca976af6ff1ab406a33eaa91296e5fd74a858f3163fc4a5cc218d32cb854f6e",
+      "bytes": 184832,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_occlusion_0.png",
+      "sha256": "8993a93d7c3daceafeace338d0323876fef23ada587e0e4bbf67d0e6dfe0757d",
+      "bytes": 28317,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_occlusion_1.png",
+      "sha256": "e799f57ba3fccbe6b8e79e60566a398505b628910db2dd2c41761ed15368ae34",
+      "bytes": 28231,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_occlusion_2.png",
+      "sha256": "7fc564d4c3789dbd414f888be8359673bf510d666fff6d8e4b6674bfd2a5c588",
+      "bytes": 29265,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_tab_0.png",
+      "sha256": "fba6e85000d93ca4f89a11dc2c4d72bfde2e87ca172daa444386ed941e3506ea",
+      "bytes": 71124,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_tab_1.png",
+      "sha256": "9d16b6e854df421f0adb821799a4673fdf01bd1b3ab6bc19a1b90805f5d69bf7",
+      "bytes": 71343,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\AdditiveFrequencyEncoder_last_tab_2.png",
+      "sha256": "c9a80cfd1380acb181a3dc6ace2a8034059bec51de86a1b92ad4f35c987bf162",
+      "bytes": 73184,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\frame_0.png",
+      "sha256": "6136bed46e19369ceaa61ec82d4b16066031e91fe2ba8b5115b078603d3f6647",
+      "bytes": 163215,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\frame_1.png",
+      "sha256": "ad42e083e16ffb9c603bfc723c62fbbdd5c4e1812c202d0bebe1d26c071c77b6",
+      "bytes": 172259,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\frame_2.png",
+      "sha256": "9035e1a0eac61d52c22a79b7f4f79b851a35dd7e11472f26929eacc5cd0f84ca",
+      "bytes": 170483,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_confusion.png",
+      "sha256": "19a568a49275a82b982fe21e9e324f7f6066cc32c8d20708868cd609425b3bab",
+      "bytes": 52408,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_features_0.png",
+      "sha256": "d72dc6b6bb52660aa88f0bafc394d709863ad4dc06d261791ca697e30eb4c530",
+      "bytes": 272843,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_features_1.png",
+      "sha256": "cad8d9a7d0a5e03e94ce8d8d23d4cf7ae2e0d9faffa1b83232160b93a35e0338",
+      "bytes": 254583,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_features_2.png",
+      "sha256": "cc52c7f55105455b284dd34162f01e197552867c04cd71818087a26cf12e6679",
+      "bytes": 244426,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_occlusion_0.png",
+      "sha256": "377c1cc05267d9277bc2cd9929b4c4bcac7ba9e6dd8e703079df773d0ae97a94",
+      "bytes": 28058,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_occlusion_1.png",
+      "sha256": "4f7a8bb96d15bf1f7ac01729edf1c7c2442f3b8a0f6817bad8897b5284f9d767",
+      "bytes": 31277,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_occlusion_2.png",
+      "sha256": "6e9b4354f19046f02bebf8e8db76d11facf9a06e1108e6b3c2d7ac60cf97ffaa",
+      "bytes": 31288,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_tab_0.png",
+      "sha256": "21fb3e3d9d9d480c4766f2e5d6f50f0b26af022c3c58c6de2927805da09faebe",
+      "bytes": 70380,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_tab_1.png",
+      "sha256": "626c88f9eee7d852f9cea99e6d7df4c05d521a9962275d84d6726d5ed8d46243",
+      "bytes": 65548,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_best_tab_2.png",
+      "sha256": "39fe2e7df608f06a096fa5259afb354eebc1c507e8a5dfdce04cae2195b06cb9",
+      "bytes": 72241,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_confusion.png",
+      "sha256": "ebf98488ae5f23183442539dbf09cc138cc0f270deccb60583108febfb7b0ef6",
+      "bytes": 52196,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_features_0.png",
+      "sha256": "3decaa500b30822865c1165f9836cef4e646d5d32e97a03e54d8e1c953e0815c",
+      "bytes": 255084,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_features_1.png",
+      "sha256": "fd298ba12a556b15539884836e28a939e324f6231ea9f36f17ce4b4757274fb3",
+      "bytes": 256260,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_features_2.png",
+      "sha256": "39a78644ea607ccf909c633472834aa36529454972e000073146074ea413b898",
+      "bytes": 239284,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_occlusion_0.png",
+      "sha256": "803396d4968e0594fddee5831d84a6875a051bdd694ab4db857208171383f4c1",
+      "bytes": 28023,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_occlusion_1.png",
+      "sha256": "56305cf87fbb0dc8725ae92c5d9450d96cda919da74b1d96147efb1b7bb49100",
+      "bytes": 29216,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_occlusion_2.png",
+      "sha256": "aa58a42f0ff5f45fbfa741aa8072e2099b7b2183b43841f71719a67631f4b1cc",
+      "bytes": 28066,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_tab_0.png",
+      "sha256": "35f65818c11570151c35d0a4e50696a13e4ed8d56fb2834a9eca05025e354267",
+      "bytes": 70594,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_tab_1.png",
+      "sha256": "6d6dd25cbb787542e9f94e2125eb5201342ec2380109799b06ae2dc8c097b6f2",
+      "bytes": 68757,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\FullFrequencyUNet_last_tab_2.png",
+      "sha256": "5b1e02ef19240def62bd6c054eda9a18d1eb78408218ef7de5afdc81393ebd3e",
+      "bytes": 72103,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_confusion.png",
+      "sha256": "59feb6282738417344732868ad34252c1ae59f70964a8a14bfef8712e74129be",
+      "bytes": 52684,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_features_0.png",
+      "sha256": "403aaee05b9a2594d92f331f255b84f95b4afa7a5f9fc774b9b7a266ea922a64",
+      "bytes": 241889,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_features_1.png",
+      "sha256": "380998443b9e96d2d36d9a952e3d39745138ef74082cafb425088bc48e3ecfe1",
+      "bytes": 200394,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_features_2.png",
+      "sha256": "b83ddfe3bf586520cce3033bcbc419cf4484e5f9d4d7a38e30fe2bbffcc66f7c",
+      "bytes": 209291,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_occlusion_0.png",
+      "sha256": "a569363de0195c02fd5532abc0b6d196983d0a6ac6f7f4791000641f73960a1d",
+      "bytes": 28000,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_occlusion_1.png",
+      "sha256": "862feef5c916bfeaea2669d997b8497198abab463e642f5e298b60d0bf277895",
+      "bytes": 28891,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_occlusion_2.png",
+      "sha256": "85034a4559be55751476a6195ae083c640f9699c4dbc9a1d71ee159b8fd3c686",
+      "bytes": 28820,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_tab_0.png",
+      "sha256": "1c8f32f580e36c4374749856362bd0d861cf3a0787d55abfdb02b80cc5319de7",
+      "bytes": 69253,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_tab_1.png",
+      "sha256": "dc274e72ff4618bcc74b6a3c400e59d02ab71c70032b0126e8e08606decddb6a",
+      "bytes": 71053,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_best_tab_2.png",
+      "sha256": "5d7cbf677aabee7913260955ca8a1aae2e90aedffa1eabd9abe3e0de03271001",
+      "bytes": 70107,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_confusion.png",
+      "sha256": "489cb10031ec8a5bdbd3887f032bb98909ff7aa686f5835141a7f12a65f71fdc",
+      "bytes": 52454,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_features_0.png",
+      "sha256": "fe9240beba649fe2756a7e4e378f8e797bb7db40901ef6d4960b9081c6dbe5c6",
+      "bytes": 190619,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_features_1.png",
+      "sha256": "c5d7c7670271d75dddbb84268ffb22a6f4e48417bd0fe091ba0a396c6424f276",
+      "bytes": 159523,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_features_2.png",
+      "sha256": "c1d3101ec6f8bd7c1cddeb093f613b99f9372fa82b23af07f1636f8ba7988ce8",
+      "bytes": 161101,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_occlusion_0.png",
+      "sha256": "720e4fd3afd0539abb00357fd4aca5fb7cb0a39c56dee0fe5af36a9be9c9bce3",
+      "bytes": 29756,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_occlusion_1.png",
+      "sha256": "f469508b077b7301bdbc98f96f04ed3d953e26290b29f61502631baec9b90c38",
+      "bytes": 31187,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_occlusion_2.png",
+      "sha256": "9eae180de7f498ecab71ee6d87ce2f5893a9c2acecf7d38f4855c264e1db4f1c",
+      "bytes": 28078,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_tab_0.png",
+      "sha256": "315bc55ce10b02f575cfc1681283bee254edbd83a534f909aa6900a4693cd204",
+      "bytes": 71173,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_tab_1.png",
+      "sha256": "a89c44cdb9ac54388e84dedd1fa2c83190872b2ab189877cbcc63087d5494efc",
+      "bytes": 70010,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TabCNNBaseline_last_tab_2.png",
+      "sha256": "84ca9492651e7f9c14c2b1e448a8de9fd9f81ce8a7d7568ce5d9d2073931b3de",
+      "bytes": 72482,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\train_val_frets.png",
+      "sha256": "d9b6b10d9cea08162ac8a600448fe61e65630a793822e3775e201c9da218ad82",
+      "bytes": 54648,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_confusion.png",
+      "sha256": "0bcace24984242b3d5c2e12723ad15ecce4437bb0e27792c87fe6598a8c253c6",
+      "bytes": 53181,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_features_0.png",
+      "sha256": "6613ca306c72f814ffd47e5a27eba22ab702e5a1fc9111de9574c113b08f78eb",
+      "bytes": 268757,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_features_1.png",
+      "sha256": "8ae7863bcec0eeb4ec646e746c060bdfa505f41d7e94ab7519a85b77ba880d3b",
+      "bytes": 229120,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_features_2.png",
+      "sha256": "cac68fa672a292b8303b744e55ed884d87fb26044059854b7acee2b9703870b8",
+      "bytes": 225497,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_occlusion_0.png",
+      "sha256": "4021c1f8ae72db964af6fe4dafe9f3f16a208d4301bd963cef4c9a882a68018f",
+      "bytes": 28953,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_occlusion_1.png",
+      "sha256": "0e2aade2bfea99cf160bb59ec7f6e045110ff5951e6fa9369b2b2c3231d48797",
+      "bytes": 28939,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_occlusion_2.png",
+      "sha256": "d3c37575bf2d41df5f559c93a8ed5247815185e4098ed2a5a5034da026c0b05a",
+      "bytes": 28873,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_tab_0.png",
+      "sha256": "e8a0b6e8432a19e913937521283ba98c2aeb32c9e7b38d8a6d189a10d336d15a",
+      "bytes": 71557,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_tab_1.png",
+      "sha256": "5b78da0107a6a7df803430fcf8390e17196766cb0fa5503dba03e95531a6fc5c",
+      "bytes": 72052,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_best_tab_2.png",
+      "sha256": "ec068eae17b29b405942ff082f056a6043f85819de099350abe364ee002f7608",
+      "bytes": 71829,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_confusion.png",
+      "sha256": "d13b1d4767b912da71860044884acd719e54b8701a1e0c4e8c98bdbf70be6421",
+      "bytes": 52614,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_features_0.png",
+      "sha256": "9f4670a9af9e4acd0f344a34706c6ce301837482e3d15634e76277c1b163f647",
+      "bytes": 233122,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_features_1.png",
+      "sha256": "e41a20f8b590366bea52aa0b8c2c3aa10262a13c918a7d195c02326221806376",
+      "bytes": 201665,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_features_2.png",
+      "sha256": "54629a7b235dd2ce865091aae9cd5b06f0a8ab838f6dc9e5c0d7ca3079fa2c7b",
+      "bytes": 196805,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_occlusion_0.png",
+      "sha256": "80041737e1addba64f2befa0d059ec13b8029706e55a13855c9b63fce7ed91a1",
+      "bytes": 29027,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_occlusion_1.png",
+      "sha256": "d5b3b5bea45d12f09a6da2c857c1ffda913d8b42ab87382d3ff7921ba988fe1f",
+      "bytes": 27926,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_occlusion_2.png",
+      "sha256": "0ac04f4f86148ae0f0f07fc50cfef558c3beb95cd5411ce4b6918423651e4e41",
+      "bytes": 28110,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_tab_0.png",
+      "sha256": "4afad23bafe9b4559d1388a26f93355720d0b1f6dbe6282c34c968f2640610b9",
+      "bytes": 67248,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_tab_1.png",
+      "sha256": "69b95b4a4a38a5dc09d9ea18bdeff409b9b236dc6246dfc91a9c1d8e24d316fd",
+      "bytes": 66108,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\images\\TruncatedFrequencyUNet_last_tab_2.png",
+      "sha256": "7df8a6e0e5bed97664854de840fef854dbf7733974ab53bcd807f21ebf15447e",
+      "bytes": 74991,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\INDEX.md",
+      "sha256": "c84821583ee6ec20849faed08d95a2620299a63f2af5ec500e52d58bb6f918c7",
+      "bytes": 11292,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\result.json",
+      "sha256": "192a44b6f987b3673b05835d5c8d1fb8fde38027da2fca656f298649adbb5bba",
+      "bytes": 986,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\source_audit.json",
+      "sha256": "15364f4824cd5226ed7ae7a281f9a0e7bae1710eb17510b7223927e063b9358e",
+      "bytes": 142246,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\source_audit.receipt.json",
+      "sha256": "3dce4d9f89f767c73110008e86f5d4d39465fc6128a3ea4a3d1dc93f92ad829d",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\sources.json",
+      "sha256": "0f87c12f51eae0c55e240e311fccca109a81b3b9f8057da880dc1fc191e9c0db",
+      "bytes": 2891,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TabCNNBaseline_best.json",
+      "sha256": "617c8d0d14dc517ef153477712ffa5de1a4ebafd7743ddcfd979bb84eb47d611",
+      "bytes": 1651354,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TabCNNBaseline_best.receipt.json",
+      "sha256": "859033bd495645faec7861fdc7d620976d5d25cbcb9654bbeaf4b8952b208240",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TabCNNBaseline_last.json",
+      "sha256": "3b0c615cc141e04409c057419e148ce33a6c738045af0984b41b57dc86f223ae",
+      "bytes": 1583077,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TabCNNBaseline_last.receipt.json",
+      "sha256": "a5989ca56efd40fe39abe2bf520ef6d2a2e3e70f85300c79aa2182165d02b94d",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TruncatedFrequencyUNet_best.json",
+      "sha256": "3e4db251c85a23bf074462369058cec1ead69d31c58c6b5164cb0dda413eddc3",
+      "bytes": 1270822,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TruncatedFrequencyUNet_best.receipt.json",
+      "sha256": "9b01e7b6e302386c9516a2333914aeeb2ff688e7507c6c9e233242fe5d7d4b57",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TruncatedFrequencyUNet_last.json",
+      "sha256": "ef5608ce9102ae46298bdb7257b40868eb0bfe58bcab1d7c6c5fd1236b5ddaf8",
+      "bytes": 1193807,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\TruncatedFrequencyUNet_last.receipt.json",
+      "sha256": "a5a387174d4f6125b523ed1c9b879c71ad8b6124348c5995b35230bfe4aa2940",
+      "bytes": 82,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\AdditiveFrequencyEncoder_false.wav",
+      "sha256": "095762c78d0414970c4895a45c1c09878db0c834aeee996256062e9740bf3412",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\AdditiveFrequencyEncoder_missed.wav",
+      "sha256": "7e0c27a80b30b9a107471cd306210b994772b379680a4465cf55196599e5e36e",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\AdditiveFrequencyEncoder_selection.json",
+      "sha256": "816c6697cdbac02a4ebf3be0aa7a9ab2728991b30f28b27b1968eba15d3d228b",
+      "bytes": 139,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\AdditiveFrequencyEncoder_wrong.wav",
+      "sha256": "37e8c09f75a54357e8f5f3ce0852b780675572f9eb0eb3fb928bbacfa2a259cb",
+      "bytes": 44144,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_00.png",
+      "sha256": "75fab579df8a34885d70fa2afe68130f8f311abcaffe5e86a534286e658a2beb",
+      "bytes": 135400,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_01.png",
+      "sha256": "c585b5a0c93ba6314b74eb7c03a6d7ae70e6b57ad25b96f091a2b2d975a8639a",
+      "bytes": 142957,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_02.png",
+      "sha256": "0e729bcf4792e7bdcef59477942eb68d77171e523a115b957f3c02867a365afe",
+      "bytes": 148656,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_03.png",
+      "sha256": "75fab579df8a34885d70fa2afe68130f8f311abcaffe5e86a534286e658a2beb",
+      "bytes": 135400,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_04.png",
+      "sha256": "a5a3b94b06d93a883b13feea7dbb87e67c6095af95e59c0fa2f3ca58c16ac155",
+      "bytes": 131033,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_05.png",
+      "sha256": "7909e4d4b485527cf22a3bea78f29c1c005c91047b5e9ddcc7c6e953781cab08",
+      "bytes": 183373,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_06.png",
+      "sha256": "75fab579df8a34885d70fa2afe68130f8f311abcaffe5e86a534286e658a2beb",
+      "bytes": 135400,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_07.png",
+      "sha256": "b6ee2d22b0ecf766044d76803cb965b13179cf885a34298bbe16e013aa987aad",
+      "bytes": 130622,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_08.png",
+      "sha256": "6d5aa1949df459656eb6255e5e0d5aa670db98e9131c4b641a5419e58a2a813a",
+      "bytes": 138929,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_09.png",
+      "sha256": "75fab579df8a34885d70fa2afe68130f8f311abcaffe5e86a534286e658a2beb",
+      "bytes": 135400,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_10.png",
+      "sha256": "b6ee2d22b0ecf766044d76803cb965b13179cf885a34298bbe16e013aa987aad",
+      "bytes": 130622,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_11.png",
+      "sha256": "b7b09a4edb1b71606e00eedb348adff40c1500c6ea297b43072b5aa3cd697b69",
+      "bytes": 141594,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_12.png",
+      "sha256": "75fab579df8a34885d70fa2afe68130f8f311abcaffe5e86a534286e658a2beb",
+      "bytes": 135400,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_13.png",
+      "sha256": "b6ee2d22b0ecf766044d76803cb965b13179cf885a34298bbe16e013aa987aad",
+      "bytes": 130622,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_14.png",
+      "sha256": "9047988154ac9101feda3b28fbcc17c032f3ccd6926c9073be9a93537e9049aa",
+      "bytes": 182380,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\examples.json",
+      "sha256": "2ee040d7e4512a995c9803d390dd7bcab6ebaae22478d1210a1b0329a152346f",
+      "bytes": 7048426,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\fixed_0.wav",
+      "sha256": "7e0c27a80b30b9a107471cd306210b994772b379680a4465cf55196599e5e36e",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\fixed_1.wav",
+      "sha256": "ff7fb48c0753ecf50d4b6d8775b7fc4eae8df136a68e7a8ee68db69fb14be7d0",
+      "bytes": 41852,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\fixed_2.wav",
+      "sha256": "02ed89bab17eaf47030b333fc847adfcc0114700296d518ef8454d6fdcdeb888",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\FullFrequencyUNet_false.wav",
+      "sha256": "095762c78d0414970c4895a45c1c09878db0c834aeee996256062e9740bf3412",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\FullFrequencyUNet_missed.wav",
+      "sha256": "7e0c27a80b30b9a107471cd306210b994772b379680a4465cf55196599e5e36e",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\FullFrequencyUNet_selection.json",
+      "sha256": "23c084c58aa84637670fbe71c0c3f1d5cf7c09ec447d612e110c4a793f15d66e",
+      "bytes": 118,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\FullFrequencyUNet_wrong.wav",
+      "sha256": "f54d1b48524e115557924269c1f7aa3d77f92d5e739ea9047d12905b9962304f",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\identity.json",
+      "sha256": "aa90443736f4ed4c2b1010deb45119a7bcbb5333cd7db500549e4aa095bd163b",
+      "bytes": 729,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json",
+      "sha256": "8d4821de4c73a33184a29b302600e332389dcdd7a37bc0207fc6df225ece02ca",
+      "bytes": 18186,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\listen.html",
+      "sha256": "47fa313c01864ff6975362438dae1e274305672be67d6f63b31d9011acfb2c8b",
+      "bytes": 10239,
+      "type": "html",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\pdf_checks.json",
+      "sha256": "67c6fb217925e1045522b8718f3e21c41b0944f9de148797862d20b8945af250",
+      "bytes": 146,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_00.png",
+      "sha256": "ae57674c590ddbde17a691942bc7622d940d08f50960a41037982af7f4fb974a",
+      "bytes": 80177,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_01.png",
+      "sha256": "1b90da3a7b45d554bc8bb7ee4e25764aee7183f5348f82bf3bb961a1235a9e8e",
+      "bytes": 76220,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_02.png",
+      "sha256": "f92cbd8e8e01a45a34bc5be473f0b8de35945da057b9e11a6fc66b3bfba5f36a",
+      "bytes": 80472,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_03.png",
+      "sha256": "ae57674c590ddbde17a691942bc7622d940d08f50960a41037982af7f4fb974a",
+      "bytes": 80177,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_04.png",
+      "sha256": "d0cd8eaa46d3eccc79693176f60dffbe683bccba0f092fda82bd200fcb7a6323",
+      "bytes": 80193,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_05.png",
+      "sha256": "0adb57e3cf254230f709ee29642dad83a22bd2f2c6b55a9b4e98f971fedccbe4",
+      "bytes": 80273,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_06.png",
+      "sha256": "ab54b0ea120ac00d49291a9c7002363e22c267eb5aaeb28ba487b06264c015cf",
+      "bytes": 80163,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_07.png",
+      "sha256": "dc6cb91fa3c7f40e866716afc8b025f54f82c1475f1fdf384342c98d7b6d8844",
+      "bytes": 80166,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_08.png",
+      "sha256": "55790bf7dd518cdad742de14ba32e930d60f09b12dbbee602bb9e84b6653c1c2",
+      "bytes": 80169,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_09.png",
+      "sha256": "dc9ba66618a8796647f5ab087c2b58fce4dd277355b3ece715d7020216937ed2",
+      "bytes": 80357,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_10.png",
+      "sha256": "c10aee0d93777db1fe8bc5b55b90a3b6ac366ffe762e8c922ef85318240cb1bd",
+      "bytes": 80358,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_11.png",
+      "sha256": "7a90787d1963413d47f4aa5c78c8138f58dd6eb57f39de6c9040e7ae94ecc9c0",
+      "bytes": 80416,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_12.png",
+      "sha256": "577c2636db64c64de8b99da96b62ff27c7f19fe64edeba0c48f051245556a309",
+      "bytes": 80235,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_13.png",
+      "sha256": "bde534676f4079f45a4b022c5d71531e2e8114b75ef84710f979e2fcb90be176",
+      "bytes": 80234,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_14.png",
+      "sha256": "4ab8bc55d48991616121a02b302b7ac9beaea247fb7f70ffa6782f5bb306de0b",
+      "bytes": 80240,
+      "type": "png",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\REPORT.pdf",
+      "sha256": "fc876209d29e9b080905ef7a599c7b4564ce8abcaeff952c7765b7f3d7bf9b06",
+      "bytes": 3220599,
+      "type": "pdf",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\result.json",
+      "sha256": "8c383ff849230f4ae38c005c3c214d7c47407f5e1601f1929f21a3f1ce41a182",
+      "bytes": 956,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TabCNNBaseline_false.wav",
+      "sha256": "d2c382d996d62366b4b523bebecbb57109744321170fbed2436642c344d18ad3",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TabCNNBaseline_missed.wav",
+      "sha256": "7e0c27a80b30b9a107471cd306210b994772b379680a4465cf55196599e5e36e",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TabCNNBaseline_selection.json",
+      "sha256": "1edc40aca48c2fe33c74589c9b3d8a55097defd73a0b6ae6e9a4b4cc50d7d8e6",
+      "bytes": 109,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TabCNNBaseline_wrong.wav",
+      "sha256": "ed71254422fe3d00aaee7c1fdd053987daa23c2234929e4a5e407d18deeb6c75",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TruncatedFrequencyUNet_false.wav",
+      "sha256": "095762c78d0414970c4895a45c1c09878db0c834aeee996256062e9740bf3412",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TruncatedFrequencyUNet_missed.wav",
+      "sha256": "7e0c27a80b30b9a107471cd306210b994772b379680a4465cf55196599e5e36e",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TruncatedFrequencyUNet_selection.json",
+      "sha256": "67cf960491491ea5a288380680a354a80a1165827ec9b1ba139edab9e64738cb",
+      "bytes": 133,
+      "type": "json",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\TruncatedFrequencyUNet_wrong.wav",
+      "sha256": "41100e250f0b708896ebf414cc21aaf1a7fab2a0db8a478d78ba018069d1e5d2",
+      "bytes": 44146,
+      "type": "wav",
+      "description": "Аудио/ошибки",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\curves.json",
+      "sha256": "4f11fb448c682f0c2fa19c0316be3e9226b90919ebf9e0156a86507cd0f2fc5b",
+      "bytes": 2744,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\example_00.json",
+      "sha256": "855fb3e02b9b51dadb078d166ff481254713d9083c026c10cd344b85bbe30e80",
+      "bytes": 603,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\example_01.json",
+      "sha256": "a6047972cd64dc563799478013f97710a868914e1b3a9575ccc0a70e6b628ac9",
+      "bytes": 581,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\example_02.json",
+      "sha256": "64254738fda15eb6474bf2e9be04f37059a6e3c483faa7c50005a93ef9ce73af",
+      "bytes": 577,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_000_sample_00.png",
+      "sha256": "83a6d8b2535f807f56e26d49f2e7d0483d75c85c9ad7d3b3f34f838fd331ec77",
+      "bytes": 163907,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_000_sample_01.png",
+      "sha256": "37c465e86d55955aafb6a88a6d2f5b153e62432859b38e1921c909a19870a004",
+      "bytes": 159615,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_000_sample_02.png",
+      "sha256": "f4b741f4125b9e1805ea303eefb8795c4046166d667ecdd7dc9c25299676f784",
+      "bytes": 158071,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_001_sample_00.png",
+      "sha256": "1e6c91e743adc3116c8ff5b7b3c9f4f938456ff6a6e73667321e21ee6756c56f",
+      "bytes": 151286,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_001_sample_01.png",
+      "sha256": "4f784cf0244e68b054228ac2fbd3b4fcb0e2b5be5cf15ad868a82ac4b1cc84e8",
+      "bytes": 149062,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_001_sample_02.png",
+      "sha256": "de898bad3733f86a42447649ff6c262eabac299706fdc914d226689d1bc4343a",
+      "bytes": 148222,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_002_sample_00.png",
+      "sha256": "764efb40fab703dc2e7e53d850eac3e65db1eb0c3b067e9c64e80e5f2f56f98e",
+      "bytes": 148644,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_002_sample_01.png",
+      "sha256": "b0c3717bc59f30a9e33c77e116ac8b4af219e38359fe84fc3c30e3e4427ae20c",
+      "bytes": 142694,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_002_sample_02.png",
+      "sha256": "33053e50919dd5de269f6eb9204229581bdd9f3a2940e28972632c5211e5a7c0",
+      "bytes": 141560,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_003_sample_00.png",
+      "sha256": "43e80402fa33db19b22cd497191ce5440faeefb27b637709ba6f0461144f0c33",
+      "bytes": 143175,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_003_sample_01.png",
+      "sha256": "d3f07168495de9fb2daabc6165348bef15d486e5b1878b23f5fa4efa452a1cae",
+      "bytes": 141459,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_003_sample_02.png",
+      "sha256": "7528e49b44a476707735e524f985965d75250c0cf6c9a4f202f2c017dd606b91",
+      "bytes": 140127,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_004_sample_00.png",
+      "sha256": "65ec8dc2d95f7c656e489a0a0f3a2ca05cd1dbdc0defd8f54fd2e83e278751c5",
+      "bytes": 140807,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_004_sample_01.png",
+      "sha256": "eac95d3cc14f8840378b0943267ff389219624e4e9f093d195ec8d46bae2b4d0",
+      "bytes": 136871,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_004_sample_02.png",
+      "sha256": "f88bd8d775c66c1cfdc9bed249bc1f725b0362e7942a951d120dd7694c74577e",
+      "bytes": 138404,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_005_sample_00.png",
+      "sha256": "a749882846e868ad7b2266504e517ad823dced61c350539a4ff52f903fab0bdd",
+      "bytes": 140091,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_005_sample_01.png",
+      "sha256": "3418355b691be9865ab632a4050b72120e024da47105be96084d339b4b4a5711",
+      "bytes": 138005,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\features_epoch_005_sample_02.png",
+      "sha256": "41b75f592f284879b0f151be54e78fe314b48d54240d441051c375e17d8a8893",
+      "bytes": 136370,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\learning_curves.png",
+      "sha256": "1c86c7d2181f5c9a30d038851b663ef2d3b0bae5b60583c09062d5a0f19c895e",
+      "bytes": 45473,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\artifacts\\step_loss.png",
+      "sha256": "99ac5050a1b74655b9263e4f548584cd84a6c5bdafe926817bb96b2afaa48c45",
+      "bytes": 49398,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\model_comparison.png",
+      "sha256": "914f03c0de5f2bb9c8b16d2f8eae1a613799a83ec26a99ba5cdb6d5df23b9c5d",
+      "bytes": 79821,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\result.json",
+      "sha256": "a1e775017804a526dff01fd905abb25f8837a7aaa87b308544f63932f4687d00",
+      "bytes": 3638,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\AdditiveFrequencyEncoder\\runtime.json",
+      "sha256": "912d1f22441c45be9706413f7e6d967875aacee110ba67ad10447d14f209a105",
+      "bytes": 276,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\experiment.json",
+      "sha256": "e5e3a76357875e92d0f17ad39ee2155786e7691dcab8cd5c6cf409f1a1ed791a",
+      "bytes": 2661,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\curves.json",
+      "sha256": "acd8e60b418dca0a82481b95aed9e8de48575727d3dc99fcdf23c7f8786b668a",
+      "bytes": 2742,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\example_00.json",
+      "sha256": "761ce066102d1ee0e11d0e22910e7149faead8cd8ca9e747feeb3e9bfba5fc1f",
+      "bytes": 596,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\example_01.json",
+      "sha256": "db46052b03d5265ea226007b9dbe25c4285ee7cbef9be96f594bb810b063d3a0",
+      "bytes": 574,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\example_02.json",
+      "sha256": "d6ab4c6959947798338a94379f5e7c89c2e848e7d3a7f318f0af3f539a0d03bb",
+      "bytes": 570,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_000_sample_00.png",
+      "sha256": "dec6fcdb03ff27c0775e029fd254f9f94480df5aae865a73ee318b4a72612648",
+      "bytes": 124255,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_000_sample_01.png",
+      "sha256": "0bac1b3d85d73f4bd19841d172cfa430b20ea74d80b8acba004bf075ab31953a",
+      "bytes": 123749,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_000_sample_02.png",
+      "sha256": "f1650102f6e7dd19fef3a7f6eef4ff6079f8e23b60d04755060d36c8cd623508",
+      "bytes": 122294,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_001_sample_00.png",
+      "sha256": "bfbe684b44156d99285443c31433b5e27fa59217f6a382cbf36d2d629bb0d5c7",
+      "bytes": 131942,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_001_sample_01.png",
+      "sha256": "76a44d82e1191aec23b39880e2558c88384849dbc8b9619ce0f576552a30a59c",
+      "bytes": 133874,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_001_sample_02.png",
+      "sha256": "21bf37f364cdd56ba8b2291dd61583c68427c89ed68d9a8d7cc010bfa0a18402",
+      "bytes": 133770,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_002_sample_00.png",
+      "sha256": "8bb010bdbaab9edbc0e07c9576378d1ef1eda4cd74682a79579c458a3ed40bb6",
+      "bytes": 131457,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_002_sample_01.png",
+      "sha256": "4f8141af4ae7f0802f360d36db60e37fd4ba8a598fbb09b84a409f4b65125238",
+      "bytes": 130317,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_002_sample_02.png",
+      "sha256": "10163a619ac88f188b52167cdba13033bc995ef023e1498788085ce6cfe26445",
+      "bytes": 131111,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_003_sample_00.png",
+      "sha256": "abc23110364af81976d50309df3dbd66796b5dfbf2363151392e767aca2561a9",
+      "bytes": 130669,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_003_sample_01.png",
+      "sha256": "278b27ec0468988e25f81cceaab39665d75bd3d354b0aa8f17544abac757d044",
+      "bytes": 130052,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_003_sample_02.png",
+      "sha256": "ce756782c7edb30ac0e465e2077e7d3d61cba2dc4ad888ee0b8436982145513c",
+      "bytes": 131273,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_004_sample_00.png",
+      "sha256": "37da986438ce44836da37473d2e110b273b78dd258ff6e02936a5800fd30ec82",
+      "bytes": 130227,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_004_sample_01.png",
+      "sha256": "85d759f096148a2c701b1c4c471505d3dc2161eac2b36441042738d846d50f70",
+      "bytes": 129347,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_004_sample_02.png",
+      "sha256": "2598e4281cd69b2e0d5f894caafe8b03c3ce485e59a6cc52390304bbc491bb63",
+      "bytes": 129630,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_005_sample_00.png",
+      "sha256": "d96765a08943e03e57380c576672d35420d717c6162c8bbbd3d86f5018eaf062",
+      "bytes": 129528,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_005_sample_01.png",
+      "sha256": "6714d982cfc8d31084f7828b95eb7457e69ab2296b9558f3a1439a56afc607ce",
+      "bytes": 128380,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\features_epoch_005_sample_02.png",
+      "sha256": "266e83b64c9356a060fa9527d0c21c3a3fc8715614b33414671232dcecdc94bc",
+      "bytes": 128905,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\learning_curves.png",
+      "sha256": "962738effa74a283601ebc35f63e429abad7164c8b7d2bcad9ccec8bdbb9f074",
+      "bytes": 47229,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\artifacts\\step_loss.png",
+      "sha256": "145648cb881f21eee91e9649ce169c6eea4397375f0fb7c0962aceef07b812e9",
+      "bytes": 50739,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\model_comparison.png",
+      "sha256": "5ea0ec5682217a3be12b3c5e0bad94c95e3619bd71f8a8ba0c5151b67efe717f",
+      "bytes": 82062,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\result.json",
+      "sha256": "531797b46ae0e77eaed8086dae8440e9c45612d62cbb1a9798c8de1d617c7552",
+      "bytes": 3625,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\FullFrequencyUNet\\runtime.json",
+      "sha256": "63504a89b60f28a3b7e3eaf93a54eaaf432cc1f4327c2e089a97ef87640d5747",
+      "bytes": 276,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\INDEX.md",
+      "sha256": "6cf6593567b31416324f90f95621fe59c7b8d4fa4694418bb79896ce7bbe8aa7",
+      "bytes": 528,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\model_comparison.png",
+      "sha256": "6a3edd3cc3895885a1ad1b7d5d4cf248f4ac8f3aca74462e5d34ed475c3f4ba2",
+      "bytes": 116372,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\audit.json",
+      "sha256": "a60f9907f5653c9452f7ce1d34aae3b5d452f55bf58fb6a5b32ac5ee2117b18d",
+      "bytes": 16482,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\AdditiveFrequencyEncoder_epochs.png",
+      "sha256": "a761d6dfd95a4db3e5f10578089a8e145a49b08c29ebaf232ce4b60a0a41e9bf",
+      "bytes": 52394,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\AdditiveFrequencyEncoder_maps.png",
+      "sha256": "002017401f067ceba9d6b6bd66055851286ea4b882449b2578e6956d86f34de4",
+      "bytes": 333334,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\AdditiveFrequencyEncoder_steps.png",
+      "sha256": "a4e179ed5f586bcd94157f1f0552a31e160ac6df22afcc1e499c356a730114b6",
+      "bytes": 35913,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\comparison.png",
+      "sha256": "683b795162cdcb92330c09430d2eafc3d797b7ecebe5aa834edaaa97fc7f2e20",
+      "bytes": 102690,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\FullFrequencyUNet_epochs.png",
+      "sha256": "c7c7e9942d2329382edacb5d8c6a59dc0feeb38bc3b08811538ac6c6ec642a93",
+      "bytes": 56412,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\FullFrequencyUNet_maps.png",
+      "sha256": "a66b3bf38e89f19a52bf87595117ca215fa7210933626e390bf70f3193e5f635",
+      "bytes": 255032,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\FullFrequencyUNet_steps.png",
+      "sha256": "6212f0edb4eae59cebeb1c2153f258f29cec413f7014fe73f49c39089bbd81e6",
+      "bytes": 36319,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TabCNNBaseline_epochs.png",
+      "sha256": "a46558a58035ce33fc9b2d12753c9eafc527ae21a8ac5350d3eee0be1ba424b1",
+      "bytes": 53451,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TabCNNBaseline_maps.png",
+      "sha256": "47672c999901f72fce17ab036daea733f00867633145f73306a69afe1649520d",
+      "bytes": 289000,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TabCNNBaseline_steps.png",
+      "sha256": "1b0675121335b5231a5ee74ee880273e060af58cf07d1e6f56e232a073860f8f",
+      "bytes": 36432,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TruncatedFrequencyUNet_epochs.png",
+      "sha256": "c6d1d3379b4e5a1e4bd70de306044171e22577f0f61f7fbaf63465343aa28031",
+      "bytes": 58319,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TruncatedFrequencyUNet_maps.png",
+      "sha256": "00b265744762cc452ebb2b19fc14676d69fd6e87d039f2a8e02ef26b6b286602",
+      "bytes": 248552,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\assets\\TruncatedFrequencyUNet_steps.png",
+      "sha256": "2a274d504e9e4089288137c6eb060aab4b0316147aabb2b74ffce3e562141d01",
+      "bytes": 39032,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\GuitarTabs_Dev_Results.pdf",
+      "sha256": "2ee4a11d1a276470a6b9e123cea3dbdb99ebdbc7f5858b73fe40569273d1fd2d",
+      "bytes": 2005820,
+      "type": "pdf",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_01.png",
+      "sha256": "08ec47f71237a6dc050ae21a207b614d55c5844452af6ca09769171ae234a403",
+      "bytes": 67151,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_02.png",
+      "sha256": "d65ddce366195b1976f507853b61cf85cb1c5787138705668be2f6b3622a8a0c",
+      "bytes": 89577,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_03.png",
+      "sha256": "070597b0dcb552790b8ca6b99c87a593e7aa5faed4210b36a2f6f8456587a90c",
+      "bytes": 59952,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_04.png",
+      "sha256": "e0f150dcbd4b2d8b10620f1020c6836741b4081bfceff8dd7aabdb28323874e4",
+      "bytes": 186149,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_05.png",
+      "sha256": "42a3ad7717e43bedf9932832c79be091d31fca49ceebf75847d3fde0b58e7ffc",
+      "bytes": 60589,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_06.png",
+      "sha256": "8186dfd2ca2761fb755eb87f487a1806caa51bbafeec1452e642d98afe549b8d",
+      "bytes": 192340,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_07.png",
+      "sha256": "8fc6bc3d1204d64b5b6715f969a298fdf7909ace287ea5115cb7449006fce172",
+      "bytes": 63542,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_08.png",
+      "sha256": "54934e712fe89bc369c043b3c9533955feb608f5711a1f4c5a1b170440ce2954",
+      "bytes": 188107,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_09.png",
+      "sha256": "57e01c9e7afd5b87f2b68138defe4cc119442fa552a5ea342eadde9aad5c6dca",
+      "bytes": 60124,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_10.png",
+      "sha256": "96622e1d6fed0f761061efc17135dd3824b77217df64fe36eaad0e2c9d682d6c",
+      "bytes": 215259,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\page_11.png",
+      "sha256": "1c5eb08b90560376bd10c3f51ea6b14123cdff5e4afceb3f68b661fffdc00a50",
+      "bytes": 63522,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\output\\pdf\\review.png",
+      "sha256": "8249dcff8ab183601604ff5bf7f89d9b89ef1a0a719fd18206028d27d2665a7a",
+      "bytes": 582205,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\post_training\\REPORT.md",
+      "sha256": "8d05d6abf24616b231dbc2828158955d1947adc0e046fe6138e10d45d6e04fcb",
+      "bytes": 1962,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json",
+      "sha256": "a70d1231090c06a4a4b90b24c577b31c818d2e8eeb44e237fd1a8300ab4745c5",
+      "bytes": 16543,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\REPORT.md",
+      "sha256": "fdd74b0218b7c36b07ef98a18a07dd566fee3242f074c8fa897b1ef16f0448d1",
+      "bytes": 423,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\curves.json",
+      "sha256": "65f90795e201a2d6bd9f9751a76dfc454d76661698f33299d1f79f214692c944",
+      "bytes": 2736,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\example_00.json",
+      "sha256": "bf1d0cd7743c0edf3c27903a43f43db33b0fc0dd636e676aa6b38b4b8c008c8b",
+      "bytes": 593,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\example_01.json",
+      "sha256": "55c8adbcd329eeb6a1619ba93fd511598b35c2d815b2c25664dffbda2d5dbfab",
+      "bytes": 571,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\example_02.json",
+      "sha256": "b30f6625c25dd2c24e6ad6d22c01131093ba856ba083f4b2ae0a338109edbe8d",
+      "bytes": 567,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_000_sample_00.png",
+      "sha256": "ec845053a97cf75167844635726676228b9d388c88e350c081fd81e8f52ac764",
+      "bytes": 136763,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_000_sample_01.png",
+      "sha256": "da985ae55193762b04a36bbb763ae4e8f1ac0691f1675906d15cd0acfae1ec17",
+      "bytes": 138596,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_000_sample_02.png",
+      "sha256": "5b4528f624372882016bae4749cd8ccdf81fc3223434113017e9798eadb79c5f",
+      "bytes": 137389,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_001_sample_00.png",
+      "sha256": "18152c0241b27c48ac0a87aed06477bc76341b3056c09c936d4646b338994e48",
+      "bytes": 137220,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_001_sample_01.png",
+      "sha256": "acd03e12f65467fe5290b8c38ade13b233abc41d2e797e4bd175740aa5551ea4",
+      "bytes": 124377,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_001_sample_02.png",
+      "sha256": "0737ac7f43d661941a7ad1f419519ba356c1d85b17af7f4e00c84c1b5ec155fe",
+      "bytes": 126730,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_002_sample_00.png",
+      "sha256": "aca47b6e3bc2808fcf39e685ef6d275d83e4682a30a5d4fe1a67dc4cbb8e4353",
+      "bytes": 131883,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_002_sample_01.png",
+      "sha256": "5a9cb837a05253f8b3163619e054fa1f5d0e8f16e30cfc42339eac6c2f279311",
+      "bytes": 120132,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_002_sample_02.png",
+      "sha256": "f4ca3bc6212f9f2c9ace63f0e9d924a9a5520738c97aafd66e348651486c3590",
+      "bytes": 123977,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_003_sample_00.png",
+      "sha256": "8e0142f77be6523a1268849da94c073f842b22175659e7066d3dc240f80f83fa",
+      "bytes": 129990,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_003_sample_01.png",
+      "sha256": "2275a597e9088d3896998339f87670d7f8bf4964a825abc538eb1579dbabc7ab",
+      "bytes": 119735,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_003_sample_02.png",
+      "sha256": "d9090817f5f95467a834a37a28e9b3a98327213563f67815cdb485458e721f33",
+      "bytes": 124957,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_004_sample_00.png",
+      "sha256": "b33bc8a6085c4447dd95b3f05a209111439742b93b46049800cd13c80c1b8984",
+      "bytes": 127902,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_004_sample_01.png",
+      "sha256": "6696d7cd0c42c2d8371eef027696b535ecf8898ab93c325c4cf9b9074253e914",
+      "bytes": 117872,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_004_sample_02.png",
+      "sha256": "424bfbacbd1984f31443c569698f9b7b1762183048d149c1e52f921bd3794b9c",
+      "bytes": 122771,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_005_sample_00.png",
+      "sha256": "78b1130f56050c70ae1d64482391c7863db5b1fae6c0397c6d1d53239c2c5afa",
+      "bytes": 127115,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_005_sample_01.png",
+      "sha256": "36ccef75027376f890ef56ec404e72b37c3be31dfdbb5c10e35981481aafee2c",
+      "bytes": 115783,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\features_epoch_005_sample_02.png",
+      "sha256": "963cba15df716a47d19f753d8acd6a5dcc729df3599eb18c3eaddf118b14d2e1",
+      "bytes": 120714,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\learning_curves.png",
+      "sha256": "83e6ca48238c1bc1a3c0b69892579e1f577f534d77f09f7641b863d4bfdab18a",
+      "bytes": 45055,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\artifacts\\step_loss.png",
+      "sha256": "a9eb443ddd88f6b6c9ee8521356ec6a4144585d3694560dfb32f72f93b183310",
+      "bytes": 50324,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\model_comparison.png",
+      "sha256": "9d4eaeefc0b3fce713864c07901aa1cd4545109c4fed93474a285ddfaaa2bae1",
+      "bytes": 79971,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\result.json",
+      "sha256": "ca344af411fd51b418ce9a68360fc863ccba444ce7b2d62d633da83d776e4f57",
+      "bytes": 3612,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TabCNNBaseline\\runtime.json",
+      "sha256": "f748dfe49a49f1f4cf321137251a957d616a896617acd14ab994e3d0576e4213",
+      "bytes": 274,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\curves.json",
+      "sha256": "80521dfc8237eaf3bd3b0a6243b7610e4796b11cbc8ec445111351bd635ef470",
+      "bytes": 2749,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\example_00.json",
+      "sha256": "2ae290d2f5a81b6aaf94d9a496bf7f2f28c9170f0e05f94223c624091599796b",
+      "bytes": 601,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\example_01.json",
+      "sha256": "8d407c0136c7e4a1116d77c9862ae89c10a708f3f58640764242a75ab95b139a",
+      "bytes": 579,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\example_02.json",
+      "sha256": "594b6f958e96372c326ed22e5b87e10485443c88046f29f349d50bfd44e6ae98",
+      "bytes": 575,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_000_sample_00.png",
+      "sha256": "4a4e70432ff0ac11d3f6fd0a6c8211580d09b363b05392b67b81e02c6b990aec",
+      "bytes": 125536,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_000_sample_01.png",
+      "sha256": "eefe521dc54029524b607e4af933ad9d42324519fbdc32a34978dd4078778874",
+      "bytes": 124982,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_000_sample_02.png",
+      "sha256": "f94fac0f952beefcece94b3d00c2d51621a9a635c104fe03735a1e443a2371d3",
+      "bytes": 123541,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_001_sample_00.png",
+      "sha256": "658196ab142bbcfe9b51d4c787f64a73a97f82eeaaf38d7a2e9cb2f71ebc5bd6",
+      "bytes": 135044,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_001_sample_01.png",
+      "sha256": "6432317a7bfc0490e61ef1434e002bb2ca714fd5a78153f33ae145b2bdf82a14",
+      "bytes": 127821,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_001_sample_02.png",
+      "sha256": "bd5f8ffecf2560b6258736df30cf5ef1a5b3c8d9f89052859e850bbe78b2bedc",
+      "bytes": 127632,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_002_sample_00.png",
+      "sha256": "84f6a22abc3b6a1ccb395757f37ce9d8faaa1784df0e5af60a34effd079c6d82",
+      "bytes": 131819,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_002_sample_01.png",
+      "sha256": "d41eb000cc11d5e7fb2302bbdc8ee90126f545ebd01207a820c46b4894fb15e8",
+      "bytes": 123477,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_002_sample_02.png",
+      "sha256": "2f02e655c4be74eb15d3dfc8b44e451b2643ae9bf02d55ec9a73d1280ffe9476",
+      "bytes": 123363,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_003_sample_00.png",
+      "sha256": "727b3c99ce1ea9ec0f4414edba3965148a5351273396b80db4e4168c52d5a34e",
+      "bytes": 130766,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_003_sample_01.png",
+      "sha256": "b7ad1d46101dc5558d7229672fedac6cc84fe741f38f0ea22205367c85d5ab57",
+      "bytes": 122532,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_003_sample_02.png",
+      "sha256": "5cf484b4fee66e6a6f7e33874f2cafe0aafee7cd1ccea3a1f3ba6625878a5404",
+      "bytes": 122090,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_004_sample_00.png",
+      "sha256": "75c5b782af04f5fb458dda6dcabe740c4a3546abed03876a4f97f8207b14f21a",
+      "bytes": 129083,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_004_sample_01.png",
+      "sha256": "d45449fd9f92d5643ea355f36c90019e178d9a1c472ac5d611b94d5e9e3dd86c",
+      "bytes": 120962,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_004_sample_02.png",
+      "sha256": "e1dc0237cd028e6290f1845fea8276348bcfa7374b190a2bcd9d9a5ef791c6d3",
+      "bytes": 120190,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_005_sample_00.png",
+      "sha256": "6cdde80f4e2b134f264dbd1dc7abeec37d1a54a8a9e9680af0ac4e666d229429",
+      "bytes": 127638,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_005_sample_01.png",
+      "sha256": "f810c5e30005bff0e10a529085d2510dc64b3bb31c68cfe0cd098a9d767379f5",
+      "bytes": 119047,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\features_epoch_005_sample_02.png",
+      "sha256": "8c00842402c0e67db7809ea2e99900b456bd901822cec4bc58d899a11ae799ac",
+      "bytes": 118089,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\learning_curves.png",
+      "sha256": "fc92aa35ce553a77744b1fddf5d4a70a0bee27234327e4e4871f2c99cfc106ae",
+      "bytes": 55739,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\artifacts\\step_loss.png",
+      "sha256": "0e0003ee4742afff9e265d7d5210b70b48ee67a85503586aca721cc3dffba549",
+      "bytes": 55261,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\model_comparison.png",
+      "sha256": "b9583d270cea43a54ce42ccd2160c7258782bc0588312817a07060eba8f47f5b",
+      "bytes": 74319,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\result.json",
+      "sha256": "4d0f16dd93044cc1d2ea4317296fb3b72415d92b84022c61fd434bf5af0b838e",
+      "bytes": 3645,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\TruncatedFrequencyUNet\\runtime.json",
+      "sha256": "c8de13ea6090886962eb9db656f354f850f7c6bfaa18653464991af493f84ea2",
+      "bytes": 275,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\class_distribution.png",
+      "sha256": "d5a0ee312a1493d69bb9f091ae10bd570ea06cb3c5ea48445968979c4c0d1891",
+      "bytes": 32832,
+      "type": "png",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json",
+      "sha256": "424192aee83744cf7e01bb5b4fa7090ad6323398949cb66269249dea2ef778b5",
+      "bytes": 1911,
+      "type": "json",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\manifest.json",
+      "sha256": "5c58a4ef4e6d866ffdf4c04b645184ed2f2cdc94098cc6a2de533cf906a5b254",
+      "bytes": 838609,
+      "type": "json",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\pdf_checks.json",
+      "sha256": "2980497f9115c8f1aa4312d72961e280fddaffd9dfe7ba4426cf3fe9cf929955",
+      "bytes": 145,
+      "type": "json",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\progress.json",
+      "sha256": "1de2ffdd298001af44c3ef4cd8fde516f014f55b58d548af0c76ef0fceecc54f",
+      "bytes": 836326,
+      "type": "json",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\REPORT.pdf",
+      "sha256": "466f69cd9582b2a53fff14c32bb3b313984d2f3e072039852be87ae6b47723f9",
+      "bytes": 127113,
+      "type": "pdf",
+      "description": "Подготовка GuitarSet",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\guitarset\\prepared_precision_v2\\image_index.json"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\batch_amp_speed.png",
+      "sha256": "744b476e5a67a0be0736391923fdb8145f8f466d0ff0da0cc98fcdbace9b39e4",
+      "bytes": 204274,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\diagnostic_step_loss.png",
+      "sha256": "6187e6e0ce9c66b3f52e64e7676de765d3dea32eda91a8995deed38e3a239910",
+      "bytes": 274543,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\index.json",
+      "sha256": "9df242548d0d13ac6f72a9afe5990e718b63d51467c9277a8bbfea13def65a51",
+      "bytes": 4846,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\INDEX.md",
+      "sha256": "91dc2679613355344917e2b5856552e20bc1afbb00555b4b2ea10fbd5620f689",
+      "bytes": 2781,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\loaders.png",
+      "sha256": "2b11114491aa3f6f814fea4d7e2cdc84c85cc275b0f379b064b2d9147485c015",
+      "bytes": 45657,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\loading_compute.png",
+      "sha256": "dbb18504ba69e1e294b498a58b353cb26ad8b1e001007f3d78bd735b77c2d5a1",
+      "bytes": 71357,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_AdditiveFrequencyEncoder.png",
+      "sha256": "4f6e01ce2f5987da37274779a14109d5290d903e69e9334a23a8a7fcd46f5ab2",
+      "bytes": 49624,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_evidence.json",
+      "sha256": "8a6b29cba1e235325421edff96744373795e9a1b8c6ad331a27e19bc69833104",
+      "bytes": 2570,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_features_AdditiveFrequencyEncoder.png",
+      "sha256": "59788d1590ad947b9d3870cdce69d0fc964407caaf9107ee53d9fa488a953059",
+      "bytes": 158352,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_features_FullFrequencyUNet.png",
+      "sha256": "25e5b7133ce28f1b831713f514c326f64d7e27dde2d66246e323bb9f58e47b16",
+      "bytes": 136175,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_features_TabCNNBaseline.png",
+      "sha256": "4fefb9905af4d673ce60ee24484ef57b76526ea7c0d50b05caa6122d923353a9",
+      "bytes": 130887,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_features_TruncatedFrequencyUNet.png",
+      "sha256": "ffed5d2e12060d49c9702c7db158e8a70a60974c507ef16244d9d5676e298aa0",
+      "bytes": 137277,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_FullFrequencyUNet.png",
+      "sha256": "d45f3984a14215363cf2155d0cc14686d19f8fd8b87174a30a6ab72428f3d26f",
+      "bytes": 43452,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_TabCNNBaseline.png",
+      "sha256": "169b072de5ade860d763a8a0a38c45ca2ef2db1a0b57a37425de2468c7dd321d",
+      "bytes": 47221,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\pilot_TruncatedFrequencyUNet.png",
+      "sha256": "80560a1f13c7b50b41244729c0f7b4db311941915cccbc314f7ac1959b3910a1",
+      "bytes": 47224,
+      "type": "png",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\REPORT.md",
+      "sha256": "998882476c68d56da91e78b8d52a7d51d684474cccc671bdb19cbe49d8d6650b",
+      "bytes": 8486,
+      "type": "md",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4\\source_results.json",
+      "sha256": "2c877d4ff00f9e905d24667d4f5ce83f9525c17a10167c4eb45cf44bedc9fb84",
+      "bytes": 250331,
+      "type": "json",
+      "description": "Завершенный Dev эксперимент/диагностика",
+      "sources": [
+        "D:\\DATA\\GuitarTabsTranscription\\reports\\diagnostics_17f2895a45c4"
+      ]
+    }
+  ],
+  "audio_clips": 15,
+  "current_lr_experiment": "Running separately; deliberately not copied"
+}

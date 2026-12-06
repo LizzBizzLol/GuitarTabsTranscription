@@ -1,0 +1,36 @@
+[
+  {
+    "id": "unetpp_paper",
+    "url": "https://arxiv.org/pdf/1807.10165",
+    "claim": "Original 2D medical segmentation architecture: nested dense skip pathways and optional deep supervision. Our frequency-only adaptation is not a reproduction.",
+    "snapshot": "D:\\DATA\\GuitarTabsTranscription\\research\\research_20261015_v4\\architecture_specs\\sources\\unetpp_paper.pdf",
+    "sha256": "fd3fdf5bf3841b1b4aa033c0b2ba222145f4c47b5f79a3f1cc5a977dea463fdb"
+  },
+  {
+    "id": "unetpp_code",
+    "repo": "MrGiovanni/UNetPlusPlus",
+    "file": "keras/helper_functions.py",
+    "claim": "Official UNetPlusPlus function uses same-resolution dense concatenation and learned transposed-convolution upsampling. deep_supervision=False selects the deepest output.",
+    "commit": "e9153d4243e7bb67880c380ce803b176c81476f1",
+    "url": "https://raw.githubusercontent.com/MrGiovanni/UNetPlusPlus/e9153d4243e7bb67880c380ce803b176c81476f1/keras/helper_functions.py",
+    "snapshot": "D:\\DATA\\GuitarTabsTranscription\\research\\research_20261015_v4\\architecture_specs\\sources\\unetpp_code.txt",
+    "sha256": "b9a7db6682fd926a83712f9175123b8a42cc4e4251a6c3dba41104605cd3165a"
+  },
+  {
+    "id": "linknet_paper",
+    "url": "https://arxiv.org/pdf/1707.03718",
+    "claim": "Original 2D semantic segmentation encoder-decoder design. Claims about its segmentation efficiency are not guarantees for guitar transcription.",
+    "snapshot": "D:\\DATA\\GuitarTabsTranscription\\research\\research_20261015_v4\\architecture_specs\\sources\\linknet_paper.pdf",
+    "sha256": "a9aa2aaca1c8bf5df14bb2c9ea57b36df585386157723cbcbb9e69b5d439ca08"
+  },
+  {
+    "id": "linknet_code",
+    "repo": "e-lab/LinkNet",
+    "file": "models/model.lua",
+    "claim": "Official Torch7 code uses a pretrained ResNet-18 encoder, reduced-channel 1x1 / transposed-convolution / 1x1 decoder blocks and elementwise encoder bypass addition. Our model will use fresh weights, 1D frequency convolution and six classification heads.",
+    "commit": "8805ef7ea91f8cd77edf2897514fa85f21aa3c51",
+    "url": "https://raw.githubusercontent.com/e-lab/LinkNet/8805ef7ea91f8cd77edf2897514fa85f21aa3c51/models/model.lua",
+    "snapshot": "D:\\DATA\\GuitarTabsTranscription\\research\\research_20261015_v4\\architecture_specs\\sources\\linknet_code.txt",
+    "sha256": "0537b324fe8f256a006adec7698ff667adaabfd544bf70c612cf528bd1a15301"
+  }
+]

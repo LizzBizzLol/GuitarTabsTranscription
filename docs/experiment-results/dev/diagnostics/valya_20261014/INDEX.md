@@ -1,0 +1,88 @@
+# Dev diagnostics
+
+Diagnostics_Valya.pdf: readable report.
+
+- images\train_val_frets.png: Per-string sounding fret distribution; source: source_audit.json
+- images\frame_0.png: Neighbourhood and central Log-Mel frame; source: frames.json
+- images\frame_1.png: Neighbourhood and central Log-Mel frame; source: frames.json
+- images\frame_2.png: Neighbourhood and central Log-Mel frame; source: frames.json
+- images\TabCNNBaseline_best_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_features_0.png: First/deep activations, independent scales; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_tab_0.png: Target and prediction for adjacent frames; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_features_1.png: First/deep activations, independent scales; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_tab_1.png: Target and prediction for adjacent frames; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_features_2.png: First/deep activations, independent scales; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_tab_2.png: Target and prediction for adjacent frames; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_best_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: TabCNNBaseline_best.json
+- images\TabCNNBaseline_last_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_features_0.png: First/deep activations, independent scales; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_tab_0.png: Target and prediction for adjacent frames; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_features_1.png: First/deep activations, independent scales; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_tab_1.png: Target and prediction for adjacent frames; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_features_2.png: First/deep activations, independent scales; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_tab_2.png: Target and prediction for adjacent frames; source: TabCNNBaseline_last.json
+- images\TabCNNBaseline_last_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: TabCNNBaseline_last.json
+- images\FullFrequencyUNet_best_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_features_0.png: First/deep activations, independent scales; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_tab_0.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_features_1.png: First/deep activations, independent scales; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_tab_1.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_features_2.png: First/deep activations, independent scales; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_tab_2.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_best_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: FullFrequencyUNet_best.json
+- images\FullFrequencyUNet_last_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_features_0.png: First/deep activations, independent scales; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_tab_0.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_features_1.png: First/deep activations, independent scales; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_tab_1.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_features_2.png: First/deep activations, independent scales; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_tab_2.png: Target and prediction for adjacent frames; source: FullFrequencyUNet_last.json
+- images\FullFrequencyUNet_last_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: FullFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_best_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_features_0.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_tab_0.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_features_1.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_tab_1.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_features_2.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_tab_2.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_best_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: TruncatedFrequencyUNet_best.json
+- images\TruncatedFrequencyUNet_last_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_features_0.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_tab_0.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_features_1.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_tab_1.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_features_2.png: First/deep activations, independent scales; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_tab_2.png: Target and prediction for adjacent frames; source: TruncatedFrequencyUNet_last.json
+- images\TruncatedFrequencyUNet_last_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: TruncatedFrequencyUNet_last.json
+- images\AdditiveFrequencyEncoder_best_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_features_0.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_tab_0.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_features_1.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_tab_1.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_features_2.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_tab_2.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_best_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: AdditiveFrequencyEncoder_best.json
+- images\AdditiveFrequencyEncoder_last_occlusion_0.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_features_0.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_tab_0.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_occlusion_1.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_features_1.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_tab_1.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_occlusion_2.png: Signed fixed-class logit influence, 32 x 8 Mel bins; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_features_2.png: First/deep activations, independent scales; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_tab_2.png: Target and prediction for adjacent frames; source: AdditiveFrequencyEncoder_last.json
+- images\AdditiveFrequencyEncoder_last_confusion.png: Row-normalized confusion; 25 is silence, empty rows zero; source: AdditiveFrequencyEncoder_last.json

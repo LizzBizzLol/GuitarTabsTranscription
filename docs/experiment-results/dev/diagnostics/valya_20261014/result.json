@@ -1,0 +1,27 @@
+{
+  "complete": true,
+  "test_used": false,
+  "attempt": "valya_20261014",
+  "experiment": "dev_fp32_seed42_20261012",
+  "tasks": [
+    "source_audit",
+    "frames",
+    "TabCNNBaseline_best",
+    "TabCNNBaseline_last",
+    "FullFrequencyUNet_best",
+    "FullFrequencyUNet_last",
+    "TruncatedFrequencyUNet_best",
+    "TruncatedFrequencyUNet_last",
+    "AdditiveFrequencyEncoder_best",
+    "AdditiveFrequencyEncoder_last",
+    "report"
+  ],
+  "report": {
+    "pdf": "D:\\DATA\\GuitarTabsTranscription\\dev\\diagnostics\\valya_20261014\\Diagnostics_Valya.pdf",
+    "pages": 15,
+    "minimum_font": 11.0,
+    "images": 84,
+    "visual_review": "passed: agent inspected all 15 rendered pages and full-size pages 6 and 7; text >=11 pt, figure labels 12 pt; no overlaps",
+    "unresolved": "Which specific guitar/audio U-Net experiment used up to 100 epochs and an early-stopping criterion is unknown; user cannot currently obtain the reference. No absence-of-results claim is made."
+  }
+}

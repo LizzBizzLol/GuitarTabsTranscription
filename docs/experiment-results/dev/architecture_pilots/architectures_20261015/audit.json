@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "findings": [
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "checkpoint_sha256": "826895ce6331e1ec4643e0faf96fff2e4da415cdcf34b99de704750b4666899e",
+      "epoch": 1,
+      "steps": 128,
+      "logs_match_checkpoint": true,
+      "export_rng_bn_modes_unchanged": true
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "checkpoint_sha256": "76d7922e247236341f31c1c5f3001740cd9d8634d9b0650db03150d113346b66",
+      "epoch": 1,
+      "steps": 128,
+      "logs_match_checkpoint": true,
+      "export_rng_bn_modes_unchanged": true
+    }
+  ],
+  "real_test_used": false,
+  "real_data_inference": false,
+  "training": false,
+  "temporary_export_forward": true
+}

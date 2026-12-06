@@ -1,0 +1,170 @@
+{
+  "complete": true,
+  "findings": [
+    {
+      "model": "TabCNNBaseline",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "9d11b7f3adfe65a6c27d6cf2edc60c561a8bfb30ae5af8e0265ceb7cf246b8cc",
+      "last_checkpoint_sha256": "f2a50d89d944fb0409e73f65c7a59c8f0e2fbba7769e040c3045ec31ffb64e4a"
+    },
+    {
+      "model": "FullFrequencyUNet",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "6ab1b40234cb94f37ab7a479c361492f5dd6b585177598d96104b85a48504eee",
+      "last_checkpoint_sha256": "3fd331fd45140bbfe4124707efdf08b21d87bb5bcf553bf5cb783fcec330849e"
+    },
+    {
+      "model": "TruncatedFrequencyUNet",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "f776c14a9118ec85b67f910877c4e5b4ee75c8984838f239ff86ec5e57021686",
+      "last_checkpoint_sha256": "2fd29d62a6bb9cc661dc9228afd9f7e5eda4cc5a9480c4f5fe4e55ad07131a5e"
+    },
+    {
+      "model": "AdditiveFrequencyEncoder",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 4,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "781049cff49205fc9817720687ae630fbc4ef6e79e902d3d922a640eac96a34e",
+      "last_checkpoint_sha256": "01eadae4ed66fb133b4da6392cb14f812e9ef5d696351a4966c94f5aea6da224"
+    },
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "a8046cee422c271bfe6dda43dac079c003f08f60b1f6f5f8ad2a21ed98e091fc",
+      "last_checkpoint_sha256": "7b3276012c2d1f06154ef7debda33d9ba249e9303d931c09e77ee156786c55e1"
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "seed": 42,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "e2c14b6d6bc2cabf0c8080a0469337cd40cf6390113a4199cb7a3cc7e96bf042",
+      "last_checkpoint_sha256": "7b262c32c964dd9ed690470adb8f42ad2a223dfaab679b4d2c5eeca8b172e2d9"
+    },
+    {
+      "model": "TabCNNBaseline",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 4,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "c6248d46764043604b37a920bb1e2e37f7694d76568a143ddddb1fc99137dd08",
+      "last_checkpoint_sha256": "8df6ddc12a6fa9c93ca744ba3ed2974ae8c23b0875ab65d259eabee06e3217aa"
+    },
+    {
+      "model": "FullFrequencyUNet",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "5c7576d1be61fce048e0058c9dc1385363c337f5ae77e66051be6c6ab97dd1f1",
+      "last_checkpoint_sha256": "4fb16b54b7ec4ae16cf5df524f5beaec508cf95ba9c0e364a9b1f2c5600e654f"
+    },
+    {
+      "model": "TruncatedFrequencyUNet",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "60c884deacb269461e614dfc84d0e618e25aaa669efbf01eed77f9fc1925f7ad",
+      "last_checkpoint_sha256": "cecab1ea3d3b9e2b100f39cd8a2f599a6622de76c37cef3c3b240aeb30a3cc05"
+    },
+    {
+      "model": "AdditiveFrequencyEncoder",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 3,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "e3dd883027784ac1fd81b214503105b5b2a96d752d3e160783477fb57a87b87f",
+      "last_checkpoint_sha256": "31ef1752435b9470ae9fd7d3848e25403334d7caf15aff262312f6aa5ac72561"
+    },
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "e0ba5cd8b11bfa53df04791657406eef6f73e4673a2643d65691cfd86bad9be9",
+      "last_checkpoint_sha256": "fd5b586642466b0bad5e2b54e5166bc6a62c91ad8c9e06de259e3ca127cedaa7"
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "seed": 43,
+      "last_step": 30715,
+      "best_epoch": 3,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "ed5fae038916b78eb9ff04f807b4c69ddaa1e323772718ac0e853c256643646c",
+      "last_checkpoint_sha256": "623db2f46a4f2a660e4cc89ebe45dac1db2bdea18bc5544d9a2c9734476e79e7"
+    },
+    {
+      "model": "TabCNNBaseline",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 3,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "d9cf78a6cb06d2b14f79aaa36c8809d4563b50c6fa20e99d7d13054ab2553984",
+      "last_checkpoint_sha256": "002c60987747ed2111e53e091cd512fd46e851fb991a762593c4406a03763979"
+    },
+    {
+      "model": "FullFrequencyUNet",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 2,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "8f3093c639e2c0ac6249a6def8d48591b754d009093eddee1865960942653bf8",
+      "last_checkpoint_sha256": "84cac07184b1e01e6a7a30bd49bcee4e098ae913f82bdaafb84512e5e21ca18a"
+    },
+    {
+      "model": "TruncatedFrequencyUNet",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 1,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "91195dc0825cc0ea443d8d3f5423be9f640157598830420d51668e338db801ad",
+      "last_checkpoint_sha256": "0ba50146dffe0e7c1b5d4a5c6cec5b680084b30b536da81e9570bd723f07c494"
+    },
+    {
+      "model": "AdditiveFrequencyEncoder",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 2,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "856e51eccc03fa975cd71bd2ce64468c6619ed9a37a9037882e67deec5f71a7a",
+      "last_checkpoint_sha256": "10b1cf1fa518c4cd3d4f78656dbae15e51201a110b890a9bc16e81ae9b348fa2"
+    },
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 2,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "c8637470123b14297fd5ce264f22938d2301cfe8a5025dc4fe7d82a1b4232aca",
+      "last_checkpoint_sha256": "cbfb262da303f7d3017247fbd3ce0d718f0d8e5c46c551264cf3d67f7a69655a"
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "seed": 44,
+      "last_step": 30715,
+      "best_epoch": 2,
+      "step_loss_points": 30715,
+      "best_checkpoint_sha256": "24a28a4e8af9495dcba3b37474b5498a12bb3bb294f027a3bb4f372b4a44f6e5",
+      "last_checkpoint_sha256": "2790c052008e6091b23c12acc9462d36972394f81c7f2063716261216e7543bb"
+    }
+  ],
+  "source_code_data_verified": true,
+  "no_training": true,
+  "test_used": false
+}

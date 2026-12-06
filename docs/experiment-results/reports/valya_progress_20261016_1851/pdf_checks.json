@@ -1,0 +1,8 @@
+{
+  "pages": 3,
+  "minimum_text_pt": 11.0,
+  "visual_review_pending": false,
+  "reviewed_pages": [1, 2, 3],
+  "reviewed_at": "2026-10-16T18:53:00+05:00",
+  "findings": "All three pages visually inspected: readable tables, Cyrillic, labels and charts, no overlap; text minimum 11 pt."
+}

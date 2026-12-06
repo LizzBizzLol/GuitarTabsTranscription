@@ -1,0 +1,1194 @@
+{
+  "schema_version": 1,
+  "kind": "research",
+  "title": "GOAT · Mamba со сквозным обучением",
+  "subtitle": "Завершено 18 обучений",
+  "pages": [
+    {
+      "section": "summary",
+      "title": "1–2. Эксперимент и гипотеза",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "goat_e2e_20261109 · 2026-11-10 05:08 +0500. Завершено 18 обучений"
+        },
+        {
+          "type": "text",
+          "text": "Проверяем, повышает ли двунаправленная Mamba качество определения струны и лада, когда свёрточные веса обучаются вместе с ней. Для каждой архитектуры есть покадровый контроль с теми же начальными весами общих слоёв."
+        },
+        {
+          "type": "text",
+          "text": "Словарь. Bottleneck — представление между encoder и decoder. Skip connection передаёт признаки напрямую. Tab F1 оценивает струну и лад, Pitch F1 — высоту. TDR измеряет долю правильных позиций среди совпавших высот."
+        }
+      ]
+    },
+    {
+      "section": "protocol",
+      "title": "3 и 6. Условия обучения",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "FP32, AdamW, LR 0,0003, WD 0, пять полных эпох. Seed 42, 43 и 44. Общие условия внутри каждой пары. Все участвующие параметры обучаемые. Без LoRA. Лучшая эпоха определяется по Validation Tab F1 с выбором ранней при равенстве."
+        },
+        {
+          "type": "text",
+          "text": "Общий батч окон — 16. Маскированная кросс-энтропия с весом тишины 0,1. Входы окна не пересекают границы записи. Края дополняются ближайшим кадром, а дополненные цели исключаются."
+        }
+      ]
+    },
+    {
+      "section": "architecture",
+      "title": "5. Архитектуры и формы тензоров",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\architecture.png",
+          "caption": "Формы в точке вставки указаны на кадр как каналы × частотные позиции.",
+          "source": "goat_stage/training/e2e_model.py",
+          "height": 305
+        },
+        {
+          "type": "text",
+          "text": "В каждом направлении два остаточных слоя Mamba-1. Размер 128, d_state 16, d_conv 4, expand 2, dropout 0,1. На выходе Mamba сохраняет входную форму."
+        }
+      ]
+    },
+    {
+      "section": "data",
+      "title": "4. Данные и маски",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "GOAT masked_v5. Train/Validation/Test — 36/9/3 исполнения, 288 версий DI и усилителей. Log-Mel с частотой 16 кГц, STFT 2048, шагом 256 и 256 Mel-полосами. Контекст 33 кадра, центральные 17 целей, шаг 17."
+        },
+        {
+          "type": "text",
+          "text": "Цели — 6 струн × 26 классов. Лады 0–24, тишина 25, неизвестная метка 255. Струны с неизвестными метками исключены из Tab и Pitch. Exact Match применяется только к полностью известным кадрам. Test использован ранее, подтверждено 30,121% меток «струна × кадр»."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7–8. TabCNN · качество по seed",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Seed",
+              "Эпоха",
+              "Train Tab F1",
+              "Val Tab F1",
+              "Test Tab F1"
+            ],
+            [
+              "pointwise",
+              42,
+              1,
+              "0.6901",
+              "0.1610",
+              "0.3341"
+            ],
+            [
+              "mamba",
+              42,
+              3,
+              "0.8273",
+              "0.1535",
+              "0.3718"
+            ],
+            [
+              "pointwise",
+              43,
+              3,
+              "0.7997",
+              "0.1662",
+              "0.3524"
+            ],
+            [
+              "mamba",
+              43,
+              2,
+              "0.7635",
+              "0.1672",
+              "0.3971"
+            ],
+            [
+              "pointwise",
+              44,
+              4,
+              "0.8217",
+              "0.1648",
+              "0.3677"
+            ],
+            [
+              "mamba",
+              44,
+              5,
+              "0.8333",
+              "0.1622",
+              "0.3982"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Seed",
+              "Δ Test Tab F1",
+              "item_118",
+              "item_152",
+              "item_166"
+            ],
+            [
+              42,
+              "0.0376",
+              "-0.0341",
+              "0.1743",
+              "-0.0273"
+            ],
+            [
+              43,
+              "0.0447",
+              "0.1502",
+              "-0.0325",
+              "0.0164"
+            ],
+            [
+              44,
+              "0.0305",
+              "0.0828",
+              "-0.0121",
+              "0.0208"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "8 и 11. TabCNN · сводка метрик",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Split",
+              "Вариант",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact Match"
+            ],
+            [
+              "train",
+              "pointwise",
+              "0.771 ± 0.070",
+              "0.771 ± 0.070",
+              "0.999 ± 0.001",
+              "0.657 ± 0.138"
+            ],
+            [
+              "train",
+              "mamba",
+              "0.808 ± 0.039",
+              "0.809 ± 0.038",
+              "0.998 ± 0.001",
+              "0.706 ± 0.065"
+            ],
+            [
+              "val",
+              "pointwise",
+              "0.164 ± 0.003",
+              "0.194 ± 0.003",
+              "0.838 ± 0.014",
+              "0.271 ± 0.033"
+            ],
+            [
+              "val",
+              "mamba",
+              "0.161 ± 0.007",
+              "0.190 ± 0.009",
+              "0.824 ± 0.023",
+              "0.273 ± 0.029"
+            ],
+            [
+              "test",
+              "pointwise",
+              "0.351 ± 0.017",
+              "0.419 ± 0.030",
+              "0.774 ± 0.028",
+              "0.130 ± 0.011"
+            ],
+            [
+              "test",
+              "mamba",
+              "0.389 ± 0.015",
+              "0.456 ± 0.007",
+              "0.775 ± 0.021",
+              "0.134 ± 0.007"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        },
+        {
+          "type": "text",
+          "text": "В таблице среднее и выборочное стандартное отклонение по seed. Числители, знаменатели, минимум и максимум доступны в results.json и связанных квитанциях."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7. TabCNN · кривые обучения",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_curves.png",
+          "caption": "Обучающие потери усреднены по батчам эпохи. Цвет обозначает вариант.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "9. TabCNN · внутренние признаки",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_activations.png",
+          "caption": "item_118, DI, кадр 4080. Свёрточные карты усреднены по каналам.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. TabCNN · simple",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_simple.png",
+          "caption": "item_118, DI, кадр 4080, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 21, ложные ноты 0, ошибки лада на звучащей струне 2, совпадения высоты без точной позиции 0, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 24, ложные ноты 0, ошибки лада на звучащей струне 2, совпадения высоты без точной позиции 0, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. TabCNN · polyphonic",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_polyphonic.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 19, ложные ноты 24, ошибки лада на звучащей струне 16, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 34, ложные ноты 28, ошибки лада на звучащей струне 1, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. TabCNN · ambiguous",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_ambiguous.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 19, ложные ноты 24, ошибки лада на звучащей струне 16, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 34, ложные ноты 28, ошибки лада на звучащей струне 1, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. TabCNN · transitions",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TabCNNBaseline_transitions.png",
+          "caption": "item_118, DI, кадр 5950, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7–8. U-Net · качество по seed",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Seed",
+              "Эпоха",
+              "Train Tab F1",
+              "Val Tab F1",
+              "Test Tab F1"
+            ],
+            [
+              "pointwise",
+              42,
+              5,
+              "0.8908",
+              "0.1583",
+              "0.3337"
+            ],
+            [
+              "mamba",
+              42,
+              5,
+              "0.9216",
+              "0.1627",
+              "0.3460"
+            ],
+            [
+              "pointwise",
+              43,
+              5,
+              "0.8911",
+              "0.1580",
+              "0.3401"
+            ],
+            [
+              "mamba",
+              43,
+              4,
+              "0.8962",
+              "0.1606",
+              "0.3657"
+            ],
+            [
+              "pointwise",
+              44,
+              3,
+              "0.8569",
+              "0.1618",
+              "0.3389"
+            ],
+            [
+              "mamba",
+              44,
+              4,
+              "0.8853",
+              "0.1608",
+              "0.3575"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Seed",
+              "Δ Test Tab F1",
+              "item_118",
+              "item_152",
+              "item_166"
+            ],
+            [
+              42,
+              "0.0123",
+              "0.0011",
+              "0.0420",
+              "-0.0063"
+            ],
+            [
+              43,
+              "0.0256",
+              "0.0262",
+              "0.0230",
+              "0.0277"
+            ],
+            [
+              44,
+              "0.0186",
+              "-0.0099",
+              "0.0643",
+              "0.0014"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "8 и 11. U-Net · сводка метрик",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Split",
+              "Вариант",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact Match"
+            ],
+            [
+              "train",
+              "pointwise",
+              "0.880 ± 0.020",
+              "0.881 ± 0.019",
+              "0.999 ± 0.001",
+              "0.835 ± 0.017"
+            ],
+            [
+              "train",
+              "mamba",
+              "0.901 ± 0.019",
+              "0.901 ± 0.019",
+              "1.000 ± 0.000",
+              "0.864 ± 0.026"
+            ],
+            [
+              "val",
+              "pointwise",
+              "0.159 ± 0.002",
+              "0.191 ± 0.004",
+              "0.795 ± 0.006",
+              "0.299 ± 0.007"
+            ],
+            [
+              "val",
+              "mamba",
+              "0.161 ± 0.001",
+              "0.196 ± 0.002",
+              "0.786 ± 0.035",
+              "0.310 ± 0.008"
+            ],
+            [
+              "test",
+              "pointwise",
+              "0.338 ± 0.003",
+              "0.396 ± 0.006",
+              "0.765 ± 0.007",
+              "0.142 ± 0.002"
+            ],
+            [
+              "test",
+              "mamba",
+              "0.356 ± 0.010",
+              "0.419 ± 0.010",
+              "0.766 ± 0.016",
+              "0.144 ± 0.000"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        },
+        {
+          "type": "text",
+          "text": "В таблице среднее и выборочное стандартное отклонение по seed. Числители, знаменатели, минимум и максимум доступны в results.json и связанных квитанциях."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7. U-Net · кривые обучения",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_curves.png",
+          "caption": "Обучающие потери усреднены по батчам эпохи. Цвет обозначает вариант.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "9. U-Net · внутренние признаки",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_activations.png",
+          "caption": "item_118, DI, кадр 4080. Свёрточные карты усреднены по каналам.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. U-Net · simple",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_simple.png",
+          "caption": "item_118, DI, кадр 4080, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 34, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 30, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. U-Net · polyphonic",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_polyphonic.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 25, ложные ноты 17, ошибки лада на звучащей струне 10, совпадения высоты без точной позиции 11, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 22, ложные ноты 18, ошибки лада на звучащей струне 13, совпадения высоты без точной позиции 11, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. U-Net · ambiguous",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_ambiguous.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 25, ложные ноты 17, ошибки лада на звучащей струне 10, совпадения высоты без точной позиции 11, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 22, ложные ноты 18, ошибки лада на звучащей струне 13, совпадения высоты без точной позиции 11, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. U-Net · transitions",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\FullFrequencyUNet_transitions.png",
+          "caption": "item_118, DI, кадр 5950, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7–8. Truncated U-Net · качество по seed",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Seed",
+              "Эпоха",
+              "Train Tab F1",
+              "Val Tab F1",
+              "Test Tab F1"
+            ],
+            [
+              "pointwise",
+              42,
+              5,
+              "0.7360",
+              "0.1520",
+              "0.3516"
+            ],
+            [
+              "mamba",
+              42,
+              5,
+              "0.9088",
+              "0.1576",
+              "0.3043"
+            ],
+            [
+              "pointwise",
+              43,
+              4,
+              "0.7121",
+              "0.1519",
+              "0.3482"
+            ],
+            [
+              "mamba",
+              43,
+              5,
+              "0.8941",
+              "0.1665",
+              "0.4270"
+            ],
+            [
+              "pointwise",
+              44,
+              5,
+              "0.7063",
+              "0.1482",
+              "0.3536"
+            ],
+            [
+              "mamba",
+              44,
+              4,
+              "0.8164",
+              "0.1719",
+              "0.3120"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Seed",
+              "Δ Test Tab F1",
+              "item_118",
+              "item_152",
+              "item_166"
+            ],
+            [
+              42,
+              "-0.0473",
+              "-0.0965",
+              "-0.0058",
+              "-0.0395"
+            ],
+            [
+              43,
+              "0.0788",
+              "0.1383",
+              "0.0713",
+              "0.0268"
+            ],
+            [
+              44,
+              "-0.0415",
+              "-0.0508",
+              "-0.0231",
+              "-0.0507"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "8 и 11. Truncated U-Net · сводка метрик",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Split",
+              "Вариант",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact Match"
+            ],
+            [
+              "train",
+              "pointwise",
+              "0.718 ± 0.016",
+              "0.721 ± 0.016",
+              "0.995 ± 0.002",
+              "0.647 ± 0.058"
+            ],
+            [
+              "train",
+              "mamba",
+              "0.873 ± 0.050",
+              "0.876 ± 0.048",
+              "0.996 ± 0.004",
+              "0.814 ± 0.073"
+            ],
+            [
+              "val",
+              "pointwise",
+              "0.151 ± 0.002",
+              "0.175 ± 0.002",
+              "0.866 ± 0.023",
+              "0.262 ± 0.007"
+            ],
+            [
+              "val",
+              "mamba",
+              "0.165 ± 0.007",
+              "0.205 ± 0.008",
+              "0.806 ± 0.011",
+              "0.283 ± 0.008"
+            ],
+            [
+              "test",
+              "pointwise",
+              "0.351 ± 0.003",
+              "0.403 ± 0.002",
+              "0.785 ± 0.003",
+              "0.129 ± 0.003"
+            ],
+            [
+              "test",
+              "mamba",
+              "0.348 ± 0.069",
+              "0.421 ± 0.075",
+              "0.739 ± 0.041",
+              "0.139 ± 0.006"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json"
+        },
+        {
+          "type": "text",
+          "text": "В таблице среднее и выборочное стандартное отклонение по seed. Числители, знаменатели, минимум и максимум доступны в results.json и связанных квитанциях."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7. Truncated U-Net · кривые обучения",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_curves.png",
+          "caption": "Обучающие потери усреднены по батчам эпохи. Цвет обозначает вариант.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "9. Truncated U-Net · внутренние признаки",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_activations.png",
+          "caption": "item_118, DI, кадр 4080. Свёрточные карты усреднены по каналам.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+          "height": 305
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. Truncated U-Net · simple",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_simple.png",
+          "caption": "item_118, DI, кадр 4080, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 24, ложные ноты 0, ошибки лада на звучащей струне 1, совпадения высоты без точной позиции 0, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 34, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. Truncated U-Net · polyphonic",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_polyphonic.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 35, ложные ноты 21, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 26, ложные ноты 12, ошибки лада на звучащей струне 9, совпадения высоты без точной позиции 8, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. Truncated U-Net · ambiguous",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_ambiguous.png",
+          "caption": "item_166, DI, кадр 952, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 35, ложные ноты 21, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 12, ошибки на переходах 1."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 26, ложные ноты 12, ошибки лада на звучащей струне 9, совпадения высоты без точной позиции 8, ошибки на переходах 1."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "10. Truncated U-Net · transitions",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_report_v1\\TruncatedFrequencyUNet_transitions.png",
+          "caption": "item_118, DI, кадр 5950, 0.544 с. Серый — маска, красный × — ошибка.",
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+          "height": 280
+        },
+        {
+          "type": "text",
+          "text": "Покадровая. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        },
+        {
+          "type": "text",
+          "text": "Mamba. Пропуски 31, ложные ноты 0, ошибки лада на звучащей струне 0, совпадения высоты без точной позиции 0, ошибки на переходах 2."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "12–13. Устойчивость наблюдаемого эффекта",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "TabCNN. Средняя разница Tab F1 -0.0030 на Validation и +0.0376 на Test. На Test улучшение у 3 из 3 seed, ухудшение у 0 из 3."
+        },
+        {
+          "type": "text",
+          "text": "U-Net. Средняя разница Tab F1 +0.0020 на Validation и +0.0188 на Test. На Test улучшение у 3 из 3 seed, ухудшение у 0 из 3."
+        },
+        {
+          "type": "text",
+          "text": "Truncated U-Net. Средняя разница Tab F1 +0.0146 на Validation и -0.0033 на Test. На Test улучшение у 1 из 3 seed, ухудшение у 2 из 3."
+        },
+        {
+          "type": "text",
+          "text": "Три seed отражают вариативность оптимизации на одном и том же наборе данных. Три тестовых исполнения ограничивают вывод о переносимости."
+        }
+      ]
+    },
+    {
+      "section": "cost",
+      "title": "11. Стоимость и размер моделей",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Модель",
+              "Вариант",
+              "Параметры",
+              "Среднее, ч",
+              "Пик VRAM, ГиБ"
+            ],
+            [
+              "TabCNN",
+              "pointwise",
+              2587548,
+              "0.30",
+              "1.07"
+            ],
+            [
+              "TabCNN",
+              "mamba",
+              9362716,
+              "0.54",
+              "2.21"
+            ],
+            [
+              "U-Net",
+              "pointwise",
+              1492764,
+              "0.36",
+              "0.57"
+            ],
+            [
+              "U-Net",
+              "mamba",
+              3537052,
+              "0.72",
+              "1.82"
+            ],
+            [
+              "Truncated U-Net",
+              "pointwise",
+              311196,
+              "0.24",
+              "0.35"
+            ],
+            [
+              "Truncated U-Net",
+              "mamba",
+              3932444,
+              "0.48",
+              "1.54"
+            ]
+          ],
+          "source": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json"
+        },
+        {
+          "type": "text",
+          "text": "Число замороженных параметров — 0. Время включает валидацию и запись checkpoint."
+        }
+      ]
+    },
+    {
+      "section": "cost",
+      "title": "15. Ресурсный итог эксперимента",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Пилоты, обучение и оценка заняли 9.21 из 72 активных GPU-часов. Прогноз с запасом 30% — 15.21 ч."
+        },
+        {
+          "type": "text",
+          "text": "Учёт исключает время отключения ПК. После восстановления продолжен тот же checkpoint и использованы семь готовых прогонов."
+        }
+      ]
+    },
+    {
+      "section": "limitations",
+      "title": "12–15. Интерпретация, ограничения и следующий шаг",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "GOAT Test содержит только три исполнения одного гитариста. Отсутствие полной разметки ограничивает обобщение и наблюдаемые ошибки. Покадровый TDR использует совпадения высот с учётом кратности унисонов. При нулевом знаменателе оценка отсутствует."
+        },
+        {
+          "type": "text",
+          "text": "Октябрьский этап с замороженными признаками. Test Tab F1 в среднем 0.1696 у Mamba и 0.3274 у контроля. Условия и расположение Mamba отличались. Для оценки вклада заморозки нужен парный эксперимент при одинаковой архитектуре, данных и инициализации."
+        }
+      ]
+    },
+    {
+      "section": "sources",
+      "title": "16. Источники и воспроизводимость",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Wiggins & Kim. Guitar Tablature Estimation with a Convolutional Neural Network. ISMIR 2019, §4.1 и §4.3."
+        },
+        {
+          "type": "text",
+          "text": "https://archives.ismir.net/ismir2019/paper/000033.pdf"
+        },
+        {
+          "type": "text",
+          "text": "Данные и настройки — исходная регистрация GOAT, registration.json и admission.json. Индекс с SHA-256 находится в results.json."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\admission.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\registration.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\data_admission_masked_v5.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\mel_cache_v1\\registration.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\primary_pairs.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\report_complete.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\resume_20261109_unexpected_shutdown.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_TabCNNBaseline_pointwise\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_TabCNNBaseline_mamba\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_FullFrequencyUNet_pointwise\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_FullFrequencyUNet_mamba\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_TruncatedFrequencyUNet_pointwise\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\pilots\\16_TruncatedFrequencyUNet_mamba\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\final_registry.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\compute_complete.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_42\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_43\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_44\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_42\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_42\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_43\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_43\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_44\\last_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_44\\best_checkpoint.pt",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_mamba_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\FullFrequencyUNet_pointwise_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_mamba_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TabCNNBaseline_pointwise_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_mamba_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\examples.json",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\simple.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\ambiguous.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\transitions.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\evaluation\\TruncatedFrequencyUNet_pointwise_42\\polyphonic.npz",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_mamba_44\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\FullFrequencyUNet_pointwise_44\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_mamba_44\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TabCNNBaseline_pointwise_44\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_mamba_44\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_42\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_43\\training_loss.csv",
+    "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_e2e_20261109\\fits\\TruncatedFrequencyUNet_pointwise_44\\training_loss.csv"
+  ],
+  "footer": "goat_e2e_20261109"
+}

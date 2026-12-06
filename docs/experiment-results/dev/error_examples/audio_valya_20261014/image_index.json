@@ -1,0 +1,417 @@
+[
+  {
+    "title": "Dev: аудио и ошибки",
+    "text": [
+      "Использованы только сохранённые best-модели и Val. Агрегированные метрики не пересчитывались.",
+      "Три закреплённых примера и первые найденные пропуск, ложная нота, неверный лад каждой модели. Порядок: путь трека, кадр, колонка струны.",
+      "Фрагменты ±0,5 с ограничены границами аудио. Амплитуда и спектрограмма - свидетельства для прослушивания, не автоматический детектор истинного onset.",
+      "Исходные WAV/FLAC и labels не изменены. Нельзя заключить, что все аннотированные ноты физически слышны."
+    ],
+    "images": []
+  },
+  {
+    "title": "Пример 1",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 171, 2.736 с. Аудио: fixed_0.wav.",
+      "Тип: закреплённый пример; выбран моделью заранее. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TabCNNBaseline: [1, 25, 25, 25, 1, 1]",
+      "FullFrequencyUNet: [1, 25, 25, 25, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 25, 25, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_00.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 1: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_00.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 2",
+    "text": [
+      "Composers Of MSB - Tropico - gp4",
+      "Центр: кадр 28, 0.448 с. Аудио: fixed_1.wav.",
+      "Тип: закреплённый пример; выбран моделью заранее. 25 означает тишину.",
+      "Target (струны 6→1): [25, 0, 2, 2, 1, 0]",
+      "TabCNNBaseline: [25, 25, 25, 25, 25, 25]",
+      "FullFrequencyUNet: [25, 2, 2, 7, 0, 0]",
+      "TruncatedFrequencyUNet: [25, 3, 2, 2, 0, 0]",
+      "AdditiveFrequencyEncoder: [25, 3, 5, 7, 25, 0]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_01.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 2: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_01.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 3",
+    "text": [
+      "Mercury Rev - Vermillion - gp4",
+      "Центр: кадр 2643, 42.288 с. Аудио: fixed_2.wav.",
+      "Тип: закреплённый пример; выбран моделью заранее. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TabCNNBaseline: [25, 3, 25, 25, 25, 25]",
+      "FullFrequencyUNet: [0, 3, 7, 6, 1, 0]",
+      "TruncatedFrequencyUNet: [25, 3, 5, 2, 25, 0]",
+      "AdditiveFrequencyEncoder: [25, 3, 25, 2, 1, 5]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_02.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 3: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_02.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 4",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 171, 2.736 с. Аудио: TabCNNBaseline_missed.wav.",
+      "Тип: missed; выбран моделью TabCNNBaseline. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TabCNNBaseline: [1, 25, 25, 25, 1, 1]",
+      "FullFrequencyUNet: [1, 25, 25, 25, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 25, 25, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_03.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 4: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_03.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 5",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 168, 2.688 с. Аудио: TabCNNBaseline_false.wav.",
+      "Тип: false; выбран моделью TabCNNBaseline. 25 означает тишину.",
+      "Target (струны 6→1): [25, 25, 25, 25, 25, 25]",
+      "TabCNNBaseline: [25, 25, 25, 25, 1, 0]",
+      "FullFrequencyUNet: [25, 0, 2, 25, 5, 25]",
+      "TruncatedFrequencyUNet: [25, 0, 25, 7, 8, 0]",
+      "AdditiveFrequencyEncoder: [25, 2, 25, 25, 3, 25]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_04.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 5: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_04.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 6",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 203, 3.248 с. Аудио: TabCNNBaseline_wrong.wav.",
+      "Тип: wrong; выбран моделью TabCNNBaseline. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TabCNNBaseline: [1, 3, 2, 2, 1, 1]",
+      "FullFrequencyUNet: [1, 3, 3, 2, 1, 1]",
+      "TruncatedFrequencyUNet: [1, 3, 3, 2, 1, 1]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 2, 1, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_05.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 6: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_05.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 7",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 171, 2.736 с. Аудио: FullFrequencyUNet_missed.wav.",
+      "Тип: missed; выбран моделью FullFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "FullFrequencyUNet: [1, 25, 25, 25, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 25, 25, 1]",
+      "TabCNNBaseline: [1, 25, 25, 25, 1, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_06.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 7: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_06.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 8",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 167, 2.672 с. Аудио: FullFrequencyUNet_false.wav.",
+      "Тип: false; выбран моделью FullFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [25, 25, 25, 25, 25, 25]",
+      "FullFrequencyUNet: [0, 25, 25, 25, 25, 25]",
+      "TruncatedFrequencyUNet: [25, 2, 25, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [25, 25, 25, 7, 25, 25]",
+      "TabCNNBaseline: [25, 25, 25, 25, 25, 25]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_07.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 8: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_07.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 9",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 172, 2.752 с. Аудио: FullFrequencyUNet_wrong.wav.",
+      "Тип: wrong; выбран моделью FullFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "FullFrequencyUNet: [1, 0, 3, 2, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 2, 25, 1]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 2, 25, 1]",
+      "TabCNNBaseline: [1, 3, 3, 2, 1, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_08.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 9: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_08.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 10",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 171, 2.736 с. Аудио: TruncatedFrequencyUNet_missed.wav.",
+      "Тип: missed; выбран моделью TruncatedFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 25, 25, 1]",
+      "TabCNNBaseline: [1, 25, 25, 25, 1, 1]",
+      "FullFrequencyUNet: [1, 25, 25, 25, 25, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_09.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 10: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_09.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 11",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 167, 2.672 с. Аудио: TruncatedFrequencyUNet_false.wav.",
+      "Тип: false; выбран моделью TruncatedFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [25, 25, 25, 25, 25, 25]",
+      "TruncatedFrequencyUNet: [25, 2, 25, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [25, 25, 25, 7, 25, 25]",
+      "TabCNNBaseline: [25, 25, 25, 25, 25, 25]",
+      "FullFrequencyUNet: [0, 25, 25, 25, 25, 25]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_10.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 11: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_10.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 12",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 173, 2.768 с. Аудио: TruncatedFrequencyUNet_wrong.wav.",
+      "Тип: wrong; выбран моделью TruncatedFrequencyUNet. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "TruncatedFrequencyUNet: [25, 0, 3, 2, 1, 1]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 2, 25, 1]",
+      "TabCNNBaseline: [1, 3, 3, 2, 1, 1]",
+      "FullFrequencyUNet: [1, 0, 3, 2, 1, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_11.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 12: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_11.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 13",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 171, 2.736 с. Аудио: AdditiveFrequencyEncoder_missed.wav.",
+      "Тип: missed; выбран моделью AdditiveFrequencyEncoder. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "AdditiveFrequencyEncoder: [1, 3, 3, 25, 25, 1]",
+      "TabCNNBaseline: [1, 25, 25, 25, 1, 1]",
+      "FullFrequencyUNet: [1, 25, 25, 25, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 25, 3, 25, 25, 25]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_12.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 13: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_12.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 14",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 167, 2.672 с. Аудио: AdditiveFrequencyEncoder_false.wav.",
+      "Тип: false; выбран моделью AdditiveFrequencyEncoder. 25 означает тишину.",
+      "Target (струны 6→1): [25, 25, 25, 25, 25, 25]",
+      "AdditiveFrequencyEncoder: [25, 25, 25, 7, 25, 25]",
+      "TabCNNBaseline: [25, 25, 25, 25, 25, 25]",
+      "FullFrequencyUNet: [0, 25, 25, 25, 25, 25]",
+      "TruncatedFrequencyUNet: [25, 2, 25, 25, 25, 25]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_13.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 14: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_13.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 15",
+    "text": [
+      "Bowie, David - The Prettiest Star - gp4",
+      "Центр: кадр 205, 3.280 с. Аудио: AdditiveFrequencyEncoder_wrong.wav.",
+      "Тип: wrong; выбран моделью AdditiveFrequencyEncoder. 25 означает тишину.",
+      "Target (струны 6→1): [1, 3, 3, 2, 1, 1]",
+      "AdditiveFrequencyEncoder: [0, 3, 3, 4, 25, 1]",
+      "TabCNNBaseline: [0, 3, 7, 4, 25, 1]",
+      "FullFrequencyUNet: [1, 3, 3, 2, 25, 1]",
+      "TruncatedFrequencyUNet: [25, 3, 3, 25, 25, 1]"
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\example_14.png"
+    ],
+    "source": "examples.json"
+  },
+  {
+    "title": "Пример 15: прогнозы рядом с разметкой",
+    "text": [
+      "Класс 25 = тишина. Все численные значения соседних кадров сохранены в examples.json."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\predictions_14.png"
+    ],
+    "source": "examples.json"
+  }
+]

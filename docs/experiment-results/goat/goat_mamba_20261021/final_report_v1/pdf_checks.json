@@ -1,0 +1,120 @@
+{
+  "complete": true,
+  "pdf_sha256": "18746062fc1ce896645df0ae7bef44e6c77f79dce198719a4d3bf7361bcbb542",
+  "pages": 15,
+  "min_text_points": 11.0,
+  "raster_chart_min_font_points": 11,
+  "render_tool": "Poppler pdftoppm -r110 -png",
+  "reviewed_by": "assistant visual inspection of all 15 PNG pages; revised pages12/14 re-inspected",
+  "visual_pass": true,
+  "no_clipping_or_overlap": true,
+  "cyrillic_readback_pass": true,
+  "reviewed_at": "2026-10-25T06:17:25.108093+05:00",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-01.png",
+      "sha256": "c5dcb14aa32f3e484cb2ea297463af68a49b57a2bdb21efd51840ff297d76ef4",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-02.png",
+      "sha256": "63f0e5bfa20f41c0693f95e8c3ac78d2cf825363b8a4f5457249cabc5a9379ed",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-03.png",
+      "sha256": "e14f4cf0571c11ffc3db101b3b390f5e27bfaa719cb54a9cca6642e6737da35b",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-04.png",
+      "sha256": "bb4054e86783a10f8a7d699b21b387c0feafbc56063a9e6074729f79d1662ae5",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-05.png",
+      "sha256": "a8a6f3211cadc9ee49bdd11a8beebd7e2d47b22532fc4b479db4916bcaed4c02",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 6,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-06.png",
+      "sha256": "b523715842aefe435ccf5a3626fad1cee766dec49084057c59332caadb997700",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 7,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-07.png",
+      "sha256": "03bdaba38bfea85d072445bf5e8514bc75d3ed882a0fb05c04649f608b156525",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 8,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-08.png",
+      "sha256": "9f983bbe2bfb9826790b25c76a634514a39d4a340a73e5adfe79dfa37225ad61",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 9,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-09.png",
+      "sha256": "d3c9f4916664619b438ab006c3221eb01f9f00be6b678b8e903b09374664e0f7",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 10,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-10.png",
+      "sha256": "8db8399800e34e1161dcb330ce8b0240044944a00e618d9d35c0a3d6a2358182",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 11,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-11.png",
+      "sha256": "cb5fdf0b149f3de254d07863b1b240188d8c03c6c437c3a4ea2015f7997e4945",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 12,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-12.png",
+      "sha256": "72367cf4157e6cf5a4519b8f0c65781ed05fbd370a5d51161d70aebd267703e1",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 13,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-13.png",
+      "sha256": "6227197680d6810920592ed09a6b2713c53d87c053bfe454edd1b9f6b8d2cc05",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 14,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-14.png",
+      "sha256": "d4fb19a20c84c37a2e83c9846b0660364039489016ea85babebef433623675ab",
+      "visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "page": 15,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\final_report_v1\\pages\\page-15.png",
+      "sha256": "4ae986031e1c425d3e5c6aab139fc039f93fd351fd07f7d308b46683e0d87622",
+      "visually_reviewed": true,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "report_complete": true,
+  "recorded_at": "2026-11-10T05:15:26+05:00",
+  "fits": 18,
+  "evaluations": 18,
+  "checkpoints_verified": 36,
+  "epochs_per_fit": 5,
+  "visual_pages_checked": 33,
+  "gpu_used_seconds": 33169.68847610017,
+  "registry_sha256": "ffe455711e9215c656ce999d4d3e657f56d3ec4fa3e527743761df3c0b064b56",
+  "compute_sha256": "6899a41364e5b06c02bfb018a787b956ae1ee9843f1a9d190ca59b1ecbe3a31a",
+  "outputs": {
+    "REPORT.pdf": "4ea7eaa41c9fbe9db8af32d90f78615ed75d93d4a3f9747c2ccea666ad8de3b4",
+    "REPORT.md": "37424ae17e83f20f09b56016a846961534f56510fe0947c4224a5663c277c6b4",
+    "results.json": "ba9678f50ce3eb2b2793dd52466bceb9888dc0e5cf6e9865493c43deb1fdc314",
+    "report_spec.json": "7d87c591bda2d59881fafeee0711395a76a8d030b0035260b6e57451727c2448",
+    "pdf_checks.json": "eb93f4fdc7f86450b2ee275b91961c59a81da256da37af09ef47bf7cf843c11a"
+  }
+}

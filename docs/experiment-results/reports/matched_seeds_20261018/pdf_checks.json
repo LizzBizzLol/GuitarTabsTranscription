@@ -1,0 +1,8 @@
+{
+  "pages": 5,
+  "minimum_text_pt": 11.0,
+  "visual_review_pending": false,
+  "reviewed_pages": [1, 2, 3, 4, 5],
+  "reviewed_at": "2026-10-18T19:54:00+05:00",
+  "findings": "All five rendered pages visually inspected: readable Cyrillic, charts, labels and complete tables; native text minimum 11 pt."
+}

@@ -1,0 +1,156 @@
+{
+  "complete": true,
+  "attempt": "architectures_20261015",
+  "batch_size": 256,
+  "reports": [
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "complete": true,
+      "parameters": 2054620,
+      "batch_size": 256,
+      "settings": {
+        "seed": 42,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "epochs": 1,
+        "precision": "float32",
+        "context_frames": 1,
+        "silence_weight": 0.1,
+        "num_workers": 0
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 1.9839851623401046,
+          "validation": {
+            "loss": 2.4928080439567566,
+            "active_f1": 0.43502574116811643,
+            "non_silent_accuracy": 0.5222163026105487,
+            "pred_silence_ratio": 0.7325236002604166,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 4901,
+            "false_positive": 8246,
+            "false_negative": 4484,
+            "examples": 8192
+          }
+        }
+      ],
+      "validation": {
+        "loss": 2.4928080439567566,
+        "active_f1": 0.43502574116811643,
+        "non_silent_accuracy": 0.5222163026105487,
+        "pred_silence_ratio": 0.7325236002604166,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 4901,
+        "false_positive": 8246,
+        "false_negative": 4484,
+        "examples": 8192
+      },
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "runtime": {
+        "phases": {
+          "export": 4.9763157999987016,
+          "checkpoint": 12.26550740001403,
+          "training": 39.8286104999861,
+          "validation": 2.457182500002091
+        },
+        "peak_ram_bytes": 1454465024,
+        "peak_gpu_bytes": 663316480,
+        "initialization_seconds": 1.5590213000032236
+      },
+      "frames_per_second": 822.7251613513215,
+      "invocation_seconds": 66.13898799999879,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\batch_256\\FrequencyUNetPlusPlus\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 9556.484193440878,
+      "estimated_val_5_epochs_seconds": 300.34046913630294
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "complete": true,
+      "parameters": 2278204,
+      "batch_size": 256,
+      "settings": {
+        "seed": 42,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.0,
+        "epochs": 1,
+        "precision": "float32",
+        "context_frames": 1,
+        "silence_weight": 0.1,
+        "num_workers": 0
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 2.3846772331744432,
+          "validation": {
+            "loss": 2.482183314859867,
+            "active_f1": 0.41241723278011866,
+            "non_silent_accuracy": 0.5110282365476825,
+            "pred_silence_ratio": 0.7177530924479166,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 4796,
+            "false_positive": 9077,
+            "false_negative": 4589,
+            "examples": 8192
+          }
+        }
+      ],
+      "validation": {
+        "loss": 2.482183314859867,
+        "active_f1": 0.41241723278011866,
+        "non_silent_accuracy": 0.5110282365476825,
+        "pred_silence_ratio": 0.7177530924479166,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 4796,
+        "false_positive": 9077,
+        "false_negative": 4589,
+        "examples": 8192
+      },
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "runtime": {
+        "phases": {
+          "export": 5.105847699996957,
+          "checkpoint": 10.951674199939589,
+          "training": 38.50682590006909,
+          "validation": 1.619470600002387
+        },
+        "peak_ram_bytes": 1559678976,
+        "peak_gpu_bytes": 473446912,
+        "initialization_seconds": 0.06416360000002896
+      },
+      "frames_per_second": 850.9660101572072,
+      "invocation_seconds": 61.40019109999412,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\architecture_pilots\\architectures_20261015\\batch_256\\FrequencyLinkNet\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 9239.334951283789,
+      "estimated_val_5_epochs_seconds": 197.94726674015993
+    }
+  ],
+  "settings": {
+    "seed": 42,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0,
+    "epochs": 1,
+    "precision": "float32",
+    "context_frames": 1,
+    "silence_weight": 0.1,
+    "num_workers": 0
+  },
+  "train_frames": 32768,
+  "val_frames": 8192,
+  "full_train_frames": 1572472,
+  "full_val_frames": 200261,
+  "group_coverage": {
+    "train": 132,
+    "val": 17
+  },
+  "initialization_seconds": 95.9056247999979,
+  "reference_pilot": "1791825566421807200",
+  "test_used": false,
+  "guitarset_used": false,
+  "main_training_started": false
+}

@@ -1,0 +1,40 @@
+{
+  "mechanical_pass": true,
+  "pages": 5,
+  "min_text_points": 11.0,
+  "pdf_sha256": "4099694c37163754011da4a1d708b0f34f7d8fc03821b6ebe87091eaf28ee855",
+  "visual_qa_complete": true,
+  "review_method": "Assistant viewed every Poppler PNG after the last content revision",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\pages\\page-1.png",
+      "sha256": "6a8ffbd0fa830432db27cb42f287e7327fc70ca7bd0955f7f5c7b70e40e4f65a",
+      "visually_reviewed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\pages\\page-2.png",
+      "sha256": "9d11cf4647781e60bd289598761293238efe68dab8b1d68ef158b2a1a8937e0d",
+      "visually_reviewed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\pages\\page-3.png",
+      "sha256": "ce795fa2ff6a285621460a28d055fc1b56a55b02caa9486e0417b50d3da80a1e",
+      "visually_reviewed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\pages\\page-4.png",
+      "sha256": "97755aad80f65021fcbb978d24f9810bf3763e1156898e732d80e57a98339760",
+      "visually_reviewed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\pages\\page-5.png",
+      "sha256": "eaa1d9fcbf186b32b7b0183fb5f01c2f9389cd47c8807da9be0478504e3da3e2",
+      "visually_reviewed": true
+    }
+  ]
+}

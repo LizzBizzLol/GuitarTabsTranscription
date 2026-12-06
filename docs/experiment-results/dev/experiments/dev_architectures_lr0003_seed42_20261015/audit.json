@@ -1,0 +1,24 @@
+{
+  "complete": true,
+  "findings": [
+    {
+      "model": "FrequencyUNetPlusPlus",
+      "last_step": 30715,
+      "best_epoch": 1,
+      "checkpoint_hashes": {
+        "best": "a8046cee422c271bfe6dda43dac079c003f08f60b1f6f5f8ad2a21ed98e091fc",
+        "last": "7b3276012c2d1f06154ef7debda33d9ba249e9303d931c09e77ee156786c55e1"
+      }
+    },
+    {
+      "model": "FrequencyLinkNet",
+      "last_step": 30715,
+      "best_epoch": 1,
+      "checkpoint_hashes": {
+        "best": "e2c14b6d6bc2cabf0c8080a0469337cd40cf6390113a4199cb7a3cc7e96bf042",
+        "last": "7b262c32c964dd9ed690470adb8f42ad2a223dfaab679b4d2c5eeca8b172e2d9"
+      }
+    }
+  ],
+  "no_training": true
+}

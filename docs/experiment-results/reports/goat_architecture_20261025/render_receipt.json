@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "style": {
+    "body_size": 11.5,
+    "minimum_size": 11,
+    "heading_size": 18,
+    "leading": 15,
+    "margin": 42,
+    "accent": "#176b82",
+    "text": "#222222",
+    "table_fill": "#e5eff2"
+  },
+  "expected_pages": 5,
+  "visual_qa_complete": false,
+  "pdf_sha256": "4099694c37163754011da4a1d708b0f34f7d8fc03821b6ebe87091eaf28ee855",
+  "sources": [
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\core.py",
+      "sha256": "615e48df382d3bda380eaa8c6a53a24f1f5bec9763356838f095069eb15f21b0"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\graph_backend.py",
+      "sha256": "cc5000e1d6d26c1238dadbe742869c6a8de0aa3fd16ffcc8b663a891f2628943"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\official_backend.py",
+      "sha256": "8d31ed0211854c7ff8060f77ed6842f5f3833b5b34df66fc96aa6400af7a67e5"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\final_selection.json",
+      "sha256": "cc2124c31863ffaba23ce1b9fd74232468850988f827b826c129bf8ae9c1ae0d"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\frozen_registry.json",
+      "sha256": "8a31a7160064d80a05f9655ae21c1ad7b750fd858eaa21935c7fc9f07580a8e8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\registration.json",
+      "sha256": "3b5ce3ce3084d05c0359a28877a7274eafe203693a5f5176d89b51caa74f8a89"
+    },
+    {
+      "path": "WSL GOAT-Ubuntu-24.04:/opt/goat/lib/python3.12/site-packages/mamba_ssm/modules/mamba_simple.py",
+      "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3"
+    }
+  ],
+  "figures": [
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\01_overview.png",
+      "sha256": "47998e4cb5d3821eca17b768e0b123bd49130e788a849872173dbc691ae39ea1",
+      "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\02_pointwise.png",
+      "sha256": "f4585a3562715285d486cbd48a613df87229d8061a58f6f806ee15f431522330",
+      "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\03_bidirectional.png",
+      "sha256": "fc8543a9525024088e478217d1864702c06d2572a0bc9c9dee7271c60c21aa48",
+      "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\04_mamba_block.png",
+      "sha256": "a3b477f2384a2352eae05d64921ad8a5872fed4dd8a708cbf4caa0e7c88e5411",
+      "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\05_windows.png",
+      "sha256": "f03fe6e48f53d1a7ede1a2033fb9ad61524c9dc475f7ce146243ceb9d496748f",
+      "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+    }
+  ]
+}

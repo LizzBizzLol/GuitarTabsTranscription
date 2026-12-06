@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "kind": "architecture",
+  "title": "GOAT: архитектуры pointwise и Mamba",
+  "subtitle": "По фактическому коду завершённого опыта, без нового обучения",
+  "footer": "GOAT / 25.10.2026 / B: batch, T: кадры, D: признаки / logits: оценки классов до argmax",
+  "sources": [
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\core.py",
+      "sha256": "615e48df382d3bda380eaa8c6a53a24f1f5bec9763356838f095069eb15f21b0"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\graph_backend.py",
+      "sha256": "cc5000e1d6d26c1238dadbe742869c6a8de0aa3fd16ffcc8b663a891f2628943"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\official_backend.py",
+      "sha256": "8d31ed0211854c7ff8060f77ed6842f5f3833b5b34df66fc96aa6400af7a67e5"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\final_selection.json",
+      "sha256": "cc2124c31863ffaba23ce1b9fd74232468850988f827b826c129bf8ae9c1ae0d"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\frozen_registry.json",
+      "sha256": "8a31a7160064d80a05f9655ae21c1ad7b750fd858eaa21935c7fc9f07580a8e8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\goat\\goat_mamba_20261021\\training_graphs_v3\\registration.json",
+      "sha256": "3b5ce3ce3084d05c0359a28877a7274eafe203693a5f5176d89b51caa74f8a89"
+    },
+    {
+      "path": "WSL GOAT-Ubuntu-24.04:/opt/goat/lib/python3.12/site-packages/mamba_ssm/modules/mamba_simple.py",
+      "sha256": "a17e4c51b582dc0d4d690a649eba521cd0c1ee3dc8f0473a0967cdc9ec0874e3"
+    }
+  ],
+  "pages": [
+    {
+      "section": "overview",
+      "title": "1. Общая схема: что сравнивается",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\01_overview.png",
+          "height": 360,
+          "caption": "Общий замороженный encoder создаёт покадровый кэш. D=1024 для TabCNNBaseline, 256 для FullFrequencyUNet, 1792 для TruncatedFrequencyUNet. Головы и их адаптеры обучаются независимо; веса и BN encoder заморожены, его Dropout выключен.",
+          "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+        }
+      ]
+    },
+    {
+      "section": "pointwise",
+      "title": "2. Pointwise: каждый кадр отдельно",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\02_pointwise.png",
+          "height": 360,
+          "caption": "Pointwise: y[t]=f(z[t]); соседние кадры не участвуют. В код подаётся T65 ради общего batch/crop-процесса, но это не создаёт смешивания по времени. Dropout выключен при eval. Шесть классификаторов предсказывают струны 1–6; sigmoid и обратной подачи прогнозов нет.",
+          "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+        }
+      ]
+    },
+    {
+      "section": "bidirectional",
+      "title": "3. Mamba: два направления по два блока",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\03_bidirectional.png",
+          "height": 360,
+          "caption": "Каждая ветвь имеет собственные веса и два residual-блока. Обратная ветвь читает перевёрнутое время и разворачивается обратно перед concat. Поэтому выход для t учитывает прошлое и будущее внутри окна. Это offline bidirectional-схема, не потоковая Mamba и не четыре последовательных блока одной ветви.",
+          "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+        }
+      ]
+    },
+    {
+      "section": "mamba_block",
+      "title": "4. Что находится внутри Mamba-блока",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\04_mamba_block.png",
+          "height": 360,
+          "caption": "Один блок сохраняет 128 признаков. Внутреннее расширение 256 не равно размеру выхода; 512 - две ветви x/z вместе. SSM state16 - состояние на внутренний канал. Здесь Δ, B, C - параметры SSM, а не размеры тензора. Reference/CUDA Graphs не меняют архитектуру; это не предобученная языковая модель.",
+          "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+        }
+      ]
+    },
+    {
+      "section": "windows",
+      "title": "5. Окно, маски и форма выхода",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\reports\\goat_architecture_20261025\\figures\\05_windows.png",
+          "height": 360,
+          "caption": "Срез 17 targets указан для T33; для T65 он [24:41]. Соседние блоки покрывают targets без повторов. Pointwise использует ту же схему targets, но каждый выход зависит только от своего z[t]. T1-контроль сбрасывает состояние на каждом target. Маски относятся к цели, не являются входом модели.",
+          "source": "core.py: FrozenFeatures / TemporalHead / head_forward / SequenceBlocks; official mamba_simple.py; SHA in sources.json"
+        }
+      ]
+    }
+  ]
+}

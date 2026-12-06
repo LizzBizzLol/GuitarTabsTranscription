@@ -1,0 +1,9 @@
+{
+  "image": "D:\\DATA\\GuitarTabsTranscription\\reports\\dev_controls_20261015\\validation_curves.png",
+  "sources": [
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_fp32_seed42_20261012\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_lr0003_seed42_20261014-2338\\report.json",
+    "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_wd0001_seed42_20261015-night\\report.json"
+  ],
+  "description": "Actual full-Val F1 curves, five epochs, seed42"
+}

@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "cases": 15,
+  "test_used": false,
+  "trained": false,
+  "report": "D:\\DATA\\GuitarTabsTranscription\\dev\\error_examples\\audio_valya_20261014\\REPORT.pdf",
+  "identity": {
+    "source_signature": "0741e8ca0478df6de407ea710287c4bbdf5209dd4934dd8cde874cfc4d6a14ae",
+    "checkpoints": {
+      "TabCNNBaseline": "454e1c188a2bf952e5bab31523874d043866341c2e679003f4de313db607bd13",
+      "FullFrequencyUNet": "7694e0cd79d7e19aa02132234b2985595c89a87955e65d7cc88e422e29aeba42",
+      "TruncatedFrequencyUNet": "16e60bdba8b344449dc95f0641d06c8b96b49b8c66d57a7a24a0a24907e982c4",
+      "AdditiveFrequencyEncoder": "e246218c5eeead2915293c1d74dbd247fcc6c2ffa0829acf178277d641203465"
+    },
+    "examples": {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\dev\\validation_examples.json",
+      "size": 1592,
+      "mtime_ns": 1791824352409583100
+    },
+    "code": "8f1f515107ddadc2d9cfbab34816476520df228c63a04656896bcaa739516379"
+  }
+}

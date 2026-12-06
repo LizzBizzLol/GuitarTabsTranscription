@@ -1,0 +1,196 @@
+{
+  "attempt": "1791825566421807200",
+  "complete": true,
+  "batch_size": 256,
+  "reports": [
+    {
+      "model": "TabCNNBaseline",
+      "batch_size": 256,
+      "initialization_seconds": 1.375658799894154,
+      "training_seconds": 30.580327100120485,
+      "validation_seconds": 1.4650184002239257,
+      "checkpoint_seconds": 0.17561889998614788,
+      "total_seconds": 41.041477899998426,
+      "frames_per_second": 1071.5385709484742,
+      "peak_ram_bytes": 1404841984,
+      "peak_gpu_bytes": 353344000,
+      "validation": {
+        "loss": 2.7041917592287064,
+        "active_f1": 0.34495227075498985,
+        "non_silent_accuracy": 0.5082578582844965,
+        "pred_silence_ratio": 0.6282755533854166,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 4770,
+        "false_positive": 13501,
+        "false_negative": 4615,
+        "examples": 8192
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 2.9442909797653556,
+          "validation": {
+            "loss": 2.7041917592287064,
+            "active_f1": 0.34495227075498985,
+            "non_silent_accuracy": 0.5082578582844965,
+            "pred_silence_ratio": 0.6282755533854166,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 4770,
+            "false_positive": 13501,
+            "false_negative": 4615,
+            "examples": 8192
+          }
+        }
+      ],
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\pilots\\1791825566421807200\\batch_256\\TabCNNBaseline\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 7337.449358487039,
+      "estimated_val_5_epochs_seconds": 179.068633939968
+    },
+    {
+      "model": "FullFrequencyUNet",
+      "batch_size": 256,
+      "initialization_seconds": 0.030130899976938963,
+      "training_seconds": 33.92119689984247,
+      "validation_seconds": 1.7568806000053883,
+      "checkpoint_seconds": 0.1435112999752164,
+      "total_seconds": 43.51122390013188,
+      "frames_per_second": 966.0036494806636,
+      "peak_ram_bytes": 1505210368,
+      "peak_gpu_bytes": 296154112,
+      "validation": {
+        "loss": 2.6844765692949295,
+        "active_f1": 0.41275941583397385,
+        "non_silent_accuracy": 0.5149706979222163,
+        "pred_silence_ratio": 0.7144978841145834,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 4833,
+        "false_positive": 9200,
+        "false_negative": 4552,
+        "examples": 8192
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 2.0762817384675145,
+          "validation": {
+            "loss": 2.6844765692949295,
+            "active_f1": 0.41275941583397385,
+            "non_silent_accuracy": 0.5149706979222163,
+            "pred_silence_ratio": 0.7144978841145834,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 4833,
+            "false_positive": 9200,
+            "false_negative": 4552,
+            "examples": 8192
+          }
+        }
+      ],
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\pilots\\1791825566421807200\\batch_256\\FullFrequencyUNet\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 8139.058278120284,
+      "estimated_val_5_epochs_seconds": 214.74283803569278
+    },
+    {
+      "model": "TruncatedFrequencyUNet",
+      "batch_size": 256,
+      "initialization_seconds": 0.01398789999075234,
+      "training_seconds": 27.791982300346717,
+      "validation_seconds": 1.2990089000668377,
+      "checkpoint_seconds": 0.07195560005493462,
+      "total_seconds": 36.301951500121504,
+      "frames_per_second": 1179.0450801917502,
+      "peak_ram_bytes": 1460617216,
+      "peak_gpu_bytes": 184736256,
+      "validation": {
+        "loss": 2.8969943523406982,
+        "active_f1": 0.30834861993942236,
+        "non_silent_accuracy": 0.38508257858284495,
+        "pred_silence_ratio": 0.7140299479166666,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 3614,
+        "false_positive": 10442,
+        "false_negative": 5771,
+        "examples": 8192
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 3.441218016669154,
+          "validation": {
+            "loss": 2.8969943523406982,
+            "active_f1": 0.30834861993942236,
+            "non_silent_accuracy": 0.38508257858284495,
+            "pred_silence_ratio": 0.7140299479166666,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 3614,
+            "false_positive": 10442,
+            "false_negative": 5771,
+            "examples": 8192
+          }
+        }
+      ],
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\pilots\\1791825566421807200\\batch_256\\TruncatedFrequencyUNet\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 6668.413389860658,
+      "estimated_val_5_epochs_seconds": 158.77735677263487
+    },
+    {
+      "model": "AdditiveFrequencyEncoder",
+      "batch_size": 256,
+      "initialization_seconds": 0.028321699937805533,
+      "training_seconds": 31.244992600288242,
+      "validation_seconds": 1.4465032999869436,
+      "checkpoint_seconds": 0.21046510012820363,
+      "total_seconds": 39.93973400001414,
+      "frames_per_second": 1048.744047380498,
+      "peak_ram_bytes": 1537589248,
+      "peak_gpu_bytes": 320911872,
+      "validation": {
+        "loss": 2.702734559774399,
+        "active_f1": 0.4120376393044534,
+        "non_silent_accuracy": 0.5062333510921684,
+        "pred_silence_ratio": 0.7217610677083334,
+        "ref_silence_ratio": 0.8090616861979166,
+        "true_positive": 4751,
+        "false_positive": 8925,
+        "false_negative": 4634,
+        "examples": 8192
+      },
+      "history": [
+        {
+          "epoch": 0,
+          "train_loss": 2.187846208922565,
+          "validation": {
+            "loss": 2.702734559774399,
+            "active_f1": 0.4120376393044534,
+            "non_silent_accuracy": 0.5062333510921684,
+            "pred_silence_ratio": 0.7217610677083334,
+            "ref_silence_ratio": 0.8090616861979166,
+            "true_positive": 4751,
+            "false_positive": 8925,
+            "false_negative": 4634,
+            "examples": 8192
+          }
+        }
+      ],
+      "global_step": 128,
+      "resume_verified": true,
+      "completed_restore_verified": true,
+      "checkpoint": "D:\\DATA\\GuitarTabsTranscription\\dev\\pilots\\1791825566421807200\\batch_256\\AdditiveFrequencyEncoder\\last_checkpoint.pt",
+      "estimated_train_5_epochs_seconds": 7496.929321923897,
+      "estimated_val_5_epochs_seconds": 176.80554038005695
+    }
+  ],
+  "dataset_initialization_seconds": 1.3451741999015212,
+  "packing_seconds": 12.788599900202826,
+  "manifest": "D:\\DATA\\GuitarTabsTranscription\\dev\\prepared\\manifest.json",
+  "selection": "D:\\DATA\\GuitarTabsTranscription\\dev\\pilots\\1791825566421807200\\selection.json",
+  "forecast_caveat": "Small frame subset; cache residency differs. Val/checkpoint/artifacts separate; not a guaranteed wall time."
+}

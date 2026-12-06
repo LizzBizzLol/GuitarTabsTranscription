@@ -1,0 +1,1246 @@
+{
+  "schema_version": 1,
+  "kind": "research",
+  "title": "GuitarSet · Truncated U-Net + Mamba",
+  "subtitle": "Отчёт о реализации и сравнении. Fold 01.",
+  "pages": [
+    {
+      "section": "summary",
+      "title": "1. Truncated U-Net + Mamba · сравнение на GuitarSet",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Завершены девять запусков по пять эпох и девять оценок по заранее закреплённым checkpoint. Сравнение проверяет новую конфигурацию целиком, включая точку вставки и размер Mamba. Средняя разница Test Tab F1 «после − до» -0,0845."
+        },
+        {
+          "type": "text",
+          "text": "Фактический расход 2,896 из 24 активных GPU-ч. Сравнение построено на заранее выбранном GuitarSet fold 01. Дата отчёта 2026-11-29."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact Match"
+            ],
+            [
+              "Покадровая",
+              "0,5356",
+              "0,5837",
+              "0,9119",
+              "0,2106"
+            ],
+            [
+              "Mamba до объединения",
+              "0,7111",
+              "0,7363",
+              "0,9629",
+              "0,4412"
+            ],
+            [
+              "Mamba после объединения",
+              "0,6265",
+              "0,6610",
+              "0,9434",
+              "0,2970"
+            ]
+          ],
+          "source": "Средние Test-метрики по трём seed"
+        },
+        {
+          "type": "text",
+          "text": "Новая модель уступила прежней по всем четырём Test-метрикам на каждом seed. Один fit новой модели занял в среднем 32,5 мин, прежней 12,7 мин. Для условий этой серии прежняя вставка дала лучшее качество при меньшем времени обучения."
+        },
+        {
+          "type": "text",
+          "text": "Вопрос для Вали: может ли Mamba после объединения признаков трёх уровней улучшить определение струны и лада относительно прежней вставки в глубокую карту? Потенциальный выигрыш должен оправдать рост времени и памяти."
+        }
+      ]
+    },
+    {
+      "section": "protocol",
+      "title": "2. Протокол и выбор checkpoint",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Три модели, seed 42/43/44. Начальные параметры Encoder и голов одинаковы внутри seed. Весовые параметры Encoder, голов и временных блоков обучаемы. Во всех трёх вариантах BatchNorm использует фиксированные статистики, его масштаб и смещение обучаются."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Параметр",
+              "Значение"
+            ],
+            [
+              "Оптимизация",
+              "AdamW, LR 0,0003, WD 0, FP32, пять эпох"
+            ],
+            [
+              "Общий батч",
+              "16"
+            ],
+            [
+              "Loss",
+              "Маскированная cross-entropy, вес класса тишины 0,1"
+            ],
+            [
+              "Отбор",
+              "Максимум Validation Tab F1, при равенстве более ранняя эпоха"
+            ],
+            [
+              "Шкала",
+              "Струна × лад в кадре, макросреднее по исполнениям"
+            ],
+            [
+              "Проверка Test",
+              "Доступ после закрепления всех 9 лучших и последних checkpoint"
+            ]
+          ],
+          "source": "registration.json, engine.py и e2e_model.py"
+        },
+        {
+          "type": "text",
+          "text": "Пилоты используют только Train и Validation. Длительность прогнозируется по 75-му процентилю времени Train-батча, среднему времени Validation-батча и запасу 30%."
+        }
+      ]
+    },
+    {
+      "section": "architecture",
+      "title": "3. Модель Вали · последовательность после объединения",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\architecture.png",
+          "caption": "T=33 в эксперименте. Общий Encoder обрабатывает и восстанавливает порядок B×T.",
+          "source": "truncated_unet_mamba.py, truncated_mamba_worker.py",
+          "height": 268
+        },
+        {
+          "type": "text",
+          "text": "Три карты Encoder имеют [B·T,32,256], [B·T,64,128], [B·T,128,64]. Pooling оставляет 8 частотных позиций на канал. После объединения 1792 признака поступают в два блока Mamba-1 по одному на направление. Параметры d_state=16, d_conv=4 и expand=2. Итоги направлений усредняются."
+        }
+      ]
+    },
+    {
+      "section": "architecture",
+      "title": "4. Контроли и границы сравнения",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "До классификаторов",
+              "Изменяемое представление"
+            ],
+            [
+              "Покадровая",
+              "Объединение трёх уровней",
+              "Каждый кадр независимо"
+            ],
+            [
+              "Mamba до объединения",
+              "2 блока на направление, dropout 0,1",
+              "Глубокая карта 128×64 через адаптер 128"
+            ],
+            [
+              "Mamba после объединения",
+              "1 блок на направление, выходы усредняются",
+              "Объединённая последовательность [B,T,1792]"
+            ]
+          ],
+          "source": "truncated_unet_mamba.py, e2e_model.py"
+        },
+        {
+          "type": "text",
+          "text": "Все варианты сохраняют три skip-карты, частотный pooling и шесть независимых голов. Декодер отсутствует. Оба варианта Mamba работают офлайн и используют будущие кадры через обратное направление. При одинаковой разметке разница между Mamba-вариантами включает ширину, глубину и объединение направлений."
+        }
+      ]
+    },
+    {
+      "section": "data",
+      "title": "5. GuitarSet · данные и метрики",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Часть",
+              "Исполнения",
+              "Кадры",
+              "Исполнители"
+            ],
+            [
+              "train",
+              237,
+              451973,
+              "00, 03, 04, 05"
+            ],
+            [
+              "val",
+              60,
+              114290,
+              "02"
+            ],
+            [
+              "test",
+              60,
+              114290,
+              "01"
+            ]
+          ],
+          "source": "Закреплённый manifest fold01.json"
+        },
+        {
+          "type": "text",
+          "text": "Mono mic, 16 кГц. STFT 2048 (Hann, centered), шаг 256 отсчётов (16 мс). 256 амплитуд HTK Mel, log10 с 1e−5, без дополнительной нормализации. Окно 33 кадра, центральная область 17 кадров, шаг 17. Повтор последнего доступного кадра формирует вход на краю, маска исключает добавленные и неизвестные цели."
+        },
+        {
+          "type": "text",
+          "text": "Tab F1 сравнивает пару струна–лад. Pitch F1 сравнивает высоту на размеченных струнах с учётом кратности. TDR — отношение совпавших позиций к совпавшим высотам. Exact Match использует кадры с шестью известными струнами. Класс 25 обозначает тишину."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "6. Test по каждому seed",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Seed",
+              "Best",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact"
+            ],
+            [
+              "Кадровая",
+              42,
+              5,
+              "0,5391",
+              "0,5853",
+              "0,9155",
+              "0,2090"
+            ],
+            [
+              "Кадровая",
+              43,
+              4,
+              "0,5371",
+              "0,5866",
+              "0,9095",
+              "0,2171"
+            ],
+            [
+              "Кадровая",
+              44,
+              4,
+              "0,5307",
+              "0,5792",
+              "0,9106",
+              "0,2056"
+            ],
+            [
+              "До",
+              42,
+              5,
+              "0,7223",
+              "0,7470",
+              "0,9642",
+              "0,4576"
+            ],
+            [
+              "До",
+              43,
+              5,
+              "0,7202",
+              "0,7469",
+              "0,9621",
+              "0,4614"
+            ],
+            [
+              "До",
+              44,
+              4,
+              "0,6906",
+              "0,7150",
+              "0,9624",
+              "0,4047"
+            ],
+            [
+              "После",
+              42,
+              5,
+              "0,6437",
+              "0,6747",
+              "0,9501",
+              "0,3269"
+            ],
+            [
+              "После",
+              43,
+              5,
+              "0,6323",
+              "0,6616",
+              "0,9519",
+              "0,2986"
+            ],
+            [
+              "После",
+              44,
+              4,
+              "0,6036",
+              "0,6466",
+              "0,9281",
+              "0,2656"
+            ]
+          ],
+          "source": "Оценки после final_registry.json"
+        },
+        {
+          "type": "text",
+          "text": "Известных позиций 685 740 из 685 740. Кадров для Exact Match 114 290."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "7. Парные разницы на Test",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вычитание",
+              "Seed",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact Match"
+            ],
+            [
+              "До − Кадровая",
+              42,
+              "+0,1832",
+              "+0,1617",
+              "+0,0487",
+              "+0,2486"
+            ],
+            [
+              "До − Кадровая",
+              43,
+              "+0,1832",
+              "+0,1603",
+              "+0,0526",
+              "+0,2443"
+            ],
+            [
+              "До − Кадровая",
+              44,
+              "+0,1600",
+              "+0,1358",
+              "+0,0518",
+              "+0,1991"
+            ],
+            [
+              "После − Кадровая",
+              42,
+              "+0,1046",
+              "+0,0894",
+              "+0,0346",
+              "+0,1178"
+            ],
+            [
+              "После − Кадровая",
+              43,
+              "+0,0952",
+              "+0,0751",
+              "+0,0423",
+              "+0,0815"
+            ],
+            [
+              "После − Кадровая",
+              44,
+              "+0,0729",
+              "+0,0674",
+              "+0,0175",
+              "+0,0600"
+            ],
+            [
+              "После − До",
+              42,
+              "-0,0786",
+              "-0,0723",
+              "-0,0141",
+              "-0,1307"
+            ],
+            [
+              "После − До",
+              43,
+              "-0,0880",
+              "-0,0853",
+              "-0,0103",
+              "-0,1629"
+            ],
+            [
+              "После − До",
+              44,
+              "-0,0870",
+              "-0,0684",
+              "-0,0342",
+              "-0,1390"
+            ]
+          ],
+          "source": "Один и тот же фолд и seed внутри пары"
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "8. Среднее и стандартное отклонение по seed",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Часть",
+              "Tab F1",
+              "Pitch F1",
+              "TDR",
+              "Exact"
+            ],
+            [
+              "Кадровая",
+              "train",
+              "0,6200 ± 0,0135",
+              "0,6505 ± 0,0104",
+              "0,9507 ± 0,0062",
+              "0,3035 ± 0,0147"
+            ],
+            [
+              "Кадровая",
+              "val",
+              "0,5556 ± 0,0066",
+              "0,6097 ± 0,0070",
+              "0,9084 ± 0,0018",
+              "0,2055 ± 0,0110"
+            ],
+            [
+              "Кадровая",
+              "test",
+              "0,5356 ± 0,0044",
+              "0,5837 ± 0,0039",
+              "0,9119 ± 0,0032",
+              "0,2106 ± 0,0059"
+            ],
+            [
+              "До",
+              "train",
+              "0,8551 ± 0,0174",
+              "0,8571 ± 0,0171",
+              "0,9975 ± 0,0005",
+              "0,6433 ± 0,0339"
+            ],
+            [
+              "До",
+              "val",
+              "0,7485 ± 0,0103",
+              "0,7804 ± 0,0105",
+              "0,9572 ± 0,0014",
+              "0,4628 ± 0,0227"
+            ],
+            [
+              "До",
+              "test",
+              "0,7111 ± 0,0177",
+              "0,7363 ± 0,0184",
+              "0,9629 ± 0,0011",
+              "0,4412 ± 0,0317"
+            ],
+            [
+              "После",
+              "train",
+              "0,7552 ± 0,0234",
+              "0,7666 ± 0,0192",
+              "0,9838 ± 0,0067",
+              "0,4585 ± 0,0404"
+            ],
+            [
+              "После",
+              "val",
+              "0,6659 ± 0,0121",
+              "0,7150 ± 0,0107",
+              "0,9275 ± 0,0036",
+              "0,3353 ± 0,0308"
+            ],
+            [
+              "После",
+              "test",
+              "0,6265 ± 0,0206",
+              "0,6610 ± 0,0141",
+              "0,9434 ± 0,0132",
+              "0,2970 ± 0,0307"
+            ]
+          ],
+          "source": "Macro по записям, затем среднее и выборочное SD по трём seed"
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "9. Кривые обучения",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\curves.png",
+          "caption": "Три линии на вариант показывают три seed.",
+          "source": "training_loss.csv и history из fit receipts",
+          "height": 347
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "Преимущественно одиночные ноты",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\simple.png",
+          "caption": "01_BN1-129-Eb_solo_mic, с кадра 1309, 68 кадров. Красный крест отмечает ошибку на размеченной позиции.",
+          "source": "evaluation\\pointwise_42\\simple.npz · evaluation\\mamba_42\\simple.npz · evaluation\\combined_42\\simple.npz",
+          "height": 315
+        },
+        {
+          "type": "text",
+          "text": "Карты последнего Encoder новой модели усреднены по каналам. Цвет в табулатуре кодирует лад. Серым показаны неизвестные позиции."
+        },
+        {
+          "type": "text",
+          "text": "Пропуск / лишняя активная позиция / другой лад на активной струне: Кадровая 0/72/0, До 0/2/0, После 0/59/0."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "Полифонический фрагмент",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\polyphonic.png",
+          "caption": "01_BN1-129-Eb_comp_mic, с кадра 527, 68 кадров. Красный крест отмечает ошибку на размеченной позиции.",
+          "source": "evaluation\\pointwise_42\\polyphonic.npz · evaluation\\mamba_42\\polyphonic.npz · evaluation\\combined_42\\polyphonic.npz",
+          "height": 315
+        },
+        {
+          "type": "text",
+          "text": "Карты последнего Encoder новой модели усреднены по каналам. Цвет в табулатуре кодирует лад. Серым показаны неизвестные позиции."
+        },
+        {
+          "type": "text",
+          "text": "Пропуск / лишняя активная позиция / другой лад на активной струне: Кадровая 13/93/10, До 13/33/0, После 13/41/16."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "Высоты с несколькими позициями",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\ambiguous.png",
+          "caption": "01_SS1-68-E_comp_mic, с кадра 1904, 68 кадров. Красный крест отмечает ошибку на размеченной позиции.",
+          "source": "evaluation\\pointwise_42\\ambiguous.npz · evaluation\\mamba_42\\ambiguous.npz · evaluation\\combined_42\\ambiguous.npz",
+          "height": 315
+        },
+        {
+          "type": "text",
+          "text": "Карты последнего Encoder новой модели усреднены по каналам. Цвет в табулатуре кодирует лад. Серым показаны неизвестные позиции."
+        },
+        {
+          "type": "text",
+          "text": "Пропуск / лишняя активная позиция / другой лад на активной струне: Кадровая 55/45/182, До 34/51/66, После 73/52/132."
+        }
+      ]
+    },
+    {
+      "section": "results",
+      "title": "Фрагмент с переходами",
+      "blocks": [
+        {
+          "type": "figure",
+          "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\transitions.png",
+          "caption": "01_Funk3-112-C#_comp_mic, с кадра 1343, 68 кадров. Красный крест отмечает ошибку на размеченной позиции.",
+          "source": "evaluation\\pointwise_42\\transitions.npz · evaluation\\mamba_42\\transitions.npz · evaluation\\combined_42\\transitions.npz",
+          "height": 315
+        },
+        {
+          "type": "text",
+          "text": "Карты последнего Encoder новой модели усреднены по каналам. Цвет в табулатуре кодирует лад. Серым показаны неизвестные позиции."
+        },
+        {
+          "type": "text",
+          "text": "Пропуск / лишняя активная позиция / другой лад на активной струне: Кадровая 6/106/13, До 14/89/0, После 4/102/7."
+        }
+      ]
+    },
+    {
+      "section": "cost",
+      "title": "Измеренная стоимость · B=16",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Параметры",
+              "Train p75, мс",
+              "Val, мс",
+              "VRAM, ГиБ",
+              "RAM, ГиБ",
+              "Resume"
+            ],
+            [
+              "После",
+              "40,846,236",
+              "182,9",
+              "72,4",
+              "2,34",
+              "1,61",
+              "Побитовый"
+            ],
+            [
+              "До",
+              "3,932,444",
+              "67,7",
+              "63,9",
+              "2,60",
+              "1,52",
+              "Побитовый"
+            ],
+            [
+              "Кадровая",
+              "311,196",
+              "38,6",
+              "18,9",
+              "0,35",
+              "1,36",
+              "Побитовый"
+            ]
+          ],
+          "source": "pilots/batch*/report.json"
+        },
+        {
+          "type": "text",
+          "text": "VRAM — пиковый резерв аллокатора PyTorch, RAM — наблюдавшийся RSS рабочего процесса. Все пилоты включали реальные Train и Validation батчи или завершились при нехватке памяти."
+        },
+        {
+          "type": "text",
+          "text": "Пилоты учтены в бюджете. Общий прогноз 4,60 GPU-ч, предел допуска 22 ч, жёсткий предел 24 ч."
+        }
+      ]
+    },
+    {
+      "section": "cost",
+      "title": "Время завершённых запусков",
+      "blocks": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Вариант",
+              "Seed",
+              "Fit, мин",
+              "Оценка, мин",
+              "VRAM, ГиБ",
+              "RAM, ГиБ"
+            ],
+            [
+              "Кадровая",
+              42,
+              "7,1",
+              "1,5",
+              "0,35",
+              "1,85"
+            ],
+            [
+              "Кадровая",
+              43,
+              "7,6",
+              "1,4",
+              "0,35",
+              "1,83"
+            ],
+            [
+              "Кадровая",
+              44,
+              "7,6",
+              "1,5",
+              "0,35",
+              "1,84"
+            ],
+            [
+              "До",
+              42,
+              "12,6",
+              "3,7",
+              "1,65",
+              "1,96"
+            ],
+            [
+              "До",
+              43,
+              "12,8",
+              "3,7",
+              "1,65",
+              "1,96"
+            ],
+            [
+              "До",
+              44,
+              "12,7",
+              "3,7",
+              "1,65",
+              "1,96"
+            ],
+            [
+              "После",
+              42,
+              "31,9",
+              "3,9",
+              "2,22",
+              "1,95"
+            ],
+            [
+              "После",
+              43,
+              "32,8",
+              "3,8",
+              "2,22",
+              "1,97"
+            ],
+            [
+              "После",
+              44,
+              "32,7",
+              "3,9",
+              "2,22",
+              "1,95"
+            ]
+          ],
+          "source": "Fit и evaluation receipts"
+        },
+        {
+          "type": "text",
+          "text": "Полный расход по системному счётчику 2,896 GPU-ч, включая пилоты и служебный запуск."
+        }
+      ]
+    },
+    {
+      "section": "limitations",
+      "title": "Границы вывода и следующий вопрос",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Test содержит одного гитариста. 30 композиций встречаются и в Train, и в Test. Этот Test уже использовался в более ранних экспериментах. Разброс seed описывает чувствительность к инициализации в этом фолде."
+        },
+        {
+          "type": "text",
+          "text": "Приоритет следующего сравнения — удержать одинаковую ширину и глубину блока и менять только точку вставки. Гипотеза состоит в том, что доступ ко всем трём масштабам повышает Tab F1 и TDR при сопоставимом GPU-времени. Проверить на тех же seed и дополнительном отложенном гитаристе."
+        },
+        {
+          "type": "text",
+          "text": "Кривые и примеры условны на выбранной архитектуре и фиксированных статистиках BatchNorm. Независимый покадровый Encoder совместим с офлайн Mamba, которая получает полный временной контекст окна."
+        }
+      ]
+    },
+    {
+      "section": "sources",
+      "title": "Проверки и воспроизводимость",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Исходная архитектура и тесты — goat_stage/training/truncated_unet_mamba.py и goat_stage/tests/test_truncated_unet_mamba.py. Адаптер и обучение — truncated_mamba_worker.py. Регистрация, лимит и допуск — truncated_mamba_experiment.py."
+        },
+        {
+          "type": "text",
+          "text": "Тесты проверили одиночный кадр, сохранение временной оси, шесть независимых голов, градиенты, независимость до Mamba и обращение порядка струн. Закреплённые пилоты проверяют реальное обучение и возобновление на CUDA."
+        },
+        {
+          "type": "text",
+          "text": "SHA регистрации 6fb61eb5aa72ebc40f4b70643adfe8d1f244803f750791bd470905c5eb82dc73. Индекс источников, исходные метрики, coverage, знаменатели, стоимость и пары находятся в results.json. Источник макета — docs/report_template.md."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\manifests\\fold01.json",
+      "sha256": "a240ed095df83c61cd6bf9b804e07f29b2c11efeb39280e3e336c7fb4b560646"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\IMPLEMENTATION_ARCHITECTURE.png",
+      "sha256": "7832ee3b66280b1d316fa4b483b24e800aa6d5f054f7c969cbd4ad6f63472374"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\IMPLEMENTATION_REPORT.md",
+      "sha256": "26591f98dcb28ed030655e6a1a6f7f50d189dc0612e412e58f0f6135f8fffe78"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\admission.json",
+      "sha256": "f010e07602bfd5ee39d2810ccd6b023752f8d7ede1ebf0c2a90ab90899d2cd6c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\compute_complete.json",
+      "sha256": "ac6ba7dd2fe1eab6dac145856fcf2c404dbffee90c635ca3f57997bc4dd8e617"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\ambiguous.npz",
+      "sha256": "77d295a165a4c27365785096fdd23db146444152e858762206e379797a61fa1a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\examples.json",
+      "sha256": "eebc24f3a654b19cb4be227872e491d1af80346a89a38773d190304a76192b7b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\polyphonic.npz",
+      "sha256": "e329d9e12445c9ed684bd3d9607b07e9de207179b02f4481392ee26633df50ec"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\report.json",
+      "sha256": "2e14ad0903ee65b8328f070d54346fe5e211a78104028e9d53b8873d393777fc"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\request.json",
+      "sha256": "40e94ba9e071a0951461a61d17a330bc9d7d109ce3ab832e1f55fd4c74318c0e"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\simple.npz",
+      "sha256": "3dc184e7aed3b0b27256c4eb77ee9076171b2ecc4ba1a9cbd67f31b3e497c341"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_42\\transitions.npz",
+      "sha256": "3e0e77669c94ce37cb789b9b679d08e429d51d50d57222d23516e7f4bd85988a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_43\\report.json",
+      "sha256": "1958671ad654e41b59d68a787f857c11d142d6e17e8e188ba935ec0fab2f1434"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_43\\request.json",
+      "sha256": "5767c2cc95e92c218932dc0715c11894edb25bea318c228ecc23578f2a1585af"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_44\\report.json",
+      "sha256": "05aada4bfe9cb48d083be2d38e1dcc4d29b4b3e654ebc84a630d67f27739673b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\combined_44\\request.json",
+      "sha256": "627027b49102d9e21a49a450516a419eea8c9b753aae1e15b47c2e71e0f015f8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\ambiguous.npz",
+      "sha256": "a88e63098522d2466e93e41f8014c535badba7adc842d0265332fb613aac7ffb"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\examples.json",
+      "sha256": "76efdda8b5b6de2244e5d7e77b9903b66865852350f1488f4039cf76b5dee367"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\polyphonic.npz",
+      "sha256": "9f495e6e6d81cfff4cb8c8532a78311c0c29eaf4ba331c2155204f815ca4ca23"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\report.json",
+      "sha256": "2781789cef9c0b1dbf7c502f5552605320931f7ddf087d103c38e4164590557c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\request.json",
+      "sha256": "5b13f1fffacfff5865a7391a61f2f2180b177d931c52d602da2671d65181c6fd"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\simple.npz",
+      "sha256": "8593e45960b3021daeb3e4e0a830f58b0fc504f624ccc894aea1cfca9bd23905"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_42\\transitions.npz",
+      "sha256": "5144506be2a8182e2b5ab3930728dd9a272eab8e40d210e79509c9106cf52674"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_43\\report.json",
+      "sha256": "dde56c70e9a41239be953201df1b77d1755604708b38779ca286350bf04adbfd"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_43\\request.json",
+      "sha256": "7a2d57997de21c247055361de8055dd14db34e022ba7a074d9e20c55b2ca2c02"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_44\\report.json",
+      "sha256": "13d9866f88d6a89d1cd8a1957e1ca5fff3037d72c3834d42e17433ba9e66d0e9"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\mamba_44\\request.json",
+      "sha256": "48cc038353a4a94b3502603795f29140b93d8e1e7d184ea626aee9c809fb7260"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\ambiguous.npz",
+      "sha256": "03e57111493d296d30df86ede77e3af540257b8dfdea85b8ec2d5fcb6182e693"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\examples.json",
+      "sha256": "eebc24f3a654b19cb4be227872e491d1af80346a89a38773d190304a76192b7b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\polyphonic.npz",
+      "sha256": "e24840adc86a5e7fc718cee6c07b926f8c8b284a7218fd123009f8b13d6e3414"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\report.json",
+      "sha256": "2469faf19c802d9aecf5da4a28ac9892d5dba9229f15fb8f242659ac6431664b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\request.json",
+      "sha256": "ff2e90c5735cb9a9e730713a1e3c7f086556ac8818452ed7cbb5bda4016afa04"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\simple.npz",
+      "sha256": "d60b08912d2975a2febf4f36e6777c865c210dfacf5118d797ccd5a9557cf481"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_42\\transitions.npz",
+      "sha256": "5c16f858e7e8a383e442eeed3527f567b9fbad79ebf8f2bc9b9742b0477dba12"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_43\\report.json",
+      "sha256": "58a65713601e26989092c4dc46c065cef140f164af1e228621434bd4314e655a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_43\\request.json",
+      "sha256": "d58a04eb307c44adc4fd6fa45f3d6f6d6ecb6a9f11896ba7237a17f9c1578f9c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_44\\report.json",
+      "sha256": "afa2b8d0281e0c1bc0f1fa4fbd9091b82cd66243baac9458fe5b9bc8046dfc3e"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\evaluation\\pointwise_44\\request.json",
+      "sha256": "12e2b64d782455028e80ef8ba016a292f8c4a0f47488081bca6bfe7177661949"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_registry.json",
+      "sha256": "522f8e0f000fe6a59af2a1b72a98524fa76b66ce59395e9cc77a5acea80718cd"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\final_report_v1\\monitor_status_at_compute_end.json",
+      "sha256": "c39555db399e06bfc0be1d0ed7edc15bb3921208cfad7572d3249b0720399de4"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_42\\best_checkpoint.pt",
+      "sha256": "bdc31700adf448f4c5bbf4423e0520180fb5f821539c3e4b36fe6bb53b15f91b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_42\\last_checkpoint.pt",
+      "sha256": "bdc31700adf448f4c5bbf4423e0520180fb5f821539c3e4b36fe6bb53b15f91b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_42\\report.json",
+      "sha256": "bd9aa9b45a0a3367779843977b8dcba8a9b300c2625683738b20195f3c62d10b"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_42\\training_loss.csv",
+      "sha256": "7e8267fc955d6cc668efb3bbd082d676fc655e540455f51ad833415a9107123e"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_43\\best_checkpoint.pt",
+      "sha256": "84bb3cdcfbb929010b30b48bfbb02a1fefb9f6392826d417130cbd3a0a7cf44a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_43\\last_checkpoint.pt",
+      "sha256": "84bb3cdcfbb929010b30b48bfbb02a1fefb9f6392826d417130cbd3a0a7cf44a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_43\\report.json",
+      "sha256": "59ec634887a415622c3e60c3c918bdcfbc50fb7a02c45fc5178779e2865e8e83"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_43\\training_loss.csv",
+      "sha256": "6c8f0547e98ae0fef4de9366fe2a8ca9d83376b1c56b1ee3713769e2d939e94c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_44\\best_checkpoint.pt",
+      "sha256": "07ecadaa39444e6728255f0cadc4124424b4d8a67c9bacb7a846b5a29a028dce"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_44\\last_checkpoint.pt",
+      "sha256": "a22334ccc0cc170ba9a1ac4f15b8900ab0d5ce0bc43d8d5af6d9fcb8129c1d75"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_44\\report.json",
+      "sha256": "5c059cc8f9fd492cafc57c3ea8b6dc4cee01d7441db552a68dad31dc8c6fa12c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\combined_44\\training_loss.csv",
+      "sha256": "01f36471b6f5125d5b01199ae2874c533c8297d9a9bb2c3a4073c8a7d8901711"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_42\\best_checkpoint.pt",
+      "sha256": "ad5f5fbf0998222806de6243f0a0ae6c4e609f233ea6d04285220ffc830b872f"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_42\\last_checkpoint.pt",
+      "sha256": "ad5f5fbf0998222806de6243f0a0ae6c4e609f233ea6d04285220ffc830b872f"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_42\\report.json",
+      "sha256": "84ae9616bd1b19dbc0c1eab7aec835c4c2a0ad87c65b9c9386587b00981264b3"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_42\\training_loss.csv",
+      "sha256": "493041c22a3dad704f2c0ff186b0fc696988b947b6577d6f699399f101201c10"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_43\\best_checkpoint.pt",
+      "sha256": "36f7514ce30e15d966f427207e1670e2812c870713364057781f25fb317be574"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_43\\last_checkpoint.pt",
+      "sha256": "36f7514ce30e15d966f427207e1670e2812c870713364057781f25fb317be574"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_43\\report.json",
+      "sha256": "491109f855f0b747fbafd01ea823ac9807408c17aa41a18e4a8dfc5eeb90afc9"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_43\\training_loss.csv",
+      "sha256": "66de9a33b40c73914005b0b90b13a42946a0b43361d589a103b5635ea697e3e0"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_44\\best_checkpoint.pt",
+      "sha256": "4e0bec4b1445e73c41b557cced4988c7da4af6d0b6884744eda7f52d2b51da29"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_44\\last_checkpoint.pt",
+      "sha256": "a92b2a49ab05dc36e4c6c8a74a80f1c5a33463038b26532b0a565a9ffcb570cb"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_44\\report.json",
+      "sha256": "7bb60289f341a29a1b1f2922ed769277bd5a4b0162ebba7c80de29d07e08c7ad"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\mamba_44\\training_loss.csv",
+      "sha256": "e0ae30da4a1c69118e3f40a7101cf239a3a8e85f49fd3a4554997c94c5f448da"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_42\\best_checkpoint.pt",
+      "sha256": "8a8e826c4c3e3bf119505959ee8b0d657cab3df2d735086cd0ec367ea7e70d19"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_42\\last_checkpoint.pt",
+      "sha256": "8a8e826c4c3e3bf119505959ee8b0d657cab3df2d735086cd0ec367ea7e70d19"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_42\\report.json",
+      "sha256": "ec15e05cbd9227286cc0834a3c9881137dfb669bcec273a61b40c74f0a98aaa5"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_42\\training_loss.csv",
+      "sha256": "e484ff36fa57bb5fea720bbeccc8683a6df9a514b883cc8bf69cf8d149d17713"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_43\\best_checkpoint.pt",
+      "sha256": "70039fc85dfbe72cff1092de3480c804643cd50e4e8c5406e64df85342f2a5e8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_43\\last_checkpoint.pt",
+      "sha256": "378fb3fca48801f3e92b466974d4b84928e226bccf3a1c622e090bd09aa403e9"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_43\\report.json",
+      "sha256": "81b4770742fc396459f8b9d6b5cdea7c5625f99ec8e5016ee563926d1699cc98"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_43\\training_loss.csv",
+      "sha256": "19135f6dd473aa29504de5506a0f404caafd0b734bb696c151b732df30c1f6f7"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_44\\best_checkpoint.pt",
+      "sha256": "2dc95661d8cd0e199f61aa5c058396c900746c7f4362bcc9d0920dfc8571640c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_44\\last_checkpoint.pt",
+      "sha256": "f3e5f339391ee767882c4143493b8f8378960a3a9386f755c9c6cccef698c066"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_44\\report.json",
+      "sha256": "61fdced41afc4e723759fca538557fbd9a3abb83630483abae4bafa0440ee305"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\fits\\pointwise_44\\training_loss.csv",
+      "sha256": "500ce123e8d61764cb78e12af0f8c09e266a0ad941d6eca96260a2a29fc5c049"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\gpu_budget_24h.json",
+      "sha256": "d01785ca094e276df36b3d3305ef53598e21fe43b750f482151424c75863caa8"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\combined\\report.json",
+      "sha256": "f7dd9d874f6f894436d04651eb2c29bf9ff2d0aba042632629dcd48ebe6504fa"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\combined\\request.json",
+      "sha256": "b172cf478d50de460b6e3ac48fa2d11ea9e134c335621ddd91d8012970bcf91c"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\mamba\\report.json",
+      "sha256": "37b4e92aa75925538d1ec72b9bfacceb0c01feb405e903409cf631ab8d837f9a"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\mamba\\request.json",
+      "sha256": "715dfb3de61d6f842d7d41b10b4a8d9eecd3c8287c974a252596fa79d4ff6c80"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\pointwise\\report.json",
+      "sha256": "ba403ca66a6bf70deb3edefc19ff5fa346a7f9014e60b2c658111c3709694633"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\pilots\\batch16\\pointwise\\request.json",
+      "sha256": "1b40324bc563eea0486aa6e177c93c1a875115cf3c96662e9ccf1b17affa3f79"
+    },
+    {
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\truncated_mamba_20261129\\registration.json",
+      "sha256": "6fb61eb5aa72ebc40f4b70643adfe8d1f244803f750791bd470905c5eb82dc73"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\audio_utils.py",
+      "sha256": "f34cb127c75540d4d9b29df0aeebd55dff77e91328e49f978ffbd852b0c36b98"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\docs\\experiment_protocol.md",
+      "sha256": "4536b7710d406297313cc6f45adc0aa274f0051713991e2f70a443f6214c2d18"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\docs\\glossary.md",
+      "sha256": "265a395df573db1b5499d78d9b4b7626a265cb8c22aa8b8b41821e53109792fc"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\docs\\metrics.md",
+      "sha256": "1409cfae117666c6df0f095475cb571dca63dd81dc7a05985933800d62f517dc"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\docs\\report_template.md",
+      "sha256": "8eb4317f5de0f18d718e42069f3aa3ff9bc9378ec0a402c4b3f18cc232d607d8"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\common.py",
+      "sha256": "92b899c5cf79cf2b84462fee591033f9751956714fc55bb8cce6222bc3be81a2"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\config.json",
+      "sha256": "cfc1cfd06e894bb961bb11bcbfbb02ed26756aeb4504a0637a25df4a1ac4044e"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\tests\\test_truncated_mamba_worker.py",
+      "sha256": "f78ac80fb3589c14b726da0b070b7af4f7fa86d2d24966da925f4e082508184c"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\tests\\test_truncated_unet_mamba.py",
+      "sha256": "49df721fc37d21c5e94f9b45478fd6d2bf55aaedf73b3bf3a95aacabd6778f0b"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\artifact_io.py",
+      "sha256": "4fb546276b1304529bdd1806ee509e8223123af4f61f9d8ed800325151968ea7"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\core.py",
+      "sha256": "615e48df382d3bda380eaa8c6a53a24f1f5bec9763356838f095069eb15f21b0"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\e2e_model.py",
+      "sha256": "2c69368f04bbf3f38dffc14590ef766f60386049b759ac6a82cbf0246714632c"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\e2e_worker.py",
+      "sha256": "f700d8c138e640e75f0a4e53981d18c268722003a128b2db088ef8e3617a3a3b"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\engine.py",
+      "sha256": "334e9e702af958bdf885cc9b6e80c7cf1936c01cd697a19b905cf00d41aaaa25"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\followup_model.py",
+      "sha256": "74698633b349659d13f90db0d6786fcc51640253b12816d3483fd12a86ae7d24"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\followup_worker.py",
+      "sha256": "601238e9387a8b7ff6793c31a877857163425f49f6553adae7e987deeb932a3d"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\gpu_worker.py",
+      "sha256": "3897ba563978f17a40ae6d56fdc8fa76ccdb1dd72f4cc3a8c2a52a06b0a68d10"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\graph_backend.py",
+      "sha256": "cc5000e1d6d26c1238dadbe742869c6a8de0aa3fd16ffcc8b663a891f2628943"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\guitarset_e2e_examples.py",
+      "sha256": "94fc6fe1bfb80940db38fc8812ec0744defb468f9da17977d4288079653eadfc"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\official_backend.py",
+      "sha256": "8d31ed0211854c7ff8060f77ed6842f5f3833b5b34df66fc96aa6400af7a67e5"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\probe_launcher.py",
+      "sha256": "99570f637d02769139c0a50c20fa335b2b19938850f1abb7c6cfbe4ad30e805d"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\shared_status_reader.py",
+      "sha256": "2e41a86479e9bd4ad2353413f396a7ca37260af04ecdee6b2c477172cb5e8de4"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\truncated_mamba_experiment.py",
+      "sha256": "856222e5712d533ed57efa55a9a73d24bd031550a41eb77c212ceec0907500f3"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\truncated_mamba_report.py",
+      "sha256": "bb8436f9944f666505f4dc0452ff29cb6b7baf09dad673c2f5038da48b5b05d8"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\truncated_mamba_worker.py",
+      "sha256": "f23358f7f158d3d2af22e46f744167f9a4060e792097ec105fab3a69dc8d4296"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\truncated_unet_mamba.py",
+      "sha256": "3da29bba0312e337d88bf49b4f13862ca2a5e3c44cf54fb972646be42c5f0aec"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\goat_stage\\training\\view_backend.py",
+      "sha256": "34f709969a5fc0b69981ffa3ea753531de7084cca6c9a02574c00b13b11b2683"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\models.py",
+      "sha256": "f1cba662955c376d8244508823e88123e3c5fbdb1b6b331afcf0e4d4ae737d22"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\process_monitor.py",
+      "sha256": "15518e150cbdc7e57a6bd570c0853a47fea70df729801d85e591db915d084208"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\train_utils.py",
+      "sha256": "3fe6a83b7bf6a41e69170efcdcb897d8d3ef06700156618e7e005b04954da7d8"
+    },
+    {
+      "path": "D:\\GuitarTabsTranscription\\workflow_lock.py",
+      "sha256": "7e7b468be5d8670c87a7a02ec65752ee2285d0b903c47d8fc56277b2969e572c"
+    }
+  ]
+}

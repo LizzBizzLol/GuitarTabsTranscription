@@ -1,0 +1,25 @@
+{
+  "archive": "%USERPROFILE%\\Downloads\\GOAT.zip",
+  "archive_bytes": 11590831149,
+  "metadata": "GOAT/metadata.csv",
+  "rows": 172,
+  "file_extensions": {
+    "csv": 1,
+    "wav": 1204,
+    "txt": 166,
+    "mid": 324,
+    "gp5": 172,
+    "gp": 172
+  },
+  "split": {
+    "train": 165,
+    "test": 7
+  },
+  "performers": {
+    "player1": 132,
+    "player3": 1,
+    "player2": 32,
+    "player4": 7
+  },
+  "inspection": "ZIP directory and metadata only; no full CRC/audio/annotation validation"
+}

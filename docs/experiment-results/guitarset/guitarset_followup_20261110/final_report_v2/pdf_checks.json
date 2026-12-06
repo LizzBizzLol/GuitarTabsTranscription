@@ -1,0 +1,226 @@
+{
+  "mechanical_pass": true,
+  "pages": 36,
+  "min_text_points": 11.0,
+  "pdf_sha256": "1772c531a110a8c8005d172f71f5761cdde0933ed7674342657183417da8c955",
+  "visual_qa_complete": true,
+  "review_method": "Assistant viewed every Poppler PNG after the last content revision",
+  "page_checks": [
+    {
+      "page": 1,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-1.png",
+      "sha256": "ef6f7d44613c016fa1a58053d4ad21c7bf3c6adb84b227c62b1feb01aac709a1",
+      "visually_reviewed": true
+    },
+    {
+      "page": 2,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-2.png",
+      "sha256": "af817c4e2dd0f14e0975f16b2f51863da4ff78539a490f6e7bb43ba94e4ef950",
+      "visually_reviewed": true
+    },
+    {
+      "page": 3,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-3.png",
+      "sha256": "da535b1e504ce97703207a3ea70bc45da5af037baf473620812d313f21e54ad1",
+      "visually_reviewed": true
+    },
+    {
+      "page": 4,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-4.png",
+      "sha256": "a0e9171b18085f4cbc9aa5e914bd96a2cbf92db460b287d73135830f4dd48527",
+      "visually_reviewed": true
+    },
+    {
+      "page": 5,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-5.png",
+      "sha256": "f9769eae41ea86facbef50f5a837fc084dfa5428255039b6e1b38d8e4494c046",
+      "visually_reviewed": true
+    },
+    {
+      "page": 6,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-6.png",
+      "sha256": "46e057dd4c784cd7055a2d295500a9b8fe590bcf845892c40dec8443c7c16297",
+      "visually_reviewed": true
+    },
+    {
+      "page": 7,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-7.png",
+      "sha256": "b298ff33df85327e0d7f54838e3418531af7f54773caf506a3c3f41957b3de61",
+      "visually_reviewed": true
+    },
+    {
+      "page": 8,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-8.png",
+      "sha256": "773632637429ff7eab2230a1d26617711b9e6fa9705cf3a4ad0275c4f8d25094",
+      "visually_reviewed": true
+    },
+    {
+      "page": 9,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-9.png",
+      "sha256": "f953d21c3746c9b90eca1b92490baaff7d7b1b8b0023dd733a362632eabf38d4",
+      "visually_reviewed": true
+    },
+    {
+      "page": 10,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-10.png",
+      "sha256": "75d656002ac968ce0ac0a04be587d2952e2c4313b6ba80648d329030efc5c4d0",
+      "visually_reviewed": true
+    },
+    {
+      "page": 11,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-11.png",
+      "sha256": "692111f5a37ef89c6fad7d5b78b4ec96bb4e4b671e0e27a236aed47423e4072c",
+      "visually_reviewed": true
+    },
+    {
+      "page": 12,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-12.png",
+      "sha256": "a6bb793d55e714cc850ccc6b2f09f1e7c962ac1f8a30dc4c790d73d00af5b48a",
+      "visually_reviewed": true
+    },
+    {
+      "page": 13,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-13.png",
+      "sha256": "02a1c5d36f4d990623a82d07875002ea50312dfcefbf45e4a08351b28fbaf208",
+      "visually_reviewed": true
+    },
+    {
+      "page": 14,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-14.png",
+      "sha256": "68d6700718480b6636d9cbfbbdccb30554d894f3fb38da1e2774d826bbbe19ab",
+      "visually_reviewed": true
+    },
+    {
+      "page": 15,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-15.png",
+      "sha256": "07be48fc6167948b29b5a654efc7aeed88bb78cafa006c93db03e976b8ac07a8",
+      "visually_reviewed": true
+    },
+    {
+      "page": 16,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-16.png",
+      "sha256": "f0ac6fe78bdf37e9393cd982574aa4eb2d7c22714d4f6006e630a1f131e857f1",
+      "visually_reviewed": true
+    },
+    {
+      "page": 17,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-17.png",
+      "sha256": "c78058baa91ce265d65f9a081986869ef374ee1f5e6bc11c235709fcb852b835",
+      "visually_reviewed": true
+    },
+    {
+      "page": 18,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-18.png",
+      "sha256": "9484c918a99db9a0571c74906391f58821726ed43ee38c438d9ea36ed7b9c3b3",
+      "visually_reviewed": true
+    },
+    {
+      "page": 19,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-19.png",
+      "sha256": "5da6b5f35590dc9e9b670410a716668e46e5a7add2c09367b8125b89c18194e6",
+      "visually_reviewed": true
+    },
+    {
+      "page": 20,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-20.png",
+      "sha256": "f95d2766d25a6e6d48dc3ff8ef7cc20d35512e4bd14f2e85c1c55138d39cad64",
+      "visually_reviewed": true
+    },
+    {
+      "page": 21,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-21.png",
+      "sha256": "a0ab35990c2abcc62b1afc82d83f11a2110ed31baf7e05077cef0f59adc9c2b8",
+      "visually_reviewed": true
+    },
+    {
+      "page": 22,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-22.png",
+      "sha256": "57103eb763119d89a83d9fbd93b966714d63ac4253995aaa399fc4a57bd0fc61",
+      "visually_reviewed": true
+    },
+    {
+      "page": 23,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-23.png",
+      "sha256": "146bd3b9a8f8dc8e9ac3b0c0bd9de10c96d729208dd9ba9c255cd519f0e89596",
+      "visually_reviewed": true
+    },
+    {
+      "page": 24,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-24.png",
+      "sha256": "4db12995c61268e5b29ecb66a658d6af79d7c7971d5c18a1f8c5412584e57d55",
+      "visually_reviewed": true
+    },
+    {
+      "page": 25,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-25.png",
+      "sha256": "c637282a669f6e512d5cb2f5e543fc4fa1670de2216b7b92252bff49a3e05be7",
+      "visually_reviewed": true
+    },
+    {
+      "page": 26,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-26.png",
+      "sha256": "68a63440281bdde3bfb0f229b4cc6821f61404e3649d96482ae08b7d060202c2",
+      "visually_reviewed": true
+    },
+    {
+      "page": 27,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-27.png",
+      "sha256": "5ab35eed45adb14c0a3fad0365bba750b5277a0059224023b92eb1b3702c1c44",
+      "visually_reviewed": true
+    },
+    {
+      "page": 28,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-28.png",
+      "sha256": "12ac47ae0159cf70673f72b4155b1c007ac6df4cbdd1b62415be1c8e8df88d9b",
+      "visually_reviewed": true
+    },
+    {
+      "page": 29,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-29.png",
+      "sha256": "7c275ef5f7d25e05eaa9d838d9ad9a38b167b45254dad4824157ed0397f2f2ae",
+      "visually_reviewed": true
+    },
+    {
+      "page": 30,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-30.png",
+      "sha256": "b9876e5ff390a6ac4225d6167a66686762f77f83639d782f5ce311abbdbd2862",
+      "visually_reviewed": true
+    },
+    {
+      "page": 31,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-31.png",
+      "sha256": "42d8414778de9c5889affdd2bdeb986e1a59f19536047501d296b26290cf1d9f",
+      "visually_reviewed": true
+    },
+    {
+      "page": 32,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-32.png",
+      "sha256": "f12203c42ffb490697f3a06444234d4eb7dcc990045ddb42499934e6816dc6ec",
+      "visually_reviewed": true
+    },
+    {
+      "page": 33,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-33.png",
+      "sha256": "0f10ba2df508b6c08ff4930d6342fe0e58bb58afe6c150d6a7cd75e83e8e607f",
+      "visually_reviewed": true
+    },
+    {
+      "page": 34,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-34.png",
+      "sha256": "55ea47ffdc0973ba10781c4b7377747471d3a0c8ae08483c117e5a2b239154f1",
+      "visually_reviewed": true
+    },
+    {
+      "page": 35,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-35.png",
+      "sha256": "e5d4ff464c056340d17e6aba0cd8e17e6029a530c782d6fb310633237bfa07b9",
+      "visually_reviewed": true
+    },
+    {
+      "page": 36,
+      "path": "D:\\DATA\\GuitarTabsTranscription\\guitarset\\guitarset_followup_20261110\\final_report_v2\\pages\\page-36.png",
+      "sha256": "e3d78b195a12f609e1a595af549b9b99978f9b40d448d47d878a1714c5464715",
+      "visually_reviewed": true
+    }
+  ]
+}

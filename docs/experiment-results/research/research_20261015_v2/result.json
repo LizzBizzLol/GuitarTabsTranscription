@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "attempt": "research_20261015_v2",
+  "report": "D:\\DATA\\GuitarTabsTranscription\\research\\research_20261015_v2\\REPORT.pdf",
+  "tasks": [
+    "guitarset_protocol",
+    "architecture_specs",
+    "lab_catalog"
+  ],
+  "protected_inputs_unchanged": true,
+  "test_used": false,
+  "training_started": false
+}

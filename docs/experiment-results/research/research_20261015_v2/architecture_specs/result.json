@@ -1,0 +1,168 @@
+{
+  "unetpp": {
+    "name": "NestedFrequencyUNet1D",
+    "channels": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "nodes": [
+      {
+        "name": "X0_0",
+        "channels": 32,
+        "frequency": 256,
+        "parameters": 3360
+      },
+      {
+        "name": "X1_0",
+        "channels": 64,
+        "frequency": 128,
+        "parameters": 18816
+      },
+      {
+        "name": "X2_0",
+        "channels": 128,
+        "frequency": 64,
+        "parameters": 74496
+      },
+      {
+        "name": "X3_0",
+        "channels": 256,
+        "frequency": 32,
+        "parameters": 296448
+      },
+      {
+        "name": "X0_1",
+        "channels": 32,
+        "frequency": 256,
+        "parameters": 13536,
+        "inputs": [
+          "X0_0",
+          "up(X1_0)"
+        ]
+      },
+      {
+        "name": "X1_1",
+        "channels": 64,
+        "frequency": 128,
+        "parameters": 53696,
+        "inputs": [
+          "X1_0",
+          "up(X2_0)"
+        ]
+      },
+      {
+        "name": "X2_1",
+        "channels": 128,
+        "frequency": 64,
+        "parameters": 213888,
+        "inputs": [
+          "X2_0",
+          "up(X3_0)"
+        ]
+      },
+      {
+        "name": "X0_2",
+        "channels": 32,
+        "frequency": 256,
+        "parameters": 16608,
+        "inputs": [
+          "X0_0",
+          "X0_1",
+          "up(X1_1)"
+        ]
+      },
+      {
+        "name": "X1_2",
+        "channels": 64,
+        "frequency": 128,
+        "parameters": 65984,
+        "inputs": [
+          "X1_0",
+          "X1_1",
+          "up(X2_1)"
+        ]
+      },
+      {
+        "name": "X0_3",
+        "channels": 32,
+        "frequency": 256,
+        "parameters": 19680,
+        "inputs": [
+          "X0_0",
+          "X0_1",
+          "X0_2",
+          "up(X1_2)"
+        ]
+      }
+    ],
+    "encoder_parameters": 393120,
+    "decoder_parameters": 383392,
+    "head_parameters": 1278108,
+    "parameters": 2054620,
+    "head_features": 8192
+  },
+  "linknet": {
+    "name": "LinkFrequencyUNet1D",
+    "nodes": [
+      {
+        "name": "stem",
+        "channels": 32,
+        "frequency": 256
+      },
+      {
+        "name": "encoder.0",
+        "channels": 64,
+        "frequency": 128,
+        "parameters": 45696
+      },
+      {
+        "name": "encoder.1",
+        "channels": 128,
+        "frequency": 64,
+        "parameters": 181504
+      },
+      {
+        "name": "encoder.2",
+        "channels": 256,
+        "frequency": 32,
+        "parameters": 723456
+      },
+      {
+        "name": "decoder.0",
+        "channels": 128,
+        "frequency": 64,
+        "parameters": 37376
+      },
+      {
+        "name": "decoder.1",
+        "channels": 64,
+        "frequency": 128,
+        "parameters": 9472
+      },
+      {
+        "name": "decoder.2",
+        "channels": 32,
+        "frequency": 256,
+        "parameters": 2432
+      }
+    ],
+    "encoder_parameters": 950816,
+    "decoder_parameters": 49280,
+    "head_parameters": 1278108,
+    "parameters": 2278204,
+    "head_features": 8192
+  },
+  "implemented": false,
+  "input": [
+    null,
+    1,
+    256
+  ],
+  "output": [
+    null,
+    6,
+    26
+  ]
+}

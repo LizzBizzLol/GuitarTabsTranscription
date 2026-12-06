@@ -1,0 +1,144 @@
+[
+  {
+    "title": "Dev: контроль регуляризации",
+    "text": [
+      "Adam weight_decay=0,0001 против 0 при одинаковом lr=0,0003. Четыре модели, новые одинаковые начальные веса seed42, по пять эпох, batch256, FP32, context1, silence_weight=0,1. Остальные условия не менялись.",
+      "Это обычный Adam с coupled L2 penalty, не AdamW и не новая dropout-архитектура. Источник: конфигурация и optimizer state каждого checkpoint.",
+      "Test/GuitarSet не использованы. Один seed и пять эпох не доказывают устойчивое превосходство. Критерий best прежний: Val active F1. Источники: report.json, per_string.json, initialization.json и завершенный отчет предыдущего LR-опыта.",
+      "Feature maps и реальные step loss находятся в artifacts каждой модели. Пропущенные точки не восстанавливаются предположениями. Полный индекс секций и PNG: image_index.json."
+    ],
+    "images": []
+  },
+  {
+    "title": "TabCNNBaseline",
+    "text": [
+      "Best F1: без WD 0.3911, с WD 0.3990; last: 0.3881 → 0.3949.",
+      "Время по фазам, с: {'checkpoint': 1.9067203999948106, 'training': 6283.368281100005, 'validation': 43.387519100001555, 'export': 8.733078500001284}",
+      "Пик RAM 2.60 ГиБ; PyTorch VRAM 338 МиБ."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_wd0001_seed42_20261015-night\\TabCNNBaseline_wd_comparison.png"
+    ],
+    "source": "report.json"
+  },
+  {
+    "title": "TabCNNBaseline: ошибки по струнам",
+    "text": [
+      "best, струна 6: F1 0.3259 → 0.3357, P=0.3493, R=0.3231, accuracy(active)=0.3231.",
+      "best, струна 5: F1 0.4375 → 0.4334, P=0.4104, R=0.4590, accuracy(active)=0.4590.",
+      "best, струна 4: F1 0.4383 → 0.4070, P=0.3855, R=0.4311, accuracy(active)=0.4311.",
+      "best, струна 3: F1 0.3826 → 0.4080, P=0.3420, R=0.5057, accuracy(active)=0.5057.",
+      "best, струна 2: F1 0.3408 → 0.3929, P=0.3401, R=0.4652, accuracy(active)=0.4652.",
+      "best, струна 1: F1 0.3886 → 0.3813, P=0.3118, R=0.4906, accuracy(active)=0.4906.",
+      "best: пропуски 55859, ложные ноты 111920, неверный лад 69398. Неверный лад учитывается как FP и FN.",
+      "last, струна 6: F1 0.3296 → 0.3284, P=0.3551, R=0.3054, accuracy(active)=0.3054.",
+      "last, струна 5: F1 0.4399 → 0.4388, P=0.4385, R=0.4391, accuracy(active)=0.4391.",
+      "last, струна 4: F1 0.4021 → 0.4031, P=0.3860, R=0.4218, accuracy(active)=0.4218.",
+      "last, струна 3: F1 0.3904 → 0.4091, P=0.3486, R=0.4949, accuracy(active)=0.4949.",
+      "last, струна 2: F1 0.3555 → 0.3746, P=0.3281, R=0.4365, accuracy(active)=0.4365.",
+      "last, струна 1: F1 0.3737 → 0.3778, P=0.3076, R=0.4896, accuracy(active)=0.4896.",
+      "last: пропуски 62500, ложные ноты 106486, неверный лад 66187. Неверный лад учитывается как FP и FN."
+    ],
+    "images": [],
+    "source": "per_string.json"
+  },
+  {
+    "title": "FullFrequencyUNet",
+    "text": [
+      "Best F1: без WD 0.3952, с WD 0.3981; last: 0.3833 → 0.3830.",
+      "Время по фазам, с: {'checkpoint': 1.4459326999913173, 'training': 6403.665135800005, 'validation': 91.55368710000403, 'export': 8.738474400004634}",
+      "Пик RAM 2.67 ГиБ; PyTorch VRAM 282 МиБ."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_wd0001_seed42_20261015-night\\FullFrequencyUNet_wd_comparison.png"
+    ],
+    "source": "report.json"
+  },
+  {
+    "title": "FullFrequencyUNet: ошибки по струнам",
+    "text": [
+      "best, струна 6: F1 0.3279 → 0.3305, P=0.3280, R=0.3332, accuracy(active)=0.3332.",
+      "best, струна 5: F1 0.4407 → 0.4388, P=0.4259, R=0.4525, accuracy(active)=0.4525.",
+      "best, струна 4: F1 0.4397 → 0.4290, P=0.4304, R=0.4277, accuracy(active)=0.4277.",
+      "best, струна 3: F1 0.3822 → 0.3812, P=0.3422, R=0.4302, accuracy(active)=0.4302.",
+      "best, струна 2: F1 0.3294 → 0.3535, P=0.3141, R=0.4042, accuracy(active)=0.4042.",
+      "best, струна 1: F1 0.4243 → 0.4311, P=0.3541, R=0.5508, accuracy(active)=0.5508.",
+      "best: пропуски 64308, ложные ноты 102283, неверный лад 64776. Неверный лад учитывается как FP и FN.",
+      "last, струна 6: F1 0.3129 → 0.3179, P=0.3701, R=0.2785, accuracy(active)=0.2785.",
+      "last, струна 5: F1 0.4324 → 0.4487, P=0.4593, R=0.4385, accuracy(active)=0.4385.",
+      "last, струна 4: F1 0.4067 → 0.4066, P=0.4253, R=0.3896, accuracy(active)=0.3896.",
+      "last, струна 3: F1 0.3767 → 0.3666, P=0.3350, R=0.4048, accuracy(active)=0.4048.",
+      "last, струна 2: F1 0.3340 → 0.3557, P=0.3386, R=0.3746, accuracy(active)=0.3746.",
+      "last, струна 1: F1 0.4034 → 0.3551, P=0.3231, R=0.3940, accuracy(active)=0.3940.",
+      "last: пропуски 81575, ложные ноты 85764, неверный лад 57687. Неверный лад учитывается как FP и FN."
+    ],
+    "images": [],
+    "source": "per_string.json"
+  },
+  {
+    "title": "TruncatedFrequencyUNet",
+    "text": [
+      "Best F1: без WD 0.4171, с WD 0.4147; last: 0.3947 → 0.3997.",
+      "Время по фазам, с: {'checkpoint': 0.6466812999897229, 'training': 6273.500754699999, 'validation': 39.37649489999967, 'export': 8.744156899996597}",
+      "Пик RAM 2.67 ГиБ; PyTorch VRAM 176 МиБ."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_wd0001_seed42_20261015-night\\TruncatedFrequencyUNet_wd_comparison.png"
+    ],
+    "source": "report.json"
+  },
+  {
+    "title": "TruncatedFrequencyUNet: ошибки по струнам",
+    "text": [
+      "best, струна 6: F1 0.3259 → 0.3252, P=0.2940, R=0.3638, accuracy(active)=0.3638.",
+      "best, струна 5: F1 0.4712 → 0.4698, P=0.4214, R=0.5309, accuracy(active)=0.5309.",
+      "best, струна 4: F1 0.4459 → 0.4418, P=0.3847, R=0.5189, accuracy(active)=0.5189.",
+      "best, струна 3: F1 0.4104 → 0.4048, P=0.3112, R=0.5791, accuracy(active)=0.5791.",
+      "best, струна 2: F1 0.4261 → 0.4220, P=0.3389, R=0.5589, accuracy(active)=0.5589.",
+      "best, струна 1: F1 0.3687 → 0.3743, P=0.2921, R=0.5208, accuracy(active)=0.5208.",
+      "best: пропуски 35137, ложные ноты 148767, неверный лад 74186. Неверный лад учитывается как FP и FN.",
+      "last, струна 6: F1 0.2875 → 0.2913, P=0.3002, R=0.2829, accuracy(active)=0.2829.",
+      "last, струна 5: F1 0.4413 → 0.4488, P=0.4414, R=0.4566, accuracy(active)=0.4566.",
+      "last, струна 4: F1 0.4263 → 0.4256, P=0.3999, R=0.4548, accuracy(active)=0.4548.",
+      "last, струна 3: F1 0.4034 → 0.4080, P=0.3405, R=0.5090, accuracy(active)=0.5090.",
+      "last, струна 2: F1 0.3676 → 0.3839, P=0.3339, R=0.4514, accuracy(active)=0.4514.",
+      "last, струна 1: F1 0.3890 → 0.3865, P=0.3345, R=0.4576, accuracy(active)=0.4576.",
+      "last: пропуски 61068, ложные ноты 109195, неверный лад 65586. Неверный лад учитывается как FP и FN."
+    ],
+    "images": [],
+    "source": "per_string.json"
+  },
+  {
+    "title": "AdditiveFrequencyEncoder",
+    "text": [
+      "Best F1: без WD 0.3945, с WD 0.4010; last: 0.3875 → 0.3973.",
+      "Время по фазам, с: {'checkpoint': 1.9293175999955565, 'training': 6218.875224800002, 'validation': 47.04208819999985, 'export': 8.771300299995346}",
+      "Пик RAM 2.66 ГиБ; PyTorch VRAM 307 МиБ."
+    ],
+    "images": [
+      "D:\\DATA\\GuitarTabsTranscription\\dev\\experiments\\dev_wd0001_seed42_20261015-night\\AdditiveFrequencyEncoder_wd_comparison.png"
+    ],
+    "source": "report.json"
+  },
+  {
+    "title": "AdditiveFrequencyEncoder: ошибки по струнам",
+    "text": [
+      "best, струна 6: F1 0.3267 → 0.3199, P=0.3573, R=0.2896, accuracy(active)=0.2896.",
+      "best, струна 5: F1 0.4482 → 0.4452, P=0.4613, R=0.4301, accuracy(active)=0.4301.",
+      "best, струна 4: F1 0.4336 → 0.4401, P=0.4667, R=0.4164, accuracy(active)=0.4164.",
+      "best, струна 3: F1 0.3864 → 0.4051, P=0.3787, R=0.4355, accuracy(active)=0.4355.",
+      "best, струна 2: F1 0.3310 → 0.3496, P=0.3513, R=0.3479, accuracy(active)=0.3479.",
+      "best, струна 1: F1 0.3966 → 0.4008, P=0.3976, R=0.4040, accuracy(active)=0.4040.",
+      "best: пропуски 86853, ложные ноты 78800, неверный лад 50745. Неверный лад учитывается как FP и FN.",
+      "last, струна 6: F1 0.3079 → 0.3099, P=0.3477, R=0.2795, accuracy(active)=0.2795.",
+      "last, струна 5: F1 0.4402 → 0.4522, P=0.4722, R=0.4337, accuracy(active)=0.4337.",
+      "last, струна 4: F1 0.4248 → 0.4384, P=0.4585, R=0.4200, accuracy(active)=0.4200.",
+      "last, струна 3: F1 0.3971 → 0.3985, P=0.3741, R=0.4265, accuracy(active)=0.4265.",
+      "last, струна 2: F1 0.3400 → 0.3620, P=0.3506, R=0.3742, accuracy(active)=0.3742.",
+      "last, струна 1: F1 0.3595 → 0.3652, P=0.3529, R=0.3784, accuracy(active)=0.3784.",
+      "last: пропуски 85729, ложные ноты 81772, неверный лад 51871. Неверный лад учитывается как FP и FN."
+    ],
+    "images": [],
+    "source": "per_string.json"
+  }
+]
