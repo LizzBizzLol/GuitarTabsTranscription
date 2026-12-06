@@ -5,6 +5,7 @@ import hashlib
 import json
 import math
 import random
+import time
 from pathlib import Path
 
 import numpy as np
@@ -111,7 +112,7 @@ def restore_checkpoint(path, model, optimizer, *, signature: str, device) -> dic
 
 
 @torch.no_grad()
-def evaluate_model(model, dataset, criterion, *, batch_size=64, device="cpu", seed=42) -> dict:
+def evaluate_model(model, dataset, criterion, *, batch_size=64, device="cpu", seed=42, on_progress=None) -> dict:
     if len(dataset) == 0:
         raise ValueError("Empty validation dataset")
     was_training = model.training
@@ -140,6 +141,8 @@ def evaluate_model(model, dataset, criterion, *, batch_size=64, device="cpu", se
             entries += targets.numel()
             examples += len(targets)
             total_loss += float(loss) * len(targets)
+            if on_progress:
+                on_progress(examples, len(dataset))
     finally:
         model.train(was_training)
     return {"loss": total_loss / examples,
@@ -152,16 +155,36 @@ def evaluate_model(model, dataset, criterion, *, batch_size=64, device="cpu", se
 
 def train_model(model, optimizer, train_dataset, val_dataset, *, num_epochs: int,
                 checkpoint_dir, batch_size: int = 64, device="auto", seed: int = 42,
-                silence_weight: float = 0.1, on_batch=None) -> list[dict]:
+                silence_weight: float = 0.1, on_batch=None,
+                checkpoint_every_steps=1, checkpoint_every_seconds=None,
+                should_stop=None, on_checkpoint=None, on_epoch=None,
+                anchor_dataset=None, stage_from=None, previous_epochs=None, on_validation=None,
+                on_phase=None, split_policy="composition") -> list[dict]:
     """Train to a total epoch budget. on_batch is a non-random logging hook."""
     if type(num_epochs) is not int or num_epochs <= 0 or type(batch_size) is not int or batch_size <= 0:
         raise ValueError("num_epochs and batch_size must be positive integers")
     if len(train_dataset) == 0 or len(val_dataset) == 0:
         raise ValueError("Train and validation must be nonempty")
+    if type(checkpoint_every_steps) is not int or checkpoint_every_steps <= 0:
+        raise ValueError("checkpoint_every_steps must be positive")
+    if checkpoint_every_seconds is not None and (not math.isfinite(checkpoint_every_seconds) or checkpoint_every_seconds <= 0):
+        raise ValueError("checkpoint_every_seconds must be finite and positive")
+    if anchor_dataset is not None:
+        if anchor_dataset.split != "val" or train_dataset.group_ids & anchor_dataset.group_ids:
+            raise ValueError("Anchor must be validation without train-group leakage")
+        anchor_dataset.assert_unchanged()
     if train_dataset.split not in (None, "train") or val_dataset.split not in (None, "val"):
         raise ValueError("Training requires train/val datasets; test is reserved for final evaluation")
-    if train_dataset.group_ids & val_dataset.group_ids:
-        raise ValueError("Source-composition leakage between train and validation")
+    if split_policy == "composition":
+        if train_dataset.group_ids & val_dataset.group_ids:
+            raise ValueError("Source-composition leakage between train and validation")
+    elif split_policy == "guitarset_performer_v1":
+        from weekly_protocol import validate_performer_pair
+        validate_performer_pair(train_dataset, val_dataset)
+        if anchor_dataset is not None or stage_from is not None:
+            raise ValueError("Performer protocol does not permit anchor/parent stages")
+    else:
+        raise ValueError("Unknown split policy")
     train_dataset.assert_unchanged()
     val_dataset.assert_unchanged()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu") if device == "auto" else torch.device(device)
@@ -173,6 +196,14 @@ def train_model(model, optimizer, train_dataset, val_dataset, *, num_epochs: int
                    "model": repr(model), "optimizer": type(optimizer).__module__ + "." + type(optimizer).__qualname__,
                    "optimizer_config": optimizer_config, "batch_size": batch_size, "seed": seed,
                    "silence_weight": silence_weight, "device": str(device), "num_workers": 0}
+    if split_policy != "composition":
+        description["split_policy"] = split_policy
+    if anchor_dataset is not None:
+        description["anchor"] = anchor_dataset.checkpoint_signature
+    if stage_from is not None:
+        parent_path = external_path(stage_from)
+        with parent_path.open("rb") as parent_stream:
+            description["parent"] = {"path": str(parent_path), "sha256": hashlib.file_digest(parent_stream, "sha256").hexdigest()}
     signature = hashlib.sha256(json.dumps(description, sort_keys=True, default=str).encode()).hexdigest()
     path = external_path(checkpoint_dir) / "last_checkpoint.pt"
     state = restore_checkpoint(path, model, optimizer, signature=signature, device=device)
@@ -184,23 +215,57 @@ def train_model(model, optimizer, train_dataset, val_dataset, *, num_epochs: int
             torch.cuda.manual_seed_all(seed)
         state = {"epoch": 0, "next_batch": 0, "global_step": 0, "current_loss": 0.0,
                  "epoch_loss_sum": 0.0, "epoch_samples": 0, "history": []}
+        if stage_from is not None:
+            parent = torch.load(parent_path, map_location="cpu", weights_only=True)
+            if (type(previous_epochs) is not int or previous_epochs <= 0 or
+                    parent.get("epoch") != previous_epochs or parent.get("next_batch") != 0 or
+                    len(parent.get("history", [])) != previous_epochs):
+                raise ValueError("New stage requires a completed previous stage")
+            old = parent.get("training_config", {})
+            for key in ("model", "optimizer", "optimizer_config", "batch_size", "seed", "silence_weight", "device"):
+                if old.get(key) != description[key]:
+                    raise ValueError(f"Parent stage incompatible: {key}")
+            model.load_state_dict(parent["model_state_dict"], strict=True)
+            optimizer.load_state_dict(parent["optimizer_state_dict"])
+            for parameter, values in optimizer.state.items():
+                optimizer.state[parameter] = _to_device(values, device)
+            _restore_rng(parent["rng_state"])
+            state["global_step"] = parent["global_step"]
 
-    def save():
-        atomic_torch_save({**state, "version": 1, "signature": signature,
-            "model_state_dict": model.state_dict(), "optimizer_state_dict": optimizer.state_dict(),
-            "rng_state": _rng_state(), "loss_config": {"silence_weight": silence_weight},
-            "training_config": description}, path)
+    last_saved_step = state["global_step"]
+    last_saved_time = time.monotonic()
+
+    def save(destination=path, *, notify=True):
+        nonlocal last_saved_step, last_saved_time
+        if on_phase:
+            on_phase('checkpoint', 'start')
+        try:
+            atomic_torch_save({**state, "version": 1, "signature": signature,
+                "model_state_dict": model.state_dict(), "optimizer_state_dict": optimizer.state_dict(),
+                "rng_state": _rng_state(), "loss_config": {"silence_weight": silence_weight},
+                "training_config": description}, destination)
+        finally:
+            if on_phase:
+                on_phase('checkpoint', 'end')
+        if notify:
+            last_saved_step, last_saved_time = state["global_step"], time.monotonic()
+            if on_checkpoint:
+                on_checkpoint(str(path), state["global_step"])
 
     total_batches = math.ceil(len(train_dataset) / batch_size)
     if state["epoch"] > num_epochs:
         raise ValueError("Requested total epoch budget is smaller than completed training")
     if state["next_batch"] > total_batches:
         raise ValueError("Checkpoint cursor exceeds epoch length")
+    if not path.exists():
+        save()
     for epoch in range(state["epoch"], num_epochs):
         train_dataset.assert_unchanged()
         val_dataset.assert_unchanged()
         model.train()
         first_batch = state["next_batch"]
+        if on_phase:
+            on_phase('training', 'start')
         sampler = ResumableBatchSampler(len(train_dataset), batch_size, seed, epoch, first_batch)
         loader = DataLoader(train_dataset, batch_sampler=sampler, num_workers=0,
                             generator=torch.Generator().manual_seed(seed + epoch))
@@ -222,14 +287,49 @@ def train_model(model, optimizer, train_dataset, val_dataset, *, num_epochs: int
             state["current_loss"] = float(loss.detach())
             state["epoch_loss_sum"] += state["current_loss"] * len(targets)
             state["epoch_samples"] += len(targets)
-            save()
+            stopping = bool(should_stop and should_stop())
+            if (stopping or state["global_step"] - last_saved_step >= checkpoint_every_steps or
+                    (checkpoint_every_seconds is not None and time.monotonic() - last_saved_time >= checkpoint_every_seconds)):
+                save()
             if on_batch is not None:
                 on_batch(epoch, batch, state["global_step"], state["current_loss"])
-        validation = evaluate_model(model, val_dataset, criterion, batch_size=batch_size, device=device, seed=seed + epoch)
-        state["history"].append({"epoch": epoch, "train_loss": state["epoch_loss_sum"] / state["epoch_samples"],
-                                  "validation": validation})
+            if stopping:
+                if on_phase:
+                    on_phase('training', 'end')
+                return state["history"]
+        if on_phase:
+            on_phase('training', 'end')
+        if should_stop and should_stop():
+            save()
+            return state["history"]
+        def validation_progress(done, total):
+            if should_stop and should_stop():
+                save()
+                raise InterruptedError("Validation stopped; training cursor saved")
+            if on_validation:
+                on_validation(done, total)
+        if on_phase:
+            on_phase('validation', 'start')
+        try:
+            validation = evaluate_model(model, val_dataset, criterion, batch_size=batch_size, device=device, seed=seed + epoch,
+                                        on_progress=validation_progress)
+        finally:
+            if on_phase:
+                on_phase('validation', 'end')
+        epoch_result = {"epoch": epoch, "train_loss": state["epoch_loss_sum"] / state["epoch_samples"],
+                        "validation": validation}
+        if anchor_dataset is not None:
+            epoch_result["anchor_validation"] = evaluate_model(
+                model, anchor_dataset, criterion, batch_size=batch_size, device=device, seed=seed + epoch,
+                on_progress=validation_progress)
+        state["history"].append(epoch_result)
         state.update(epoch=epoch + 1, next_batch=0, epoch_loss_sum=0.0, epoch_samples=0)
+        if validation["active_f1"] >= max(item["validation"]["active_f1"] for item in state["history"]):
+            best = external_path(checkpoint_dir) / "best_checkpoint.pt"
+            save(best, notify=False)
         save()
+        if on_epoch:
+            on_epoch(state["history"][-1])
         print(f"Epoch {epoch + 1}/{num_epochs}: train_loss={state['history'][-1]['train_loss']:.6f}, "
               f"val_loss={validation['loss']:.6f}, active_f1={validation['active_f1']:.4f}")
     return state["history"]

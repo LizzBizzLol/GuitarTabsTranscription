@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 import tempfile
+import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
@@ -43,7 +44,16 @@ def _atomic_write(path: str | Path, write) -> None:
             write(stream)
             stream.flush()
             os.fsync(stream.fileno())
-        os.replace(temporary, path)
+        for attempt in range(10):
+            try:
+                os.replace(temporary, path)
+                break
+            except PermissionError as exc:
+                # Windows readers/antivirus can briefly deny delete-sharing.
+                # Retry the same durable file; persistent failures still stop work.
+                if getattr(exc, "winerror", None) not in (5, 32, 33) or attempt == 9:
+                    raise
+                time.sleep(min(0.025 * (attempt + 1), 0.2))
     finally:
         if os.path.exists(temporary):
             os.unlink(temporary)

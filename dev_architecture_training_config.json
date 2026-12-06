@@ -1,0 +1,28 @@
+{
+  "root": "D:/DATA/GuitarTabsTranscription",
+  "jams_root": "D:/DATA/SynthTab_Full/jams_midi/outall",
+  "seed": 42,
+  "epochs": 5,
+  "device": "cuda",
+  "reserve_gib": 100,
+  "dataset_runtime": {"lru_size": 64, "lru_bytes": 2147483648, "reuse_validation": true},
+  "group_aliases": {},
+  "chunks": [{
+    "id": "synthtab_dev",
+    "enabled": true,
+    "archive": "D:/DATA/GuitarTabsTranscription/dev/SynthTab_Dev.zip",
+    "extraction_root": "D:/DATA/GuitarTabsTranscription/dev/source",
+    "verification": "D:/DATA/GuitarTabsTranscription/monitors/verify/synthtab_dev/verification.json",
+    "manifest": "D:/DATA/GuitarTabsTranscription/dev/prepared/manifest.json",
+    "accept_rejected_annotations": true
+  }],
+  "artifact_examples": "D:/DATA/GuitarTabsTranscription/dev/validation_examples.json",
+  "experiment_kind": "dev_architecture_train",
+  "learning_rate": 0.0003,
+  "weight_decay": 0,
+  "checkpoint_every_steps": 1000,
+  "pilot_attempt": "architectures_20261015",
+  "reference_experiment": "dev_lr0003_seed42_20261014-2338",
+  "wd_reference_experiment": "dev_wd0001_seed42_20261015-night",
+  "guitarset_reference": "guitarset_external_20261015"
+}

@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-10-14",
+  "tabcnn": {
+    "paper": "https://archives.ismir.net/ismir2019/paper/000033.pdf",
+    "code": "https://raw.githubusercontent.com/andywiggins/tab-cnn/master/model/TabCNN.py",
+    "epochs": 8,
+    "batch": 128,
+    "optimizer": "Adadelta; initial lr 1.0 in paper",
+    "input": "CQT 192 bins, context 9, sample rate 22050, hop 512",
+    "architecture": "2D convolution 32/64/64, pooling, dense 128, six 21-class outputs",
+    "loss": "sum of six categorical cross-entropies",
+    "dropout": "0.25 after pooling; 0.5 after dense",
+    "evaluation": "six folds, held-out guitarist",
+    "stopping": "fixed 8 epochs; paper reports overfitting beyond this; code has no early-stopping callback"
+  },
+  "architecture_candidates": [
+    {"name": "U-Net", "source": "https://arxiv.org/abs/1505.04597", "status": "original biomedical image segmentation, not our frequency-only tablature model"},
+    {"name": "U-Net++", "source": "https://arxiv.org/abs/1807.10165", "status": "nested dense skip paths and deep supervision; future adaptation, not implemented"},
+    {"name": "LinkNet", "source": "https://arxiv.org/abs/1707.03718", "status": "encoder-decoder segmentation model; our additive encoder borrows addition, not full LinkNet"}
+  ],
+  "unresolved": "Which specific guitar/audio U-Net experiment used up to 100 epochs and an early-stopping criterion is unknown; user cannot currently obtain the reference. No absence-of-results claim is made.",
+  "guitarset": {
+    "record": "https://zenodo.org/records/3371780",
+    "api": "https://zenodo.org/api/records/3371780",
+    "annotation_code": "https://raw.githubusercontent.com/marl/GuitarSet/master/visualize/interpreter.py",
+    "known_errors": "https://github.com/marl/GuitarSet",
+    "dataset_license": "CC BY 4.0 (record metadata); repository helper code MIT, not the dataset license",
+    "annotation_zip_bytes": 39132574,
+    "mono_mic_zip_bytes": 656927981,
+    "pickup_mix_zip_bytes": 683145360,
+    "all_archives_bytes": 8197291438,
+    "format": "JAMS note_midi/pitch_midi with time and duration in seconds, plus pitch_contour. Not SynthTab note_tab in MIDI ticks.",
+    "string_mapping": "official helper uses indices 0..5 and standard tuning MIDI 40,45,50,55,59,64; convert explicitly to our columns strings 6..1",
+    "future_conversion": "subtract open-string pitch after documented rounding; validate frets 0..24, conflicts and known annotation timing errors; do not silently clip",
+    "budget": "mic + annotation archives 696060555 bytes; rough 360 x 30 seconds yields 675000 frames and 723600000 cache bytes. Reserve an initial envelope 4 GiB plus 100 GiB free; replace estimates by actual archive entries and durations before download/preparation.",
+    "scope": "research only, no download, no Test, no fine-tuning"
+  }
+}

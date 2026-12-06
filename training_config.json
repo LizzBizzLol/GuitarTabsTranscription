@@ -1,0 +1,70 @@
+{
+  "root": "D:/DATA/GuitarTabsTranscription",
+  "jams_root": "D:/DATA/SynthTab_Full/jams_midi/outall",
+  "seed": 42,
+  "epochs": 5,
+  "device": "cuda",
+  "reserve_gib": 100,
+  "dataset_runtime": {
+    "lru_size": 64,
+    "lru_bytes": 2147483648,
+    "reuse_validation": true
+  },
+  "group_aliases": {},
+  "group_aliases_review": "D:/DATA/GuitarTabsTranscription/reviews/lespaul_clean_both/rejections.json",
+  "group_aliases_review_sha256": "cd6e135df1de1d7a5c6fb1cd2eb72bb670ecee92475975ac78f0dbf85cea9ec0",
+  "chunks": [
+    {
+      "id": "lespaul_clean_both",
+      "enabled": true,
+      "archive": "D:/DATA/SynthTab_Full/archive/electric_clean_lespaul_clean_both.zip",
+      "extraction_root": "D:/DATA/SynthTab_Full/current_chunk/electric_clean",
+      "verification": "D:/DATA/GuitarTabsTranscription/monitors/verify/lespaul_clean_both/verification.json",
+      "manifest": "D:/DATA/GuitarTabsTranscription/chunks/lespaul_clean_both/manifest.json",
+      "accept_rejected_annotations": true
+    },
+    {
+      "id": "peregrine_clean_neck",
+      "enabled": true,
+      "archive": "D:/DATA/SynthTab_Full/archive/electric_clean_peregrine_clean_neck.zip",
+      "extraction_root": "D:/DATA/SynthTab_Full/peregrine_chunk",
+      "verification": "D:/DATA/GuitarTabsTranscription/monitors/verify/peregrine_clean_neck/verification.json",
+      "manifest": "D:/DATA/GuitarTabsTranscription/chunks/peregrine_clean_neck/manifest.json",
+      "accept_rejected_annotations": true
+    },
+    {
+      "id": "luthier_pick_part1",
+      "enabled": false,
+      "archive": "D:/DATA/SynthTab_Full/archive/acoustic_luthier_pick_part1.zip",
+      "extraction_root": "D:/DATA/SynthTab_Full/luthier_chunk",
+      "verification": "D:/DATA/GuitarTabsTranscription/monitors/verify/luthier_pick_part1/verification.json",
+      "manifest": "D:/DATA/GuitarTabsTranscription/chunks/luthier_pick_part1/manifest.json",
+      "source": {
+        "verified": true,
+        "provider": "public_box",
+        "url": "https://rochester.app.box.com/index.php?rm=box_download_shared_file&shared_name=km9pezmffwvlfamefedy16w7qskpkf39&file_id=f_1494595988409",
+        "size_bytes": 28099727486,
+        "sha1": "64f3785c16e16897bee6cbed75a45f93f05f8b40",
+        "remote_identity": {"size": 28099727486, "sha1": "64f3785c16e16897bee6cbed75a45f93f05f8b40", "version": "1640729562009"},
+        "required_extra_bytes": 256800746186,
+        "unpacked_bytes": 28093737674,
+        "feature_cache_budget_bytes": 161061273600,
+        "temp_budget_bytes": 8589934592,
+        "existing_work_budget_bytes": 59055800320,
+        "budget_note": "ZIP directory exact; cache 150 GiB conservative budget, temp 8 GiB, existing queue 55 GiB; re-estimate cache from durations after verification",
+        "official_page": "https://rochester.app.box.com/v/SynthTab-Full/file/1494595988409",
+        "expected_name": "part_1_-_1_to_B_C.zip",
+        "display_size": "26.2 GB", "catalog_checked_at": "2026-10-11"
+      }
+    },
+    {
+      "id": "semihollow_clean_finger",
+      "enabled": false,
+      "archive": "D:/DATA/SynthTab_Full/archive/electric_distortion_semihollow_clean_finger.zip",
+      "extraction_root": "D:/DATA/SynthTab_Full/semihollow_chunk",
+      "verification": "D:/DATA/GuitarTabsTranscription/monitors/verify/semihollow_clean_finger/verification.json",
+      "manifest": "D:/DATA/GuitarTabsTranscription/chunks/semihollow_clean_finger/manifest.json",
+      "source": {"verified": false, "url": null, "size_bytes": null, "required_extra_bytes": null, "official_page": "https://rochester.app.box.com/v/SynthTab-Full/file/1491556146720", "expected_name": "semihollow_clean_finger.zip", "display_size": "36 GB", "catalog_checked_at": "2026-10-11"}
+    }
+  ]
+}

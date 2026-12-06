@@ -1,5 +1,26 @@
 # GuitarTabsTranscription
 
+## Dev Preparation And Laboratory Artifacts
+
+Run `./start_process.ps1 -Task dev` to download the official SynthTab Dev ZIP,
+verify SHA-1/CRC and decoded FLAC, audit exact Dev/Full overlaps, and prepare
+an isolated manifest and empirical label statistics. This does not train models.
+Data stays under `D:/DATA/GuitarTabsTranscription/dev`; existing Full splits
+are never edited. Conflicting duplicate splits stop preparation for review.
+Missing JAMS stops by default after all audio is decoded; only explicit user
+approval permits excluding whole missing-annotation tracks with
+`dev_workflow.py --allow-missing-annotations`. No Full labels are substituted.
+
+Run `./start_process.ps1 -Task report` to render saved benchmark and pilot
+results into Markdown and PNG under the external `reports` directory.
+One-epoch pilot histories are plotted as one point, not invented curves.
+Training exports epoch curves automatically under external `artifacts`.
+For a future Dev run, set `artifact_examples` to the generated
+`dev/validation_examples.json` to export the same sounding Val activations
+before training and after epochs. No feature-map examples may come from Test.
+Hooks preserve model modes and BatchNorm statistics; activations do not by
+themselves prove tonic or overtone detection.
+
 Iterations 0 through 1.2: plain PyTorch infrastructure and single-frame frequency models
 for guitar audio-to-tablature research. No full training experiment has been run.
 The reference implementation is https://github.com/LizzBizzLol/PP-VKL-GuitarTabs.
@@ -265,7 +286,136 @@ activation scale; the horizontal axis is feature-map position, not physical Hz.
 Random weights do not establish tonic or overtone detectors. Such interpretation
 requires trained weights and comparison against annotated audio.
 
-## Verification
+## SynthTab Training Workflow
+
+See [TRAINING_PLAN.md](TRAINING_PLAN.md) for the Russian checklist, disk budget,
+and [DATA_REVIEW.md](DATA_REVIEW.md) for the first chunk's audited exclusions
+and exact duplicate-composition grouping. `review_synthtab.py --chunk
+lespaul_clean_both` reproduces the read-only audit with its own monitor. The
+external alias review is pinned by SHA-256 in the config; its resolved mapping
+is included in preparation/experiment signatures. No fuzzy title merging occurs.
+See the training plan for
+commands and explicit chunk transitions. `training_config.json` selects chunks;
+new downloads are disabled until official metadata and the full disk budget are
+confirmed. No download or training starts automatically.
+
+```powershell
+./start_process.ps1 -Task dashboard
+./start_process.ps1 -Task verify -Chunk lespaul_clean_both
+# After reviewing verification.json:
+./start_process.ps1 -Task prepare -Chunk lespaul_clean_both
+# May run alongside first-chunk preparation; verifies automatically after extraction:
+./start_process.ps1 -Task ingest -Chunk peregrine_clean_neck
+# Prepare all enabled chunks before the fixed queue:
+./start_process.ps1 -Task pilot
+./start_process.ps1 -Task queue
+```
+
+The dashboard is read-only at http://127.0.0.1:8765. Background processes survive
+closing the tab. The Active tab lists only running/waiting processes; terminal
+runs move to History with expandable details, start/end times and durable final
+snapshots. Abrupt worker disappearance also produces a history error. Selected
+tabs and expanded details survive refresh; completion notifications remain active
+on either tab. Public SynthTab Box sources resolve the canonical shared name
+without storing tokens. Where Box omits ETag, resume requires an unchanged
+official version/size/SHA-1 and a full final SHA-1 check. Other providers retain
+the original strict HTTP-validator policy. Only downloads run automatically when
+explicitly started; chunk extraction and training remain separate actions.
+Each stage writes atomic status/heartbeat, events and separate
+logs. Resource leases permit data work on distinct chunks, reject competing
+writers on the same chunk, and keep pilot/training/evaluation exclusive. Ingest
+holds its chunk lease across extraction and verification; errors stop the chain.
+The older global lock is respected without restarting a running legacy worker.
+For ingest, stop its parent monitor directory to stop the whole chain.
+Each stage writes
+stdout/stderr below the external data root. `experiment_runner.py stop
+--monitor-dir <directory>` requests a graceful stop. Repeating the same command
+resumes saved progress. Real SynthTab integrity checks and GPU pilot are not
+covered by synthetic acceptance fixtures.
+
+`train_model` additionally accepts `checkpoint_every_steps` (default 1),
+`checkpoint_every_seconds`, `should_stop`, logging callbacks, `anchor_dataset`,
+and explicit `stage_from`/`previous_epochs`. Normal resume remains signature-checked.
+The runner uses 1000 steps / 300 seconds, saves best active-F1 and last separately,
+and carries only completed last checkpoints into the next chunk.
+
+## Bounded Performance Diagnostics
+
+```powershell
+.\start_process.ps1 -Task profile
+```
+
+The exclusive diagnostic parent measures initialization, 16 CPU batches,
+16 preloaded GPU steps (four warmups), and 64 full steps. It compares the
+default loader with 64 mmap entries bounded by 2 GiB and identity-guarded
+validation reuse. API defaults remain unchanged. Initial validation and epoch
+boundary checks remain mandatory; audio, label, annotation or feature-cache
+changes invalidate reuse. Cache settings do not change frames or sampler order.
+
+The same initial weights and batches are then measured for all four models
+sequentially and in two isolated process pairs. Only children of the live
+exclusive diagnostic parent may share the GPU. Failed pairs are stopped and
+joined. A recommendation requires at least 15% shorter total wall time,
+identical final weights, no OOM and at least 512 MiB free GPU memory.
+
+Reports, job definitions and logs live under the external `diagnostics/` and
+`monitors/profile/` directories. A successful optimization requires at least
+10% shorter full-pass time, identical weights and acceptable RAM usage; it
+triggers a new bounded pilot, never main training or downloading. The selected
+configuration is saved beside the report. Stop the parent with the existing
+`stop --monitor-dir` command. Pilot throughput is not a reliable full-dataset
+deadline: its 16-group working set may fit the cache when the full dataset does not.
+
+The verified run `1791734889002143100` reduced the measured baseline full pass
+from 132.685 to 24.065 seconds with validation reuse. Four sequential diagnostic
+processes took 187.195 seconds versus 105.639 seconds for two pairs (43.6% less).
+All final state-dict tensors matched exactly; no OOM occurred. The successful
+repeat pilot `1791735492669149100` also matched previous weights, BN buffers,
+optimizer state and history. Its selected loader settings are pinned in
+`training_config.json`; normal queue execution is still sequential. See
+`TRAINING_PLAN.md` for tentative forecasts and their working-set limitation.
+
+## Sequential Acceleration Matrix
+
+```powershell
+.\start_process.ps1 -Task benchmark
+python experiment_runner.py stop --monitor-dir D:\DATA\GuitarTabsTranscription\monitors\benchmark\all
+```
+
+This standalone diagnostic queue tests all four architectures, one child at a
+time, on indices sampled from the entire first Train split. Every run uses 4096
+warmup and 16384 measured frames; 8192 deterministic Val frames are separate.
+It compares LRU8, LRU64, validation reuse, track-grouped batch fetching and
+lossless packed mmap shards, then batch sizes 256/512/1024 with FP32 and FP16 AMP.
+Production configurations and checkpoints are never modified.
+
+External `benchmarks/<identity>/` stores jobs, results and restart receipts.
+Packing retains original caches, checks space with a 100 GiB reserve, uses
+1 GiB payload shards and an independent 2 GiB mmap LRU, and publishes its
+manifest only when complete. Source/file changes reject reuse. Completed
+results require matching code, configuration, data identities and result digest.
+Incomplete measurements restart from initial weights; packed completed shards
+are reused. OOM/unsupported deterministic kernels produce explicit ineligible
+rows and allow the next job; other failures stop the queue.
+
+Loader acceptance requires exact examples/model/optimizer equivalence and at
+least 10% shorter aggregate measured time, with RAM below 6 GiB per process.
+Batch size and AMP comparisons are separate numerical experiments, not quality
+guarantees. They require finite values, at least 10% gain and 512 MiB free VRAM
+for a recommendation. No main training, Test evaluation or download is started.
+
+## Verification Suite
+
+`TruncatedFrequencyUNet` computes adaptive pooling with the same floor/ceil
+frequency bins using slice means. This preserves feature sizes and state-dict
+keys while supporting strict deterministic CUDA backward. Pooling values can
+differ from the native kernel by floating-point roundoff, not by bin layout.
+
+Each pilot attempt has a nanosecond identifier and a separate report in
+`pilot_results/<attempt>.json`; `pilot_result.json` points to the latest success.
+The source-budget task measures acoustic tensor payload from verified frame
+counts, adds 5% overhead, and keeps a conservative budget for the next cache.
+It does not start a download or modify annotation acceptance.
 
 ```powershell
 python -m unittest discover -s tests -v
@@ -276,3 +426,171 @@ models. It checks feature math, tempo changes and note boundaries, whole-score
 splits, context padding, metadata mismatches, active metrics, exact CPU resume
 with dropout and Python/NumPy randomness, epoch-boundary interruption, corrupted
 checkpoints and atomic-save failure. Test architectures are not production models.
+# Dev Pilot
+
+Run the isolated, bounded Dev pilot with:
+`start_process.ps1 -Task dev_pilot -Config D:\DATA\GuitarTabsTranscription\dev\training_config.proposed.json`.
+It trains fresh copies of all four models sequentially for one short pass,
+verifies first-step resume and completed-budget restore, and exports curves
+and fixed Val feature maps. Results live outside Git in `dev/pilots/<attempt>`.
+Full results are preserved. No Test or main training is launched.
+
+## Full Dev Training
+
+Use `start_process.ps1 -Task dev_train -Config D:\GuitarTabsTranscription\dev_training_config.json -ExperimentId dev_fp32_seed42_20261012`.
+The isolated queue admits only a compatible Dev pilot and trains fresh copies
+of all four models for five full epochs, batch 256 FP32. The same experiment ID
+resumes committed progress; changed code/config/data is rejected. Test is not
+opened. Results, epoch graphs, fixed Val activations and measured step losses
+are stored outside Git under `dev/experiments/<experiment_id>`.
+
+## Диагностика После Dev
+
+Панель запускается до диагностической очереди:
+
+```powershell
+.\start_process.ps1 -Task dashboard -Config D:\GuitarTabsTranscription\dev_training_config.json
+.\start_process.ps1 -Task dev_diagnostics -Config D:\GuitarTabsTranscription\dev_training_config.json -ExperimentId dev_fp32_seed42_20261012 -AttemptId valya_20261014
+```
+
+Повтор той же команды использует проверенные завершенные задачи; незавершенная
+задача повторяется целиком. Изменение кода, входов или настроек требует нового
+AttemptId. Монитор: http://127.0.0.1:8765. Все проверки имеют секундный heartbeat,
+события и отдельные stdout/stderr; очередь работает под эксклюзивной блокировкой.
+
+```powershell
+.\.venv\Scripts\python.exe experiment_runner.py stop --config dev_training_config.json --monitor-dir D:\DATA\GuitarTabsTranscription\monitors\dev_diagnostics\all
+```
+
+Результаты: внешний каталог `dev/diagnostics/<AttemptId>` под корнем данных.
+`Diagnostics_Valya.pdf` содержит метрики по струнам и объяснения; `image_index.json`
+сопоставляет PNG с JSON-источниками. Используются только Train/Val и сохраненные
+best/last модели: optimizer steps, Test и изменения архитектур не выполняются.
+Маскирование показывает изменение logit исходно выбранного класса, не доказанные
+детекторы тоник/обертонов. Следующие опыты и U-Net++/LinkNet согласуются отдельно.
+
+## Параллельная CPU-Подготовка
+
+```powershell
+.\start_process.ps1 -Task research_prepare -Config D:\GuitarTabsTranscription\dev_training_config.json -AttemptId research_20261015_v4
+```
+
+Три отдельных CPU-процесса готовят предлагаемые протоколы GuitarSet, спецификации
+1D U-Net++/LinkNet и индекс существующих материалов лабораторной. Ни обучение,
+ни оценка, ни назначение новых splits не выполняются. Команда допускается параллельно
+с текущим GPU-экспериментом, поскольку только читает закрепленные исходники.
+Мониторы обновляются раз в секунду, каждому ребенку доступны два CPU-потока
+и не больше 2 ГиБ памяти; резерв диска 100 ГиБ. Результаты находятся вне Git
+под `research/<AttemptId>`: общий REPORT.pdf, Markdown, PNG и локальный HTML-индекс.
+Для повторного использования нужна та же попытка, код и подписи входов.
+Изменение результатов или входов вызывает ошибку, а не молчаливый пересчет.
+
+```powershell
+.\.venv\Scripts\python.exe experiment_runner.py stop --config dev_training_config.json --monitor-dir D:\DATA\GuitarTabsTranscription\monitors\research_prepare\all
+```
+
+Остановка подготовительной очереди не останавливает независимое Dev-обучение.
+Production-классы U-Net++/LinkNet здесь не добавляются. PDF требует визуальной
+проверки после завершения сборки; соответствующий флаг находится в pdf_checks.json.
+
+## Очередь Контроля Регуляризации
+
+```powershell
+.\start_process.ps1 -Task dev_regularization_trial -Config D:\GuitarTabsTranscription\dev_regularization_config.json -ExperimentId dev_wd0001_seed42_20261015-night
+```
+
+Этот отдельный процесс сначала ждет успешного завершения текущего LR-эксперимента
+и его отчета, затем занимает обычную эксклюзивную GPU-блокировку. Для каждой
+из четырех моделей: новые совпадающие с LR-опытом веса seed42, Adam lr=0.0003,
+weight_decay=0.0001, пять полных эпох, batch256 FP32. Меняется только weight decay;
+это coupled L2 в Adam, не AdamW. Test и GuitarSet не используются.
+Очередь не продолжает работу при ошибке/остановке/исчезновении предшественника.
+Собственные checkpoint, histories, PNG и сравнительный PDF сохраняются вне Git
+в `dev/experiments/<ExperimentId>`. Повтор продолжает общий бюджет, не добавляет
+еще пять эпох. Batch при OOM не уменьшается. Секундные мониторы, остановка и
+периодические checkpoint соответствуют текущему LR-запуску.
+
+```powershell
+.\.venv\Scripts\python.exe experiment_runner.py stop --config dev_regularization_config.json --monitor-dir D:\DATA\GuitarTabsTranscription\monitors\dev_regularization_trial\all
+```
+
+Эта команда отменяет только дополнительную очередь, не нынешний LR-опыт.
+19:00 15 октября - ориентир возвращения Лизы, не автоматический обрыв обучения.
+
+Краткая воспроизводимая сводка трех завершенных Dev-опытов:
+`summarize_dev_results.py --root D:\DATA\GuitarTabsTranscription --output D:\DATA\GuitarTabsTranscription\reports\dev_controls_20261015`.
+Команда выполняет только CPU-аудит 24 checkpoint и сохраненных confusion matrices,
+проверяет подписи и экспортирует двухстраничный PDF/PNG/Markdown с JSON-источниками.
+Монитор: `monitors/report/dev_controls_20261015`; повторного inference или обучения нет.
+
+### Внешняя оценка GuitarSet
+
+`guitarset_evaluate` оценивает восемь замороженных best-checkpoint LR/WD,
+выбранных только по Dev Val, без optimizer и без SynthTab Test:
+
+```powershell
+.\start_process.ps1 -Task guitarset_evaluate -AttemptId guitarset_external_20261015
+```
+
+Результаты: `D:\DATA\GuitarTabsTranscription\guitarset\evaluations\<attempt>`.
+Повтор с тем же attempt продолжает по завершённым трекам только при совпадении
+подписей кода, настроек, источников и checkpoint. Ошибка/OOM останавливает очередь.
+`report.json` содержит сводку, `tracks/*.json` и `result.json` каждого варианта -
+проверяемые receipts с полями identity/value/sha256. `listen.html` открывает аудио,
+разметку, прогнозы и карты активаций; REPORT.pdf - краткий отчёт.
+Монитор на http://127.0.0.1:8765/ обновляется раз в секунду.
+После просмотра результатов GuitarSet не считается нетронутым набором для
+дальнейшего подбора. Bootstrap по композициям не заменяет несколько train seed.
+
+### Пилоты U-Net++ И LinkNet
+
+`FrequencyUNetPlusPlus` и `FrequencyLinkNet` - 1D-адаптации закреплённых
+спецификаций, не точные реплики 2D-статей. Вход `[B,1,256]`, выход `[B,6,26]`;
+число параметров соответственно 2 054 620 и 2 278 204. Шесть независимых голов,
+без softmax; hooks `encoder.0` и `encoder.2` совместимы с visualizer.
+
+```powershell
+.\start_process.ps1 -Task dev_architecture_pilot -Config .\dev_architecture_config.json -AttemptId architectures_20261015
+```
+
+Очередь: полный набор тестов → проверка Dev/packed и прежних индексов → U-Net++ →
+LinkNet → отчёт. Один проход 32768 Train/8192 Val, seed42, Adam LR=.0003, WD=0,
+batch256, FP32. При OOM обе модели повторяются с нуля с общим меньшим batch;
+старые попытки сохраняются. Каждый пилот проверяет stop после первого шага,
+resume и отсутствие повторного обучения завершённого бюджета.
+Результаты отдельно: `D:\DATA\GuitarTabsTranscription\dev\architecture_pilots\<attempt>`.
+Тот же attempt восстанавливается только при совпадении подписей кода/данных/настроек.
+Пилотные веса не используются в большом эксперименте. Основное обучение,
+GuitarSet и Test не запускаются. Штатная остановка:
+
+```powershell
+.\.venv\Scripts\python.exe experiment_runner.py stop --config dev_architecture_config.json --monitor-dir D:\DATA\GuitarTabsTranscription\monitors\dev_architecture_pilot\all
+```
+
+### Полное Обучение Двух Новых Архитектур
+
+```powershell
+.\start_process.ps1 -Task dev_architecture_train -Config .\dev_architecture_training_config.json -ExperimentId dev_architectures_lr0003_seed42_20261015
+```
+
+Отдельный CLI `dev_architecture_train.py` не меняет закреплённые модули пилота.
+Очередь: полный suite → допуск по пилотам → U-Net++ → LinkNet → CPU-аудит →
+best/last на полном Dev Val → два best на GuitarSet → шестимодельный отчёт.
+Пять полных эпох, свежие seed42 веса (снимок initial_weights.pt), Adam LR=.0003,
+WD0, batch256, FP32, без AMP/scheduler/early stopping. Используются прежние
+Dev Train/Val и packed-кэш. Пилотные веса не загружаются для обучения.
+Last каждые1000 шагов/300с, после эпохи и остановки; best только по Dev Val F1.
+Тот же experiment_id продолжает общий бюджет, не добавляет ещё пять эпох.
+Ошибка/OOM останавливает очередь; автоматического уменьшения batch нет.
+
+```powershell
+.\.venv\Scripts\python.exe dev_architecture_train.py --config dev_architecture_training_config.json --experiment-id dev_architectures_lr0003_seed42_20261015 --stop
+```
+
+Монитор: `monitors/dev_architecture_train/all`, обновление1с. Процесс временно
+запрашивает запрет автоматического сна системы; глобальный power plan не меняется,
+ручной сон или выключение этим не запрещены. Закрытие панели не останавливает GPU.
+Результаты отдельно в `dev/experiments/<experiment_id>` и
+`guitarset/evaluations/guitarset_<experiment_id>`. Старые восемь GuitarSet-вариантов
+не пересчитываются и не перезаписываются. Основное сравнение - шесть моделей без WD;
+контроль WD=.0001 отдельно. Другие seed, Full и SynthTab Test не запускаются.

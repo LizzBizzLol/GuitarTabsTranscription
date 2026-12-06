@@ -1,0 +1,6 @@
+{
+  "root": "D:/DATA/GuitarTabsTranscription",
+  "gpu_limit_hours": 30,
+  "reserve_gib": 100,
+  "protocol": "guitarset_performer_v1"
+}
